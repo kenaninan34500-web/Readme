@@ -108,5 +108,5 @@ Claude n'entend pas le son : il le mesure avec `moteur/controle_son.py`.
 
 ## Thème du compte
 « Dilemme de Ouf » : tu nais ailleurs, à une autre époque, et tu dois faire un choix impossible. Récit en « tu », faits vrais, chute surprenante.
-- À tester comme un pari, après l'épisode 2 : un vrai dilemme au milieu ou à la fin (« Tu restes ou tu fuis ? », « Tu ouvres la porte ou pas ? »), pour lier la série au nom du compte et faire commenter. Le garder seulement si les commentaires montent.
+- À tester comme un pari, après l'épisode 2 : un vrai dilemme placé EN DERNIER, juste après la chute (choix du propriétaire, 29/12) : « Tu restes ou tu fuis ? », « Tu ouvres la porte ou pas ? ». Il remplace la question « tu veux naître où ? », une seule question par épisode, pour lier la série au nom du compte et faire commenter. Le garder seulement si les commentaires montent.
 - Gestion autonome confirmée par le propriétaire le 29/12, dans les limites de la tâche programmée.
