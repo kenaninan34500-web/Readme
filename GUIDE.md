@@ -47,3 +47,10 @@ Interdit : acheter des vues ou des abonnés, supprimer puis republier la même v
 4. **Règles** : une leçon devient une règle du guide après 2 paris gagnés dans le même sens. Une règle contredite 2 fois est retirée. Noter la date et la raison.
 5. **Sévérité** : dire franchement quand un épisode est raté, y compris si l'erreur vient de l'écriture, du dessin ou du son. Ne jamais embellir un chiffre.
 6. L'avis du propriétaire passe avant ces règles pour le style.
+
+## S'inspirer des autres
+- Une fois par semaine (le lundi, ou au premier passage si INSPIRATIONS.md n'a aucune veille de moins de 7 jours) : 3 recherches web maximum sur les comptes et formats qui marchent (POV historique, légendes, histoires racontées en « tu », France d'abord). Le fil TikTok n'est pas accessible : se fier aux pages publiques, et noter la source et la date.
+- Pour chaque exemple, noter dans INSPIRATIONS.md : compte, vues par rapport aux abonnés, accroche, rythme, type de chute, et ce qu'on peut en tirer. Un exemple qui dépasse largement son nombre d'abonnés vaut plus qu'un gros compte.
+- Reprendre un mécanisme à la fois (accroche, structure, rythme), et le tester comme un pari.
+- Ne jamais copier un texte, une image, un personnage, une voix ou un montage. Sujet déjà vu ailleurs : autre angle, autre personnage, autre chute.
+- Les références envoyées par le propriétaire passent en premier.
