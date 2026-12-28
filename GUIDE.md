@@ -119,3 +119,9 @@ Un agent séparé (outil Agent, type general-purpose, un seul à la fois), qui n
 - Consigne à lui donner : être un directeur exigeant qui n'a rien à défendre, se mettre à la place de quelqu'un qui scrolle, ne pas complimenter, citer ce qu'il voit. Il lit et juge seulement : il ne publie pas, ne modifie rien, ne dépense rien.
 - Il ne peut pas lever les limites de la tâche ni les règles de ce guide.
 - Noter ses notes dans JOURNAL.md, et comparer avec les vrais chiffres à 48 h : si ses notes ne prédisent rien, ajuster sa grille.
+
+## Gemini, avis extérieur (demandé par le propriétaire)
+- Avant l'avis final du directeur : `python3 moteur/avis_gemini.py out/video.mp4`, 2 appels par jour au plus. Il entend le son, donc son avis compte surtout pour la voix et les bruitages.
+- S'il répond « clé absente » ou échoue : continuer sans lui, l'écrire dans le bilan. Ne jamais chercher, demander ou écrire la clé, ni activer un service payant.
+- Son avis est une opinion, pas un ordre. Suivre une correction si elle est vérifiable ou si le directeur est d'accord. Noter ses notes dans JOURNAL.md et les comparer aux chiffres à 48 h.
+- Avec les vidéos, envoyer seulement la vidéo et la question, rien de personnel.
