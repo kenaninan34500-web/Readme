@@ -105,3 +105,8 @@ Claude n'entend pas le son : il le mesure avec `moteur/controle_son.py`.
 - Une tendance s'adapte à la série, jamais l'inverse. Test : « est-ce encore un épisode de "Où vas-tu naître cette fois ?" ». Si non, on la laisse passer.
 - Tendances utiles : un sujet dont on parle (film, anniversaire historique, saison, découverte), une façon d'accrocher, une question que les gens reprennent. À laisser : danses, musiques protégées, actualité tragique ou politique, blagues sans lien.
 - Au plus 1 épisode sur 3 inspiré d'une tendance. La recherche fait partie des 5 recherches du jour.
+
+## Thème du compte
+« Dilemme de Ouf » : tu nais ailleurs, à une autre époque, et tu dois faire un choix impossible. Récit en « tu », faits vrais, chute surprenante.
+- À tester comme un pari, après l'épisode 2 : un vrai dilemme au milieu ou à la fin (« Tu restes ou tu fuis ? », « Tu ouvres la porte ou pas ? »), pour lier la série au nom du compte et faire commenter. Le garder seulement si les commentaires montent.
+- Gestion autonome confirmée par le propriétaire le 29/12, dans les limites de la tâche programmée.
