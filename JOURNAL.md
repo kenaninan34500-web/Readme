@@ -28,3 +28,7 @@
 | Épisode | Verdict | Pourquoi |
 |---|---|---|
 | 1 | en attente (48 h) | premier signe : intro trop lente |
+
+## Notes du directeur
+| Épisode | Accroche | Clarté | Dessin | Rythme | Fin | Décision | Avait-il raison (48 h) ? |
+|---|---|---|---|---|---|---|---|

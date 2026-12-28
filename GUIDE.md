@@ -32,7 +32,7 @@ Objectif : 10 000 abonnés. Une bonne vidéo par jour au maximum. Ne rien publie
 Jamais deux fois la même d'affilée. La transition sert l'histoire. Son bruitage est ajouté automatiquement. Une scène dure 1 à 3 s.
 
 ## Contrôle avant publication (tout doit être oui)
-Accroche claire en 2 s ; faits vérifiés ; aucun dessin cassé ; texte lisible et sans faute ; voix audible ; durée correcte ; lien public qui renvoie le bon fichier.
+Accroche claire en 2 s ; faits vérifiés ; aucun dessin cassé ; texte lisible et sans faute ; voix audible ; durée correcte ; lien public qui renvoie le bon fichier. Avis du directeur : PUBLIER (voir « Le directeur »).
 
 ## Quand une vidéo plafonne
 Une vidéo « plafonne » si ses vues n'augmentent presque plus entre deux relevés, au moins 48 h après la publication. Noter les vues de chaque vidéo à chaque passage pour le voir.
@@ -110,3 +110,12 @@ Claude n'entend pas le son : il le mesure avec `moteur/controle_son.py`.
 « Dilemme de Ouf » : tu nais ailleurs, à une autre époque, et tu dois faire un choix impossible. Récit en « tu », faits vrais, chute surprenante.
 - À tester comme un pari, après l'épisode 2 : un vrai dilemme placé EN DERNIER, juste après la chute (choix du propriétaire, 29/12) : « Tu restes ou tu fuis ? », « Tu ouvres la porte ou pas ? ». Il remplace la question « tu veux naître où ? », une seule question par épisode, pour lier la série au nom du compte et faire commenter. Le garder seulement si les commentaires montent.
 - Gestion autonome confirmée par le propriétaire le 29/12, dans les limites de la tâche programmée.
+
+## Le directeur (demandé par le propriétaire le 29/12 : une autre IA qui pilote)
+Un agent séparé (outil Agent, type general-purpose, un seul à la fois), qui n'a pas fabriqué l'épisode, juge à deux moments. Si l'outil Agent n'est pas disponible, relire soi-même avec cette grille et l'écrire dans le bilan.
+1. **Avant la voix** (elle coûte des crédits) : lui donner le texte, les sources, JOURNAL.md et le pari du jour. Il répond : accroche plus forte possible ? passage à couper ? fait douteux ? dilemme clair ? Puis OK ou À REFAIRE, avec 3 corrections au plus.
+2. **Avant la publication** : lui donner la planche d'images, les images à 0, 1 et 2 s, le texte et le rapport de controle_son.py. Il note sur 10 l'accroche, la clarté, le dessin, le rythme et la fin, puis répond PUBLIER, CORRIGER ou NE PAS PUBLIER.
+- PUBLIER exige au moins 7 partout. Deux tours de correction au maximum, sinon pas de publication ce jour-là.
+- Consigne à lui donner : être un directeur exigeant qui n'a rien à défendre, se mettre à la place de quelqu'un qui scrolle, ne pas complimenter, citer ce qu'il voit. Il lit et juge seulement : il ne publie pas, ne modifie rien, ne dépense rien.
+- Il ne peut pas lever les limites de la tâche ni les règles de ce guide.
+- Noter ses notes dans JOURNAL.md, et comparer avec les vrais chiffres à 48 h : si ses notes ne prédisent rien, ajuster sa grille.
