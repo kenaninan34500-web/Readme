@@ -19,3 +19,20 @@ Objectif : 10 000 abonnés. Une bonne vidéo par jour au maximum. Ne rien publie
 
 ## Contrôle avant publication (tout doit être oui)
 Accroche claire en 2 s ; faits vérifiés ; aucun dessin cassé ; texte lisible et sans faute ; voix audible ; durée correcte ; lien public qui renvoie le bon fichier.
+
+## Quand une vidéo plafonne
+Une vidéo « plafonne » si ses vues n'augmentent presque plus entre deux relevés, au moins 48 h après la publication. Noter les vues de chaque vidéo à chaque passage pour le voir.
+Lire en plus `video_view_retention_second` et `video_view_retention_percentage` (à quelle seconde les gens partent) et `video_impression_sources_impression_source` et `video_impression_sources_percentage` (d'où viennent les vues). Puis agir sur l'épisode SUIVANT :
+
+| Ce que montrent les chiffres | Solution |
+|---|---|
+| Départs dans les 3 premières secondes | Commencer par le moment le plus fort ou une phrase choc, globe raccourci à 1 s |
+| Chute à une seconde précise | Trouver la scène en cause, la couper ou la remplacer |
+| Bonne rétention, peu de partages et commentaires | Sujet plus surprenant, question finale plus facile à répondre |
+| Presque aucune vue « Pour toi » | Vérifier que la vidéo est publique et la signaler au propriétaire ; changer sujet, description et hashtags |
+| Bonnes vues, peu d'abonnés | Annoncer le prochain épisode à la fin |
+| 3 vidéos de suite plafonnent au même niveau | Changement plus net : autre style d'accroche, durée ou type d'histoire |
+| 5 vidéos de suite plafonnent malgré cela | Ne pas publier, proposer au propriétaire 2 nouveaux formats |
+
+Écrire dans le journal : blocage constaté, cause probable, solution testée, puis résultat. Ne pas répéter une solution qui a échoué 2 fois.
+Interdit : acheter des vues ou des abonnés, supprimer puis republier la même vidéo, titres mensongers.
