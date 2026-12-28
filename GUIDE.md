@@ -5,7 +5,7 @@ Objectif : 10 000 abonnés. Une bonne vidéo par jour au maximum. Ne rien publie
 ## Format
 - 28 à 40 s, 1080x1920, 30 i/s, français, dessin animé 2D sombre à gros contours, sous-titres mot à mot.
 - Récit en « tu », une chute vraie et surprenante, vocabulaire simple. Un pays ou une époque par épisode.
-- Début : globe qui tourne et « Où vas-tu naître, cette fois ? ». Fin : globe et question au spectateur.
+- Début (règle du 29/12, à garder tant que les chiffres ne la contredisent pas) : le danger ou l'image la plus forte dès la 1re seconde, globe en éclair (1 s max) avec le nom du lieu, histoire lancée avant 2 s. Le globe long de l'épisode 1 (4,6 s) est abandonné. Fin : globe et question au spectateur.
 - Pas de gore, pas de personne vivante réelle, pas de sujet politique ou religieux clivant, pas de copie d'une autre vidéo.
 
 ## Fabrication
@@ -36,3 +36,14 @@ Lire en plus `video_view_retention_second` et `video_view_retention_percentage` 
 
 Écrire dans le journal : blocage constaté, cause probable, solution testée, puis résultat. Ne pas répéter une solution qui a échoué 2 fois.
 Interdit : acheter des vues ou des abonnés, supprimer puis republier la même vidéo, titres mensongers.
+
+## Auto-évaluation (à chaque passage)
+1. **Verdict sur chaque vidéo de plus de 48 h**, une seule fois, dans JOURNAL.md : ÇA VA / MOYEN / ÇA NE VA PAS, avec le chiffre qui le justifie. Comparer à la médiane des épisodes précédents, pas à une impression. Repères de départ, à ajuster avec nos données :
+   - part regardée (temps moyen / durée) : moins de 25 % ça ne va pas, 25 à 45 % moyen, plus de 45 % ça va ;
+   - abonnés gagnés pour 1 000 vues : moins de 2 ça ne va pas, 2 à 8 moyen, plus de 8 ça va.
+   Moins de 200 vues : écrire « pas assez de données », pas de verdict.
+2. **Pari avant publication** : écrire ce qui change, le chiffre qui devrait bouger et de combien.
+3. **Résultat du pari** à 48 h : gagné, perdu ou pas clair.
+4. **Règles** : une leçon devient une règle du guide après 2 paris gagnés dans le même sens. Une règle contredite 2 fois est retirée. Noter la date et la raison.
+5. **Sévérité** : dire franchement quand un épisode est raté, y compris si l'erreur vient de l'écriture, du dessin ou du son. Ne jamais embellir un chiffre.
+6. L'avis du propriétaire passe avant ces règles pour le style.

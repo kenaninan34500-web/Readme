@@ -13,3 +13,13 @@
 - Mousse sur un bateau pirate
 - Japon, village maudit
 - Sujets demandés en commentaire
+
+## Paris
+| Épisode | Ce qui change | Chiffre visé | Résultat à 48 h |
+|---|---|---|---|
+| 2 | Danger dès la 1re seconde, globe 1 s max, histoire avant 2 s | Temps moyen au-dessus de 5,4 s (à comparer aussi au chiffre à 48 h de l'épisode 1) | à lire |
+
+## Verdicts
+| Épisode | Verdict | Pourquoi |
+|---|---|---|
+| 1 | en attente (48 h) | premier signe : intro trop lente |
