@@ -4,3 +4,4 @@ out/
 voice.mp3
 *.jpg
 package-lock.json
+__pycache__/

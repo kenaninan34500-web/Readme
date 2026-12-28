@@ -72,3 +72,9 @@ Claude n'entend pas le son : il le mesure avec `controle_son.py`.
 - À vérifier : les passages où les bruitages montent de plus de 6 dB. Volume final visé : -14 LUFS (de -15 à -13).
 - Un petit mot manquant à la jonction de deux morceaux est une limite de l'outil, pas un défaut.
 - L'outil ne juge ni le ton, ni l'émotion, ni la beauté des bruitages : demander l'avis du propriétaire.
+
+## Bruitages (demande du propriétaire : en mettre plus)
+- Au moins un bruitage par scène, calé sur ce qu'on voit, plus une ambiance de fond par lieu. Viser 1 bruitage toutes les 1 à 1,5 s.
+- Sons prêts : `bruitages.py` (vent, coeur, cloche, tonnerre, porte, frappe, sabots, epee, rat, foule, eau, pluie, montee, grave), plus ceux de `mix.py` (boom, whoosh, crash, fire, step, scrape...).
+- Les placer entre les mots, jamais sur un nom de lieu, un chiffre ou la chute. Baisser les ambiances pendant la voix. Garder un court silence avant le moment fort.
+- Son refusé par le propriétaire : le noter ici et ne plus l'utiliser.
