@@ -1,0 +1,6 @@
+node_modules/
+st/
+out/
+voice.mp3
+*.jpg
+package-lock.json
