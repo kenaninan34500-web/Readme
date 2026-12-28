@@ -78,3 +78,9 @@ Claude n'entend pas le son : il le mesure avec `controle_son.py`.
 - Sons prêts : `bruitages.py` (vent, coeur, cloche, tonnerre, porte, frappe, sabots, epee, rat, foule, eau, pluie, montee, grave), plus ceux de `mix.py` (boom, whoosh, crash, fire, step, scrape...).
 - Les placer entre les mots, jamais sur un nom de lieu, un chiffre ou la chute. Baisser les ambiances pendant la voix. Garder un court silence avant le moment fort.
 - Son refusé par le propriétaire : le noter ici et ne plus l'utiliser.
+
+## Vrais sons enregistrés (à utiliser en premier)
+- `sons/` contient 54 enregistrements CC0 (sources dans `sons/SOURCES.md`). Usage : `from bruitages import son` puis `son('cloche_1', 2)`. Les sons faits par code servent pour ce qui manque (coeur, epee, sabots, rat, foule, montee, grave, boom).
+- `explosion_*` sont des feux d'artifice : à superposer avec `boom` pour une vraie explosion.
+- Pour en ajouter : autres clips marqués [CC0] dans le fichier LICENSE de github.com/karolpiczak/ESC-50, et seulement ceux-là. Ne pas télécharger automatiquement sur bigsoundbank.com, le site le refuse aux IA.
+- Pas de bruitage ElevenLabs payant sans accord du propriétaire.

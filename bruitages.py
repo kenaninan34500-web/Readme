@@ -51,3 +51,10 @@ def montee(d=1.5):
     t=tt(d);return fades(nrm((np.sin(2*np.pi*(120*t+260*t*t/d))+.6*nrm(flt(nz(d),500,5000)))*(t/d)**2.5),.01,.015)
 def grave(d=2.5):t=tt(d);return nrm(np.tanh(2.5*np.sin(2*np.pi*(90*t-14*t*t/d)))*np.exp(-t*1.4))
 TOUS=dict(vent=vent,coeur=coeur,cloche=cloche,tonnerre=tonnerre,porte=porte,frappe=frappe,sabots=sabots,epee=epee,rat=rat,foule=foule,eau=eau,pluie=pluie,montee=montee,grave=grave)
+def son(nom,d=None):
+    """Vrai son enregistre : son('cloche_1'), son('rire_2',1.5). Liste dans sons/."""
+    import subprocess,os
+    p=os.path.join(os.path.dirname(os.path.abspath(__file__)),'sons',nom+'.ogg')
+    x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',p,'-ac','1','-ar',str(SR),'-f','f32le','-'],capture_output=True,check=True).stdout,np.float32).astype(float)
+    if d:x=fades(x[:int(d*SR)],.003,min(.15,d/3))
+    return nrm(x)
