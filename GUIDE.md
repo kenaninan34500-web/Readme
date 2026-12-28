@@ -54,3 +54,12 @@ Interdit : acheter des vues ou des abonnés, supprimer puis republier la même v
 - Reprendre un mécanisme à la fois (accroche, structure, rythme), et le tester comme un pari.
 - Ne jamais copier un texte, une image, un personnage, une voix ou un montage. Sujet déjà vu ailleurs : autre angle, autre personnage, autre chute.
 - Les références envoyées par le propriétaire passent en premier.
+
+## Rentabilité (règles vérifiées le 29/12/2026)
+TikTok Creator Rewards : 18 ans, compte personnel, pays éligible (France incluse), 10 000 abonnés, 100 000 vues sur 30 jours, et seules les vidéos originales de PLUS D'UNE MINUTE rapportent. Tarif non publié par TikTok ; ordre de grandeur rapporté : 0,40 à 1 $ pour 1 000 vues qualifiées.
+- **Phase 1, trouver ce qui marche** (maintenant) : 25 à 35 s. But : dépasser 45 % de la vidéo regardée.
+- **Phase 2, préparer la rémunération** : dès que 3 épisodes de suite dépassent 45 %, ou à 5 000 abonnés, tester 1 épisode sur 3 entre 62 et 75 s. Garder le format long seulement si le temps moyen regardé augmente.
+- **Phase 3, rémunération active** : épisodes de 62 à 75 s en priorité, prévenir le propriétaire dès que les seuils sont atteints, c'est à lui de s'inscrire.
+- Un épisode long coûte environ 1 200 crédits voix : vérifier le solde avant, et ne pas remplir pour atteindre la minute.
+- Le forfait gratuit ElevenLabs n'inclut pas la licence commerciale : signaler au propriétaire de passer au forfait payant AVANT la phase 3.
+- Bilan chaque dimanche dans le journal : vues, abonnés, crédits utilisés, coût pour 1 000 vues, abonnés gagnés par épisode.
