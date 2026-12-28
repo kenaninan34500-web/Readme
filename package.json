@@ -1,0 +1,1 @@
+{"name":"ou-vas-tu-naitre","private":true,"dependencies":{"@napi-rs/canvas":"*","d3-geo":"^2","world-atlas":"*","topojson-client":"*"}}

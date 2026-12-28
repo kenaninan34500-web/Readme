@@ -2,12 +2,15 @@
 
 | N° | Publié le | Sujet | Durée | Description | Vues | Temps moyen | Vu en entier | Abonnés gagnés |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 2026-12-28 23:49 | Pompéi, le boulanger et les 81 pains | 34 s | Tu nais boulanger à Pompéi… | 61 (à 15 min) | 5,4 s (à 15 min) | 0 % (à 15 min) | 0 |
+| 1 | 2026-12-28 23:49 | Pompéi, le boulanger et les 81 pains | 34 s | Tu nais boulanger à Pompéi… | 131 (à 45 min) | 6,0 s | 3 % | 0 |
 
 ## Leçons
 - Provisoire (29/12, 15 min après publication, 61 vues) : 5,4 s regardées en moyenne sur 34 s. Les départs semblent arriver juste après le globe (fini à 4,6 s). À tester dans l'épisode 2 : globe raccourci et moment fort dès les premières secondes. À confirmer avec les chiffres complets.
 
-- Son de l'épisode 1 : à 2 s, l'impact du globe couvre « Pompéi » (la transcription entend « peu pays »). Ne plus poser d'impact sur le nom du lieu : le décaler ou le baisser.
+- Corrigé le 29/12 : le boum du globe ne couvrait pas « Pompéi ». La voix seule est aussi entendue « peu pays » par l'outil sur un court extrait. Écrire les lieux en grand à l'écran.
+
+- Courbe de l'épisode 1 (45 min, 131 vues, 97 % via « Pour toi ») : encore présents à 1 s 63 %, 2 s 45 %, 3 s 41 %, 5 s 24 %, 10 s 12 %, 21 s 6 %, 33 s 5 %. 55 % partent avant 2 s : l'ouverture est LE problème. De 21 à 33 s presque personne ne part : l'histoire et la chute tiennent. 10 likes pour 131 vues.
+- Priorité de l'épisode 2 : image forte et phrase choc à l'image 1, aucun globe avant 1,5 s, lieu écrit en grand. Chiffre à battre : 45 % encore là à 2 s.
 
 ## Idées suivantes
 - Paris 1348, la peste arrive
@@ -19,7 +22,7 @@
 ## Paris
 | Épisode | Ce qui change | Chiffre visé | Résultat à 48 h |
 |---|---|---|---|
-| 2 | Danger dès la 1re seconde, globe 1 s max, histoire avant 2 s | Temps moyen au-dessus de 5,4 s (à comparer aussi au chiffre à 48 h de l'épisode 1) | à lire |
+| 2 | Danger dès la 1re seconde, globe 1 s max, histoire avant 2 s | Plus de 60 % encore là à 2 s (épisode 1 : 45 %) et temps moyen au-dessus de 6 s | à lire |
 
 ## Verdicts
 | Épisode | Verdict | Pourquoi |

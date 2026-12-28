@@ -1,0 +1,21 @@
+import sys,os,numpy as np
+H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,H+'/../../moteur')
+from mixage import Mix,boom
+from bruitages import *
+m=Mix(H)
+a,z=m.scene('baker');m.ambiance(son('feu_1'),a,z,.16)
+a,z=m.scene('quake');m.ambiance(son('oiseaux_1'),a,z,.1);m.ambiance(nrm(flt(nz(3),30,160)),a,z,.4);m.put(son('verre_1',1.2),a+1,.3,-.4);m.put(son('chien_1',1),a+1.6,.14,.6)
+a,z=m.scene('fiche');m.ambiance(foule(3),a,z,.09);m.put(son('rire_1',1.2),a+.9,.13,.4)
+a,z=m.scene('mont');m.ambiance(son('oiseaux_2'),a,a+3,.1);m.put(boom(2,40),a+3.15,.35)
+a,z=m.scene('four');m.ambiance(son('feu_2'),a,z,.22)
+a,z=m.scene('regard');m.put(coeur(.8,150),a,.5);m.put(montee(.75),a,.14)
+a,z=m.scene('boum');m.put(boom(3.5,34),a,1);m.put(son('explosion_1',2),a,.35);m.put(tonnerre(2),a+.1,.45)
+for s in('pierres','meurs','cours'):a,z=m.scene(s);m.ambiance(son('orage_1'),a,z,.24);m.put(son('chien_1',.8),a+.3,.08,-.7)
+a,z=m.scene('meurs');m.put(son('verre_2',1),a+.85,.3)
+a,z=m.scene('cours');[m.put(frappe(1),a+i*np.pi/13,.22) for i in range(8)];m.put(son('souffle_1',1.5),a+.4,.18)
+a,z=m.scene('restes');m.ambiance(vent(3),a,z,.2);m.ambiance(son('feu_1'),a,a+1.4,.1)
+a,z=m.scene('temps');m.ambiance(son('horloge_1'),a,z,.3);m.put(grave(1.2),z-.3,.25)
+a,z=m.scene('ouvre');m.put(son('porte_1',1.1),a+.15,.32);m.put(son('souffle_2',.9),a+.8,.14)
+a,z=m.scene('pains');m.put(cloche(2.2),a+.95,.2)
+m.proteger('Pompéi','79','volcan','meurs','1800','81')
+m.finir(H+'/voice.mp3',H+'/out/mix.wav')

@@ -9,13 +9,27 @@ Objectif : 10 000 abonnés. Une bonne vidéo par jour au maximum. Ne rien publie
 - Pas de gore, pas de personne vivante réelle, pas de sujet politique ou religieux clivant, pas de copie d'une autre vidéo.
 
 ## Fabrication
-1. Copier le dernier dossier de `episodes/` vers un nouveau (`02-...`). `scenes.js` contient les scènes, à réécrire ; garder `globe`, `man`, `house`, `puffs`, etc. Changer coordonnées et nom du lieu dans `globe`.
+1. `npm i` à la racine. Copier `episodes/00-modele` vers `episodes/NN-sujet` (ne pas modifier le modèle ni `moteur/` sauf vrai bug).
 2. Vérifier les faits avec au moins 2 sources web. Séparer le vrai de l'inventé.
-3. Voix : ElevenLabs, voix `3Tp5mYhT9wrfnry9pzvV` (Hugo), modèle `eleven_v4`, 1 seule prise, texte de 600 caractères max. `creative_get_flow_run_status` donne l'URL du MP3 et le minutage de chaque mot (à recopier dans `words.json` : {t, s}).
-4. Dans le dossier : `npm i @napi-rs/canvas d3-geo@2 world-atlas topojson-client`, `mkdir -p st out`, MP3 dans `voice.mp3`.
-5. `node render.js still 1 5 9` écrit des images de contrôle dans `st/` : les regarder avant le rendu complet. Adapter DUR (render.js), N et les temps (mix.py).
-6. `python3 mix.py`, puis `node render.js DEBUT FIN out/x.mp4` en 2 moitiés, concat, et ajout du son (`-c:v copy`, loudnorm I=-14). Voix au moins 1,5 dB au-dessus des bruitages partout.
-7. Copier la vidéo dans `videos/`, commit et push sur la branche `videos`. Lien public : `https://raw.githubusercontent.com/kenaninan34500-web/Readme/videos/videos/NOM.mp4`
+3. Voix : ElevenLabs, voix `3Tp5mYhT9wrfnry9pzvV` (Hugo), modèle `eleven_v4`, 1 seule prise, 600 caractères max. `creative_get_flow_run_status` donne l'URL du MP3 (à enregistrer en `voice.mp3` dans le dossier) et le minutage des mots (à recopier dans `words.json` : {t, s}, chiffres écrits en chiffres, sans les balises [..]).
+4. `scenes.js` : réécrire les scènes et DUR (dernier mot + 0,8 s). Dessins réutilisables dans `moteur/decors.js`. Globe éclair : `globe(t,{stop:.45,lon,lat,nom:'PARIS'})`, scène de 1 s max.
+5. `son.py` : bruitages par scène et `m.proteger(...)` sur le lieu, les chiffres et la chute.
+6. Images de contrôle : `node moteur/rendu.js episodes/NN-sujet still 0.1 1 2.5 ...` puis regarder `st/`.
+7. Tout fabriquer (environ 1 min) : `bash moteur/faire.sh episodes/NN-sujet Nom_du_fichier`, regarder `out/planche.jpg`, puis relire le son.
+8. Commit et push sur la branche `videos`. Lien public : `https://raw.githubusercontent.com/kenaninan34500-web/Readme/videos/videos/NOM.mp4`
+
+## Transitions (nom après la barre : 'scene/fouet')
+| Nom | Effet | Quand |
+|---|---|---|
+| coupe | nette | par défaut, au moins 1 sur 3, rythme rapide |
+| zoom | plongée dans l'image | entrer dans un détail |
+| fouet / fouetv | traînée horizontale / verticale | fuite, déplacement / saut dans le temps |
+| rideau | papier déchiré | changement de ton |
+| iris | trou qui s'ouvre | révélation, fin |
+| cendre | l'image brûle | mort, destruction |
+| flash | éclair blanc | choc, 1 seule fois par épisode |
+| secousse | l'image tremble | impact |
+Jamais deux fois la même d'affilée. La transition sert l'histoire. Son bruitage est ajouté automatiquement. Une scène dure 1 à 3 s.
 
 ## Contrôle avant publication (tout doit être oui)
 Accroche claire en 2 s ; faits vérifiés ; aucun dessin cassé ; texte lisible et sans faute ; voix audible ; durée correcte ; lien public qui renvoie le bon fichier.
@@ -65,22 +79,23 @@ TikTok Creator Rewards : 18 ans, compte personnel, pays éligible (France inclus
 - Bilan chaque dimanche dans le journal : vues, abonnés, crédits utilisés, coût pour 1 000 vues, abonnés gagnés par épisode.
 
 ## Relecture du son (obligatoire avant publication)
-Claude n'entend pas le son : il le mesure avec `controle_son.py`.
+Claude n'entend pas le son : il le mesure avec `moteur/controle_son.py`.
 - Installer : `pip install --break-system-packages sherpa-onnx`, puis télécharger et décompresser dans un dossier hors du dépôt `https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-whisper-small.tar.bz2` (640 Mo).
-- Lancer : `python3 controle_son.py video.mp4 voice.mp3 words.json DOSSIER_MODELE`
+- Lancer : `python3 moteur/controle_son.py video.mp4 voice.mp3 words.json DOSSIER_MODELE`
 - Bloquant : moins de 90 % de concordance dans la vidéo finale, ou un nom de lieu, un chiffre ou un mot de la chute mal compris alors que la voix seule est bien comprise. Baisser les bruitages à cet endroit, puis relancer.
 - À vérifier : les passages où les bruitages montent de plus de 6 dB. Volume final visé : -14 LUFS (de -15 à -13).
+- Un nom propre mal transcrit n'est PAS bloquant s'il l'est aussi dans la voix seule, réécoutée sur un court extrait : c'est la voix ou l'outil, pas les bruitages. Écrire alors le nom en grand à l'écran, sans refaire la voix.
 - Un petit mot manquant à la jonction de deux morceaux est une limite de l'outil, pas un défaut.
 - L'outil ne juge ni le ton, ni l'émotion, ni la beauté des bruitages : demander l'avis du propriétaire.
 
 ## Bruitages (demande du propriétaire : en mettre plus)
 - Au moins un bruitage par scène, calé sur ce qu'on voit, plus une ambiance de fond par lieu. Viser 1 bruitage toutes les 1 à 1,5 s.
-- Sons prêts : `bruitages.py` (vent, coeur, cloche, tonnerre, porte, frappe, sabots, epee, rat, foule, eau, pluie, montee, grave), plus ceux de `mix.py` (boom, whoosh, crash, fire, step, scrape...).
+- Sons prêts : `moteur/bruitages.py` (vent, coeur, cloche, tonnerre, porte, frappe, sabots, epee, rat, foule, eau, pluie, montee, grave), plus `boom` et `whoosh` de `moteur/mixage.py`.
 - Les placer entre les mots, jamais sur un nom de lieu, un chiffre ou la chute. Baisser les ambiances pendant la voix. Garder un court silence avant le moment fort.
 - Son refusé par le propriétaire : le noter ici et ne plus l'utiliser.
 
 ## Vrais sons enregistrés (à utiliser en premier)
-- `sons/` contient 54 enregistrements CC0 (sources dans `sons/SOURCES.md`). Usage : `from bruitages import son` puis `son('cloche_1', 2)`. Les sons faits par code servent pour ce qui manque (coeur, epee, sabots, rat, foule, montee, grave, boom).
+- `moteur/sons/` contient 54 enregistrements CC0 (sources dans `moteur/sons/SOURCES.md`). Usage : `from bruitages import son` puis `son('cloche_1', 2)`. Les sons faits par code servent pour ce qui manque (coeur, epee, sabots, rat, foule, montee, grave, boom).
 - `explosion_*` sont des feux d'artifice : à superposer avec `boom` pour une vraie explosion.
 - Pour en ajouter : autres clips marqués [CC0] dans le fichier LICENSE de github.com/karolpiczak/ESC-50, et seulement ceux-là. Ne pas télécharger automatiquement sur bigsoundbank.com, le site le refuse aux IA.
 - Pas de bruitage ElevenLabs payant sans accord du propriétaire.
