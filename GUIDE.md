@@ -99,3 +99,9 @@ Claude n'entend pas le son : il le mesure avec `moteur/controle_son.py`.
 - `explosion_*` sont des feux d'artifice : à superposer avec `boom` pour une vraie explosion.
 - Pour en ajouter : autres clips marqués [CC0] dans le fichier LICENSE de github.com/karolpiczak/ESC-50, et seulement ceux-là. Ne pas télécharger automatiquement sur bigsoundbank.com, le site le refuse aux IA.
 - Pas de bruitage ElevenLabs payant sans accord du propriétaire.
+
+## Suivre les tendances sans s'éparpiller (demande du propriétaire)
+- Une seule série, un seul style, la même voix, le même format. Ne pas en changer avant la règle des 5 vidéos qui plafonnent, et seulement avec l'accord du propriétaire.
+- Une tendance s'adapte à la série, jamais l'inverse. Test : « est-ce encore un épisode de "Où vas-tu naître cette fois ?" ». Si non, on la laisse passer.
+- Tendances utiles : un sujet dont on parle (film, anniversaire historique, saison, découverte), une façon d'accrocher, une question que les gens reprennent. À laisser : danses, musiques protégées, actualité tragique ou politique, blagues sans lien.
+- Au plus 1 épisode sur 3 inspiré d'une tendance. La recherche fait partie des 5 recherches du jour.
