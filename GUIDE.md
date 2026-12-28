@@ -63,3 +63,12 @@ TikTok Creator Rewards : 18 ans, compte personnel, pays éligible (France inclus
 - Un épisode long coûte environ 1 200 crédits voix : vérifier le solde avant, et ne pas remplir pour atteindre la minute.
 - Le forfait gratuit ElevenLabs n'inclut pas la licence commerciale : signaler au propriétaire de passer au forfait payant AVANT la phase 3.
 - Bilan chaque dimanche dans le journal : vues, abonnés, crédits utilisés, coût pour 1 000 vues, abonnés gagnés par épisode.
+
+## Relecture du son (obligatoire avant publication)
+Claude n'entend pas le son : il le mesure avec `controle_son.py`.
+- Installer : `pip install --break-system-packages sherpa-onnx`, puis télécharger et décompresser dans un dossier hors du dépôt `https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-whisper-small.tar.bz2` (640 Mo).
+- Lancer : `python3 controle_son.py video.mp4 voice.mp3 words.json DOSSIER_MODELE`
+- Bloquant : moins de 90 % de concordance dans la vidéo finale, ou un nom de lieu, un chiffre ou un mot de la chute mal compris alors que la voix seule est bien comprise. Baisser les bruitages à cet endroit, puis relancer.
+- À vérifier : les passages où les bruitages montent de plus de 6 dB. Volume final visé : -14 LUFS (de -15 à -13).
+- Un petit mot manquant à la jonction de deux morceaux est une limite de l'outil, pas un défaut.
+- L'outil ne juge ni le ton, ni l'émotion, ni la beauté des bruitages : demander l'avis du propriétaire.
