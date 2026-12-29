@@ -38,6 +38,18 @@
 - 29/12, 20 h : le propriétaire a refusé la 1re version de l'épisode 4 et demandé le style de la vidéo de @volska.ya : globe de jour avec aiguille fixe et pays allumé, lieu dit à voix haute, couleurs éteintes avec un accent jaune et rouge, sous-titres sobres. Fait avec nos propres dessins. Il veut changer de compte : ne rien publier de cet épisode sur @dilemme.de.ouf sans son accord.
 - 29/12, 20 h 30 : le propriétaire a trouvé la voix trop anglaise et veut des bruitages proches de sa vidéo modèle. Voix refaite avec Pierre (UPMC, français natif), batterie retirée, nappe grave continue, 1,9 bruitage par seconde.
 
+## Relevés du soir
+**29/12/2026, 21 h 12 (provisoire, toutes les vidéos ont moins de 48 h, pas de verdict). 2 abonnés, 3 vidéos en ligne.**
+
+| Épisode | Vues (depuis 19 h 25) | Temps moyen | Vu en entier | Likes | Comm. | Partages | Abonnés gagnés | Encore là à 1 / 2 / 3 / 5 / 9 s / fin |
+|---|---|---|---|---|---|---|---|---|
+| 1 Pompéi | 627 (+0) | 6,8 s | 8 % | 48 | 0 | 0 | 1 | 69 / 48 / 41 / 27 / 17 / 5 % |
+| 2 Paris | 647 (+1) | 9,3 s | 20 % | 25 | 1 | 0 | 0 | 70 / 53 / 47 / 39 / 24 / 11 % |
+| 3 Pirates | 184 (+1) | 6,0 s | 12 % | 12 | 0 | 0 | 1 | 64 / 46 / 38 / 25 / 18 / 10 % |
+
+- Les vues ne montent presque plus sur les 3 vidéos (données Windsor en cache, l'heure exacte du dernier rafraîchissement n'est pas connue). À confirmer au prochain relevé.
+- Épisode du jour : Paris (9 h 24), bien en ligne, plus Pirates (15 h 01). Gévaudan est prête mais pas publiée, par choix du propriétaire (autre compte).
+
 ## Idées suivantes
 - Voir LABO.md : scripts prêts et idées en réserve
 - Versailles, côté domestiques

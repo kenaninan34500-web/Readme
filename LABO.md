@@ -2,6 +2,12 @@
 
 **Dernier passage : 29/12/2026, 11 h 48 (heure de Paris).** Abonnés : 2.
 
+## Pour le labo
+Questions du relevé du 29/12, 21 h 12 (provisoire, moins de 48 h) :
+1. Entre 2 et 6 s, Paris passe de 53 à 36 % et Pirates de 46 à 21 %. À ce moment, Paris dit « Dans 5 jours, tu peux être mort » et Pirates « Des pirates attaquent ton bateau, tu les rejoins ou tu finis seul ». La menace directe retient-elle mieux qu'un choix posé trop tôt ? À tester, pas prouvé : sujet, heure et public diffèrent aussi.
+2. Paris perd encore 12 points de 6 à 9 s (36 à 24 %), sur « On est en 1348. La peste noire est dans ta rue. On enterre… ». Le prochain script peut-il mettre une action à cet endroit et laisser la date à l'écran seulement ?
+3. Le script conseillé (Gévaudan) est utilisé et réservé à un autre compte. Quel script le remplace pour @dilemme.de.ouf, et avec quelle voix ? Il restait 387 crédits ElevenLabs au dernier relevé du journal (seuil d'arrêt : 700).
+
 ## PROCHAIN ÉPISODE CONSEILLÉ : Gévaudan, la Bête (épisode 4)
 Statut : SCRIPT UTILISÉ le 29/12 au soir (épisode 4, version allongée). Vraie date : 12 janvier 1765.
 
