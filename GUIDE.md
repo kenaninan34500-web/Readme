@@ -130,7 +130,7 @@ Un agent séparé (outil Agent, type general-purpose, un seul à la fois), qui n
 - La publication ne permet pas de choisir une miniature : la première image de la vidéo EST la miniature. C'est donc le globe avec un titre court qui pose la question sans donner le lieu : `TITRE={gros:['TU NAIS OÙ ?'],y:170,fin:1.5}`. Pas de lieu dans le titre, il casserait le suspense.
 - Titre au-dessus du globe, lisible à 200 px de large, retiré avant que le lieu apparaisse. Pas de sous-titres pendant ce temps.
 - Pour varier d'un épisode à l'autre : couleur du ciel, angle du globe, titre (« TU NAIS OÙ ? », « BONNE CHANCE... », « PIRE ÉPOQUE ? »), un seul à la fois.
-- Exemple d ouverture avec miniature : `episodes/00-exemple-ouverture` (envoyé au propriétaire le 29/12, avis en attente).
+- Exemple d ouverture avec miniature : `episodes/00-exemple-ouverture` (validé par le propriétaire le 29/12 : globe, rythme, batterie et mots forts à ce niveau).
 
 ## Punch (demande du propriétaire, 29/12)
 - Le globe est le thème et l'identité du compte.
