@@ -1,0 +1,60 @@
+{
+ "voix": "gaspard",
+ "lignes": [
+  [
+   "Tu cries « j'arrive ! » alors que tu es encore sous la douche ?",
+   [
+    "emotions.happy=2",
+    "delivery.tempo=1"
+   ],
+   0.12
+  ],
+  [
+   "Mais c'est une énorme erreur !",
+   [
+    "emotions.surprised=2",
+    "delivery.loud=1"
+   ],
+   0.2
+  ],
+  [
+   "Premièrement, ils vont te croire.",
+   [
+    "emotions.happy=2",
+    "delivery.tempo=1"
+   ],
+   0.12
+  ],
+  [
+   "Deuxièmement, ils sont déjà en bas de chez toi !",
+   [
+    "emotions.ecstatic=2",
+    "delivery.tempo=1"
+   ],
+   0.2
+  ],
+  [
+   "Oh non, je suis encore tout nu !",
+   [
+    "emotions.distressed=2"
+   ],
+   0.25
+  ],
+  [
+   "Et là, quelqu'un ouvre doucement la porte.",
+   [
+    "delivery.whisper=2",
+    "emotions.fearful=1"
+   ],
+   0.3
+  ],
+  [
+   "Maman, qu'est-ce que tu fais là ?",
+   [
+    "emotions.scared=2",
+    "delivery.loud=1"
+   ],
+   0.1
+  ]
+ ]
+}
