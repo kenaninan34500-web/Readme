@@ -188,3 +188,8 @@ Le directeur reste le contrôle final de l'épisode de 17 h 37.
 - Astuce : assembler 3 ou 4 phrases réussies de cette voix et les donner en référence (`prepare_conditionals`) pour garder un bon accent français. Ne jamais cloner Hugo ni la voix de quelqu'un.
 - Réécouter chaque phrase avec l'outil, couper le bruit ajouté après la phrase, puis `episodes/04-gevaudan/voix.py` fait `voice.wav` et `words.json`. Les scènes se calent toutes seules (`P(n)`).
 - `controle_son.py` coupe des mots sur les longs passages : confirmer phrase par phrase.
+
+## Style « éteint » (demandé par le propriétaire le 29/12 au soir)
+- Partir de `episodes/04-gevaudan` : fonction `aiguille(t)` (globe de jour, aiguille fixe, pays allumé, question écrite au-dessus) et lieu dit juste après la question.
+- `GRADE={sat:.2,teinte:[...],sobre:1}` dans `scenes.js` : couleurs éteintes, seuls les jaunes et rouges vifs restent, sous-titres sobres. Sans `GRADE`, les anciens épisodes ne changent pas.
+- S'inspirer du style, jamais recopier les dessins, le texte ou le sujet d'un autre compte.

@@ -5,7 +5,7 @@
 | 1 | 2026-12-28 23:49 | Pompéi, le boulanger et les 81 pains | 34 s | Tu nais boulanger à Pompéi… | 624 (à 12 h) | 6,8 s | 8 % | 1 |
 | 2 | 2026-12-29 09:24 (publiée à la demande du propriétaire, compte comme l'épisode du 29/12) | Paris 1348, la peste et les planètes | 29 s | Tu nais à Paris en 1348… | 645 (à 5 h 30, plafonne) | 9,3 s | 20 % | 0 |
 | 3 | 2026-12-29 15:01 (demande du propriétaire, 2e épisode du jour) | Pirates, vers 1720 | 24 s | Tu nais aux Caraïbes… | 183 (à 4 h 30) | 5,9 s | 12 % | 1 |
-| 4 | prête le 29/12 à 19 h 50, pas encore publiée | Gévaudan 1765, la Bête | 33 s | Tu nais dans le Gévaudan… | | | | |
+| 4 | prête le 29/12 à 20 h 05, PAS publiée : le propriétaire veut la sortir sur un autre compte | Gévaudan 1765, la Bête | 34 s | Tu nais dans le Gévaudan… | | | | |
 
 ## Leçons
 - Provisoire (29/12, 15 min après publication, 61 vues) : 5,4 s regardées en moyenne sur 34 s. Les départs semblent arriver juste après le globe (fini à 4,6 s). À tester dans l'épisode 2 : globe raccourci et moment fort dès les premières secondes. À confirmer avec les chiffres complets.
@@ -35,6 +35,7 @@
 - Relevé du 29/12 à 19 h 25 : Pompéi 627 vues, 6,8 s ; Paris 646 vues, 9,4 s ; Pirates 183 vues, 5,9 s. Moins de 48 h : pas de verdict, pas de nouvelle leçon.
 - Épisode 4 : voix Chatterbox à la demande du propriétaire (29/12), car il ne restait que 387 crédits ElevenLabs. Durée allongée à sa demande (33 s). Avec la voix, la durée, le globe plus court et les bruitages, 4 choses changent à la fois : on ne saura pas laquelle a joué.
 - Directeur, épisode 4, 1er tour : accroche 7, clarté 7, dessin 6, rythme 7, fin 6, CORRIGER. Les 3 corrections sont faites (bras dans la gueule, fin plus grande, son dégagé), pas de nouvelle note.
+- 29/12, 20 h : le propriétaire a refusé la 1re version de l'épisode 4 et demandé le style de la vidéo de @volska.ya : globe de jour avec aiguille fixe et pays allumé, lieu dit à voix haute, couleurs éteintes avec un accent jaune et rouge, sous-titres sobres. Fait avec nos propres dessins. Il veut changer de compte : ne rien publier de cet épisode sur @dilemme.de.ouf sans son accord.
 
 ## Idées suivantes
 - Voir LABO.md : scripts prêts et idées en réserve

@@ -1,6 +1,6 @@
 // node moteur/rendu.js DOSSIER still 1 5 9   |   node moteur/rendu.js DOSSIER infos   |   node moteur/rendu.js DOSSIER imgDebut imgFin sortie.mp4
 const path=require('path'),fs=require('fs'),{spawn}=require('child_process');const {createCanvas}=require('@napi-rs/canvas');
-const dir=path.resolve(process.argv[2]);const D=require('./draw.js');const {g,cv,INK,cl,lerp,hash,S}=D;const {SC,DUR,TITRE,DYN}=require(path.join(dir,'scenes.js'));
+const dir=path.resolve(process.argv[2]);const D=require('./draw.js');const {g,cv,INK,cl,lerp,hash,S}=D;const {SC,DUR,TITRE,DYN,GRADE}=require(path.join(dir,'scenes.js'));
 const FPS=30,W=1080,H=1920,words=JSON.parse(fs.readFileSync(path.join(dir,'words.json')));
 const cut=SC.map(s=>({t:s[0],nom:s[1].split('/')[0],tr:s[1].split('/')[1]||'coupe',f:s[2]}));
 // duree (avant, apres) la coupe
@@ -15,11 +15,15 @@ function dyn(t){let i=cut.length-1;while(cut[i].t>t+1e-4)i--;const c=cut[i];let 
  for(const [d,f] of DYN.batterie||[]){if(t<d||t>f)continue;const p=60/(DYN.bpm||150)/2,u=(t-d)/p,b=Math.floor(u)%8;const o=[0,3,6].filter(q=>q<=b).pop(),q=(u%8-o)*p;z+=.022*Math.exp(-q*13)}
  if(c.nom!='globe'){x+=Math.sin(t*2.3+i)*7;y+=Math.sin(t*3.1+i*2)*6;a=Math.sin(t*1.7+i*3)*.006}
  if(z<1.0151&&!x&&!y)return;grab(gb,cv);const m=1+Math.max(Math.abs(x),Math.abs(y))/900*(z<1.05?1:0);z*=m;g.setTransform(z*Math.cos(a),z*Math.sin(a),-z*Math.sin(a),z*Math.cos(a),540-540*z+x+540*z*0,820-820*z+y);g.drawImage(B,0,0);reset()}
-function cap(t){let i=caps.length-1;while(i>0&&caps[i].s>t+.03)i--;const c=caps[i];if(!c||t<caps[0].s-.05)return;const ws=c.w.map(w=>w.t.replace(/[.,]$/,'').toUpperCase());let z=104;g.font=z+'px Pop';const sum=()=>ws.reduce((a,w)=>a+g.measureText(w).width,0)+(ws.length-1)*z*.36;let tw=sum();if(tw>920){z*=920/tw;g.font=z+'px Pop';tw=sum()}
+// GRADE.sobre : sous-titres blancs a empattements, plus petits, sans rebond
+function capSobre(t){let i=caps.length-1;while(i>0&&caps[i].s>t+.03)i--;const c=caps[i];if(!c||t<caps[0].s-.05)return;g.save();g.textAlign='center';g.lineJoin='round';let z=80;const x=c.w.map(w=>w.t).join(' ');g.font=z+'px Serif2';const m=g.measureText(x).width;if(m>940){z*=940/m;g.font=z+'px Serif2'}g.lineWidth=20;g.strokeStyle='rgba(8,8,16,.9)';g.strokeText(x,540,1410);g.fillStyle=c.w.some(w=>w.p&&t>=w.s-.03)?'#ffd23f':'#fff';g.fillText(x,540,1410);g.restore()}
+function cap(t){if(GRADE&&GRADE.sobre)return capSobre(t);let i=caps.length-1;while(i>0&&caps[i].s>t+.03)i--;const c=caps[i];if(!c||t<caps[0].s-.05)return;const ws=c.w.map(w=>w.t.replace(/[.,]$/,'').toUpperCase());let z=104;g.font=z+'px Pop';const sum=()=>ws.reduce((a,w)=>a+g.measureText(w).width,0)+(ws.length-1)*z*.36;let tw=sum();if(tw>920){z*=920/tw;g.font=z+'px Pop';tw=sum()}
  const k=cl((t-c.s+.03)*9);let s=.8+.2*k+.12*Math.sin(k*Math.PI);const fw=c.w.find(w=>w.p&&t>=w.s-.03),fa=fw?t-fw.s+.03:9,fk=Math.max(0,1-fa/.32);if(fw)s*=1.16+.3*fk*fk;if(tw*s>1000)s=1000/tw;g.save();g.translate(540+(hash(Math.floor(t*30))-.5)*34*fk,1440+(hash(Math.floor(t*30)+3)-.5)*34*fk);g.rotate((c.w[0].s*7%2>1?1:-1)*(fw?.045:.012));g.scale(s,s);let x=-tw/2;g.textAlign='left';g.lineJoin='round';const xs=ws.map(w=>{const q=x;x+=g.measureText(w).width+z*.36;return q});ws.forEach((w,j)=>{g.lineWidth=30;g.strokeStyle=INK;g.strokeText(w,xs[j],0)});ws.forEach((w,j)=>{const on=t>=c.w[j].s-.03&&(j==ws.length-1||t<c.w[j+1].s-.03);g.fillStyle=c.w[j].p&&t>=c.w[j].s-.03?'#ff4326':on?'#ffd23f':'#fff';g.fillText(w,xs[j],0)});g.restore()}
 const vg=g.createRadialGradient(540,850,620,540,900,1300);vg.addColorStop(0,'rgba(0,0,0,0)');vg.addColorStop(1,'rgba(8,2,24,.62)');
 const reset=()=>{g.setTransform(1,0,0,1,0,0);g.globalAlpha=1;g.globalCompositeOperation='source-over'};
-function scene(i,t){globalThis.T=t;reset();g.save();cut[i].f(t-cut[i].t,(cut[i+1]?cut[i+1].t:DUR)-cut[i].t);g.restore();reset();g.fillStyle=vg;g.fillRect(0,0,W,H)}
+// GRADE={sat:.2,teinte:[.93,.98,1.06]} (facultatif) : couleurs eteintes, sauf les jaunes et rouges vifs qui restent l'accent ; le globe n'est pas touche
+function eteint(){const im=g.getImageData(0,0,W,H),p=im.data,k=GRADE.sat,[a,b,c]=GRADE.teinte;for(let i=0;i<p.length;i+=4){const r=p[i],v=p[i+1],u=p[i+2];if((r>205&&v>125&&u<95&&r-u>140)||(r>185&&v<85&&u<85))continue;const l=.3*r+.59*v+.11*u;p[i]=(l+(r-l)*k)*a;p[i+1]=(l+(v-l)*k)*b;p[i+2]=(l+(u-l)*k)*c}g.putImageData(im,0,0)}
+function scene(i,t){globalThis.T=t;reset();g.save();cut[i].f(t-cut[i].t,(cut[i+1]?cut[i+1].t:DUR)-cut[i].t);g.restore();reset();if(GRADE&&cut[i].nom!='globe')eteint();g.fillStyle=vg;g.fillRect(0,0,W,H)}
 const grab=(x,c)=>{x.setTransform(1,0,0,1,0,0);x.globalAlpha=1;x.clearRect(0,0,W,H);x.drawImage(c,0,0)};
 function flou(n,f){for(let j=0;j<n;j++){g.globalAlpha=1/(j+1);f(j/(n-1)-.5)}g.globalAlpha=1}
 function pose(tr,k,sens){// k 0..1 : intensite ; sens 1 = sortie, -1 = entree

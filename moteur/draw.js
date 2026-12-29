@@ -1,5 +1,6 @@
 const {createCanvas,GlobalFonts}=require('@napi-rs/canvas');
 GlobalFonts.registerFromPath('/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf','Pop');
+const SE='/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf';if(require('fs').existsSync(SE))GlobalFonts.registerFromPath(SE,'Serif2');
 const W=1080,H=1920,INK='#150e22';const cv=createCanvas(W,H),g=cv.getContext('2d');
 const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),lerp=(a,b,k)=>a+(b-a)*k,ss=(a,b,x)=>{x=cl((x-a)/(b-a));return x*x*(3-2*x)};
 const hash=i=>{const x=Math.sin(i*127.1+311.7)*43758.5453;return x-Math.floor(x)};
