@@ -181,3 +181,10 @@ Le directeur reste le contrôle final de l'épisode de 17 h 37.
 - `finir` doit afficher au moins 3,5 moments par seconde et aucun trou de plus de 1,2 s.
 - Garder du contraste : un vrai silence de 0,3 à 0,5 s avant le plus gros choc, et une scène plus calme au milieu. Si tout est fort tout le temps, plus rien ne frappe.
 - Contrôler les images juste après chaque recadrage : ni bord vide, ni texte coupé, ni texte du décor caché par les sous-titres.
+
+## Voix Chatterbox, gratuite (demandée par le propriétaire le 29/12)
+- Quand ElevenLabs n'a plus assez de crédits. Installation en 1 à 2 min : venv, `torch==2.6.0` et `torchaudio==2.6.0` (CPU), puis `chatterbox-tts` sans dépendances et ses paquets ; modèle sur huggingface.co/ResembleAI/chatterbox (`t3_mtl23ls_v2`, `s3gen.pt`, `ve.pt`, `conds.pt`, `grapheme_mtl_merged_expanded_v1.json`, `Cangjie5_TC.json`). Compter 30 à 45 s de calcul par phrase.
+- Une phrase par fichier, langue `fr`, exaggeration 0,5, cfg_weight 0,5, temperature 0,7. Les phrases de moins de 5 mots sortent souvent mal : les allonger un peu.
+- Astuce : assembler 3 ou 4 phrases réussies de cette voix et les donner en référence (`prepare_conditionals`) pour garder un bon accent français. Ne jamais cloner Hugo ni la voix de quelqu'un.
+- Réécouter chaque phrase avec l'outil, couper le bruit ajouté après la phrase, puis `episodes/04-gevaudan/voix.py` fait `voice.wav` et `words.json`. Les scènes se calent toutes seules (`P(n)`).
+- `controle_son.py` coupe des mots sur les longs passages : confirmer phrase par phrase.

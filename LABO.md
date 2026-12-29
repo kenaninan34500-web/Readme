@@ -3,7 +3,7 @@
 **Dernier passage : 29/12/2026, 11 h 48 (heure de Paris).** Abonnés : 2.
 
 ## PROCHAIN ÉPISODE CONSEILLÉ : Gévaudan, la Bête (épisode 4)
-Statut : jamais traité. Vraie date : 12 janvier 1765.
+Statut : SCRIPT UTILISÉ le 29/12 au soir (épisode 4, version allongée). Vraie date : 12 janvier 1765.
 
 > Où vas-tu naître, cette fois ? Une bête te fixe ! Elle a déjà tué des enfants. Et toi, tu n'as que onze ans. Tu gardes le troupeau, dans le Gévaudan. Tes amis et toi, vous avez des bâtons. Soudain, elle bondit ! Elle attrape le plus petit, par le bras. Elle l'emporte ! Un copain crie : on s'enfuit ! Toi, tu serres ton bâton. Tu sauves ta peau… ou tu vas le chercher ?
 

@@ -4,7 +4,8 @@
 |---|---|---|---|---|---|---|---|---|
 | 1 | 2026-12-28 23:49 | Pompéi, le boulanger et les 81 pains | 34 s | Tu nais boulanger à Pompéi… | 624 (à 12 h) | 6,8 s | 8 % | 1 |
 | 2 | 2026-12-29 09:24 (publiée à la demande du propriétaire, compte comme l'épisode du 29/12) | Paris 1348, la peste et les planètes | 29 s | Tu nais à Paris en 1348… | 645 (à 5 h 30, plafonne) | 9,3 s | 20 % | 0 |
-| 3 | 2026-12-29 15:01 (demande du propriétaire, 2e épisode du jour) | Pirates, vers 1720 | 24 s | Tu nais aux Caraïbes… | à lire | | | |
+| 3 | 2026-12-29 15:01 (demande du propriétaire, 2e épisode du jour) | Pirates, vers 1720 | 24 s | Tu nais aux Caraïbes… | 183 (à 4 h 30) | 5,9 s | 12 % | 1 |
+| 4 | prête le 29/12 à 19 h 50, pas encore publiée | Gévaudan 1765, la Bête | 33 s | Tu nais dans le Gévaudan… | | | | |
 
 ## Leçons
 - Provisoire (29/12, 15 min après publication, 61 vues) : 5,4 s regardées en moyenne sur 34 s. Les départs semblent arriver juste après le globe (fini à 4,6 s). À tester dans l'épisode 2 : globe raccourci et moment fort dès les premières secondes. À confirmer avec les chiffres complets.
@@ -30,6 +31,10 @@
 - Les bruitages des épisodes 1 à 3 étaient trop discrets : le mixage les baissait de moitié sous la voix. Corrigé le 29/12 (`present=1.3`). Pirates avait aussi 3 trous sans bruitage : 5,5-7,1 s, 16,8-19,9 s et 21,3-23,8 s.
 
 - Épisode 3 à 1 h 15 (171 vues, provisoire) : 1 s 61 %, 2 s 42 %, 3 s 35 %, 5 s 21 %, 9 s 14 %, 22 s 6 %. Temps moyen 5,0 s (21 %), vu en entier 9 %, 10 likes, 1 abonné. Moins bon que l'épisode 2 partout, alors que les 2,7 premières secondes sont presque identiques (même globe) : l'écart à 2 s vient donc surtout du public ou de l'horaire, pas du montage. Pari de 30 % à 9 s mal parti. Piste à vérifier : la peur et un proche en danger (Paris) retiendraient plus que l'aventure (pirates).
+
+- Relevé du 29/12 à 19 h 25 : Pompéi 627 vues, 6,8 s ; Paris 646 vues, 9,4 s ; Pirates 183 vues, 5,9 s. Moins de 48 h : pas de verdict, pas de nouvelle leçon.
+- Épisode 4 : voix Chatterbox à la demande du propriétaire (29/12), car il ne restait que 387 crédits ElevenLabs. Durée allongée à sa demande (33 s). Avec la voix, la durée, le globe plus court et les bruitages, 4 choses changent à la fois : on ne saura pas laquelle a joué.
+- Directeur, épisode 4, 1er tour : accroche 7, clarté 7, dessin 6, rythme 7, fin 6, CORRIGER. Les 3 corrections sont faites (bras dans la gueule, fin plus grande, son dégagé), pas de nouvelle note.
 
 ## Idées suivantes
 - Voir LABO.md : scripts prêts et idées en réserve

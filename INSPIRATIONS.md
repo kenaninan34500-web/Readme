@@ -12,3 +12,7 @@
 1. Danger dès la 1re seconde (épisode 2)
 2. Lieu et date dans la première phrase
 3. Fin en suspense qui annonce l'épisode suivant
+
+## Envoyés par le propriétaire le 29/12/2026
+- Vidéo de @volska.ya (Laos, 91 s, vues inconnues) : même question et globe au début. Peu de couleurs avec un seul accent vif, récit calme, un objet simple qui revient (la cuillère), une histoire qui boucle 23 ans plus tard, vrais chiffres, puis « vérifie par toi-même ». À tester un par un : objet qui revient, boucle, fait à vérifier. Ne pas copier dessins, texte ni sujet.
+- @random_spawn6 : page TikTok fermée aux outils automatiques, pas vue. Demander une vidéo enregistrée.
