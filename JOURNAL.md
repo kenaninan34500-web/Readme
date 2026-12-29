@@ -27,6 +27,8 @@
 - Aucune nouvelle leçon : moins de 48 h, seulement 2 vidéos, et sujet, texte, durée et heure ont changé en même temps. L'épisode 2 retient mieux à 5 s, sans qu'on sache pourquoi. Environ la moitié des gens partent avant 2 s dans les deux cas.
 - « Vu en entier » (19,5 %) et présence à la dernière seconde (11 %) sont deux mesures différentes : ne pas les mélanger.
 
+- Les bruitages des épisodes 1 à 3 étaient trop discrets : le mixage les baissait de moitié sous la voix. Corrigé le 29/12 (`present=1.3`). Pirates avait aussi 3 trous sans bruitage : 5,5-7,1 s, 16,8-19,9 s et 21,3-23,8 s.
+
 ## Idées suivantes
 - Voir LABO.md : scripts prêts et idées en réserve
 - Versailles, côté domestiques
