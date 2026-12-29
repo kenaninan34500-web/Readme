@@ -3,8 +3,8 @@
 | N° | Publié le | Sujet | Durée | Description | Vues | Temps moyen | Vu en entier | Abonnés gagnés |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 2026-12-28 23:49 | Pompéi, le boulanger et les 81 pains | 34 s | Tu nais boulanger à Pompéi… | 624 (à 12 h) | 6,8 s | 8 % | 1 |
-| 2 | 2026-12-29 09:24 (publiée à la demande du propriétaire, compte comme l'épisode du 29/12) | Paris 1348, la peste et les planètes | 29 s | Tu nais à Paris en 1348… | 639 (à 2 h 30) | 9,3 s | 19,5 % | 0 |
-| 3 | prévue le 2026-12-29 à 15:00 (demande du propriétaire, envoi depuis la conversation principale) | Pirates, vers 1720 | 24 s | Tu nais aux Caraïbes… | à lire | | | |
+| 2 | 2026-12-29 09:24 (publiée à la demande du propriétaire, compte comme l'épisode du 29/12) | Paris 1348, la peste et les planètes | 29 s | Tu nais à Paris en 1348… | 645 (à 5 h 30, plafonne) | 9,3 s | 20 % | 0 |
+| 3 | 2026-12-29 15:01 (demande du propriétaire, 2e épisode du jour) | Pirates, vers 1720 | 24 s | Tu nais aux Caraïbes… | à lire | | | |
 
 ## Leçons
 - Provisoire (29/12, 15 min après publication, 61 vues) : 5,4 s regardées en moyenne sur 34 s. Les départs semblent arriver juste après le globe (fini à 4,6 s). À tester dans l'épisode 2 : globe raccourci et moment fort dès les premières secondes. À confirmer avec les chiffres complets.
