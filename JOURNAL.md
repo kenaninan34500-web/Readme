@@ -5,7 +5,7 @@
 | 1 | 2026-12-28 23:49 | Pompéi, le boulanger et les 81 pains | 36 s | Tu nais boulanger à Pompéi… | 624 (à 12 h) | 6,8 s | 8 % | 1 |
 | 2 | 2026-12-29 09:24 (publiée à la demande du propriétaire, compte comme l'épisode du 29/12) | Paris 1348, la peste et les planètes | 29 s | Tu nais à Paris en 1348… | 645 (à 5 h 30, plafonne) | 9,3 s | 20 % | 0 |
 | 3 | 2026-12-29 15:01 (demande du propriétaire, 2e épisode du jour) | Pirates, vers 1720 | 24 s | Tu nais aux Caraïbes… | 183 (à 4 h 30) | 5,9 s | 12 % | 1 |
-| 4 | prête le 29/12 à 20 h 30, PAS publiée : le propriétaire veut la sortir sur un autre compte | Gévaudan 1765, la Bête | 34 s | Tu nais dans le Gévaudan… | | | | |
+| 4 | TENTATIVE DE PUBLICATION 2026-12-29 21:17 sur le compte « Où tu naîtra » (choisi par le propriétaire) | Gévaudan 1765, la Bête | 42 s | Tu nais dans le Gévaudan, en 1765… | | | | |
 
 ## Leçons
 - Provisoire (29/12, 15 min après publication, 61 vues) : 5,4 s regardées en moyenne sur 34 s. Les départs semblent arriver juste après le globe (fini à 4,6 s). À tester dans l'épisode 2 : globe raccourci et moment fort dès les premières secondes. À confirmer avec les chiffres complets.
