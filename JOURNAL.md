@@ -2,8 +2,8 @@
 
 | N° | Publié le | Sujet | Durée | Description | Vues | Temps moyen | Vu en entier | Abonnés gagnés |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 2026-12-28 23:49 | Pompéi, le boulanger et les 81 pains | 34 s | Tu nais boulanger à Pompéi… | 616 (à 9 h) | 6,7 s | 8 % | 1 |
-| 2 | 2026-12-29 09:24 (publiée à la demande du propriétaire, compte comme l'épisode du 29/12) | Paris 1348, la peste et les planètes | 29 s | Tu nais à Paris en 1348… | 582 (à 34 min) | 8,5 s | 16 % | 0 |
+| 1 | 2026-12-28 23:49 | Pompéi, le boulanger et les 81 pains | 34 s | Tu nais boulanger à Pompéi… | 624 (à 12 h) | 6,8 s | 8 % | 1 |
+| 2 | 2026-12-29 09:24 (publiée à la demande du propriétaire, compte comme l'épisode du 29/12) | Paris 1348, la peste et les planètes | 29 s | Tu nais à Paris en 1348… | 639 (à 2 h 30) | 9,3 s | 19,5 % | 0 |
 | 3 | prévue le 2026-12-29 à 15:00 (demande du propriétaire, envoi depuis la conversation principale) | Pirates, vers 1720 | 24 s | Tu nais aux Caraïbes… | à lire | | | |
 
 ## Leçons
@@ -23,7 +23,12 @@
 - Le propriétaire a refusé (29/12) l'essai avec le danger avant le globe : le globe reste en premier.
 - Épisode 3 : « tu » doit toujours montrer le héros, jamais un autre personnage ; un symbole ne doit pas contredire le mot (drapeau blanc = se rendre, pas trahir).
 
+- Relevé du labo, 29/12 à 11 h 50, 2 abonnés. Épisode 1 : 624 vues, 48 likes, 0 partage, 0 commentaire ; 2 s 48 %, 5 s 27 %, 9 s 16 %, 34 s 5 % ; 91 % « Pour toi ». Épisode 2 : 639 vues, 25 likes, 0 partage, 1 commentaire ; 2 s 53 %, 5 s 39 %, 9 s 25 %, 29 s 11 % ; 96 % « Pour toi ».
+- Aucune nouvelle leçon : moins de 48 h, seulement 2 vidéos, et sujet, texte, durée et heure ont changé en même temps. L'épisode 2 retient mieux à 5 s, sans qu'on sache pourquoi. Environ la moitié des gens partent avant 2 s dans les deux cas.
+- « Vu en entier » (19,5 %) et présence à la dernière seconde (11 %) sont deux mesures différentes : ne pas les mélanger.
+
 ## Idées suivantes
+- Voir LABO.md : scripts prêts et idées en réserve
 - Versailles, côté domestiques
 - Japon, village maudit
 - Sujets demandés en commentaire
@@ -32,12 +37,14 @@
 | Épisode | Ce qui change | Chiffre visé | Résultat à 48 h |
 |---|---|---|---|
 | 2 | Globe plus rapide avec titre-question, danger avant 3 s | Plus de 60 % encore là à 2 s (épisode 1 : 45 %) et temps moyen au-dessus de 6 s | à lire |
-| 3 | Moins d'explications entre 5 et 9 s, 24 s au lieu de 29 s | Plus de 30 % encore là à 9 s (épisode 2 : 22 %) | à lire |
+| 3 | Moins d'explications entre 5 et 9 s, 24 s au lieu de 29 s | Plus de 30 % encore là à 9 s (épisode 2 : 22 % à 34 min, 25 % à 2 h 30) | à lire |
+| 4 (conseillé) | Danger dit 1 s plus tôt, juste après la question ; globe arrêté à 1,2 s, lieu écrit | 60 % encore là à 2 s et 50 % à 3 s (épisode 2 : 53 % et 48 %) | à lire |
 
 ## Verdicts
 | Épisode | Verdict | Pourquoi |
 |---|---|---|
-| 1 | en attente (48 h) | premier signe : intro trop lente |
+| 1 | en attente (48 h le 30/12 à 23 h 49) | premier signe : intro trop lente |
+| 2 | en attente (48 h le 31/12 à 9 h 24) | |
 
 ## Notes du directeur
 | Épisode | Accroche | Clarté | Dessin | Rythme | Fin | Décision | Avait-il raison (48 h) ? |
