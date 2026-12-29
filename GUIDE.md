@@ -129,5 +129,7 @@ Un agent séparé (outil Agent, type general-purpose, un seul à la fois), qui n
 ## Miniature (demande du propriétaire)
 - La publication ne permet pas de choisir une miniature : la première image de la vidéo EST la miniature. Dans `scenes.js`, exporter `TITRE={haut:'PARIS, 1348',gros:['LA PESTE','EST CHEZ TOI']}` : elle s'affiche de 0 à 1 s, dès l'image 0.
 - 2 à 5 mots en gros, 2 lignes au plus, le lieu et la date dans le bandeau rouge. Derrière : le visage effrayé ou le danger, en gros plan, jamais un globe ni un décor vide.
+- Elle ne doit pas gêner l'accroche : la voix dit la même phrase que le titre, dès 0 s (« Tu cours, ou tu meurs ? »). Une seule idée à l'écran : les sous-titres sont coupés pendant la 1re seconde. L'image derrière bouge dès l'image 0, jamais un écran figé.
+- C'est un pari : si moins de gens restent à 2 s que sur l'épisode 1 (45 %), réduire le titre à 0,3 s ou l'enlever à l'épisode suivant.
 - Elle doit donner envie sans raconter la chute, et dire vrai. Même style à chaque épisode pour que le profil soit reconnaissable.
 - Regarder l'image 0 en petit (200 px de large) : tout doit rester lisible. Le directeur la note avec l'accroche.

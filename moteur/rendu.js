@@ -34,7 +34,7 @@ function frame(t){let i=cut.length-1;while(cut[i].t>t+1e-4)i--;const n=cut[i+1],
    else{const y=lerp(-160,2080,e);p.push([-60,-200]);p.push([1140,-200]);for(let j=14;j>=0;j--)p.push([j*82-30,y+(hash(j)-.5)*230+Math.sin(t*16+j)*26])}
    D.path(p,me.tr!='rideau');g.save();g.clip();g.drawImage(A,0,0);g.restore();D.path(p,me.tr!='rideau');g.lineJoin='round';if(me.tr=='cendre'){g.lineWidth=58;g.strokeStyle='#ff7a22';g.stroke();g.lineWidth=30;g.strokeStyle='#ffd56a';g.stroke()}g.lineWidth=20;g.strokeStyle=INK;g.stroke();
    if(me.tr=='cendre')for(let j=0;j<40;j++){g.fillStyle=j%3?'#ffb04a':'#3a2a30';g.beginPath();g.arc(hash(j)*1080,lerp(-160,2080,e)+(hash(j+5)-.3)*330,5+hash(j+8)*9,0,7);g.fill()}}}
- reset();titre(t);cap(t)}
+ reset();titre(t);if(!TITRE||t>=1)cap(t)}
 const m=process.argv[3];
 if(m=='infos')console.log(JSON.stringify({DUR,images:Math.round(DUR*FPS),coupes:cut.map(({t,nom,tr})=>({t,nom,tr}))}));
 else if(m=='still'){fs.mkdirSync(path.join(dir,'st'),{recursive:true});for(const t of process.argv.slice(4)){frame(+t);fs.writeFileSync(path.join(dir,'st',(+t).toFixed(2).padStart(5,'0')+'.jpg'),cv.toBuffer('image/jpeg',90))}}
