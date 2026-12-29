@@ -12,6 +12,8 @@ def grosse_caisse():t=b.tt(.32);return b.nrm(np.sin(2*np.pi*(46*t+95*(1-np.exp(-
 def caisse_claire():t=b.tt(.22);return b.nrm(.55*np.sin(2*np.pi*190*t)*np.exp(-t*24)+b.nrm(b.flt(b.nz(.22),900,7500))*np.exp(-t*20))
 def charley(d=.05):return b.nrm(b.flt(b.nz(d),6500,14000))*np.exp(-b.tt(d)*75)
 def impact():return b.nrm(np.concatenate([grosse_caisse(),np.zeros(int(.35*SR))])+.55*np.pad(caisse_claire(),(0,int(.67*SR)))[:int(.32*SR)+int(.35*SR)]+.6*b.nrm(np.sin(2*np.pi*38*b.tt(.67+1e-6))[:int(.32*SR)+int(.35*SR)]*np.exp(-np.arange(int(.32*SR)+int(.35*SR))/SR*5)))
+def declic():t=b.tt(.07);return b.nrm(np.sin(2*np.pi*(900-5000*t)*t)*np.exp(-t*70)+.5*b.nrm(b.flt(b.nz(.07),1500,9000))*np.exp(-t*140))
+def bulle(f=620):t=b.tt(.06);return np.sin(2*np.pi*(f+3500*t)*t)*np.exp(-t*55)
 def pop():t=b.tt(.12);return np.sin(2*np.pi*(320+2600*t)*t)*np.exp(-t*28)
 TR=dict(zoom=(whoosh,.3),fouet=(whoosh,.34),fouetv=(whoosh,.34),rideau=(dechire,.22),iris=(pop,.2),cendre=(brule,.25),flash=(lambda:boom(1.2,50),.5),secousse=(lambda:boom(.8,55),.4))
 class Mix:
@@ -22,6 +24,7 @@ class Mix:
             if w.get('p'):s.put(impact(),w['s']-.02,.55)
         for c in s.info['coupes'][1:]:
             if c['tr'] in TR:f,v=TR[c['tr']];x=f();s.put(x,c['t']-(len(x)/SR/2 if f is whoosh else 0),v,b.rng.uniform(-.3,.3))
+        for t in s.info.get('sauts',[]):s.put(whoosh(.16),t-.08,.26,b.rng.uniform(-.6,.6));s.put(declic(),t,.2)
         s.compte=True
     def scene(s,nom):
         c=s.info['coupes'];i=[k['nom'] for k in c].index(nom);return c[i]['t'],(c[i+1]['t'] if i+1<len(c) else s.info['DUR'])
@@ -52,6 +55,11 @@ class Mix:
         for m in mots:
             q=[i for i,w in enumerate(s.words) if m.lower() in w['t'].lower()];assert q,'mot absent : '+m
             for i in q:s.prot.append((s.words[i]['s'],s.words[i+1]['s'] if i+1<len(s.words) else s.words[i]['s']+.8))
+    def sous_titres(s,v=.07):
+        """petit son a chaque nouveau sous-titre, hauteur variee"""
+        c0=s.compte;s.compte=False
+        for i,t in enumerate(s.info.get('titres',[])):s.put(bulle(520+90*(i*3%5)),t-.02,v,(i%3-1)*.3)
+        s.compte=c0
     def bilan(s):
         """densite des bruitages choisis a la main (hors transitions, mots forts et batterie)"""
         t=sorted(set(round(x,1) for x in s.t));D=s.info['DUR'];g=[(a,z) for a,z in zip([0]+t,t+[D]) if z-a>1.2]

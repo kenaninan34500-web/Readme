@@ -1,6 +1,6 @@
 // node moteur/rendu.js DOSSIER still 1 5 9   |   node moteur/rendu.js DOSSIER infos   |   node moteur/rendu.js DOSSIER imgDebut imgFin sortie.mp4
 const path=require('path'),fs=require('fs'),{spawn}=require('child_process');const {createCanvas}=require('@napi-rs/canvas');
-const dir=path.resolve(process.argv[2]);const D=require('./draw.js');const {g,cv,INK,cl,lerp,hash,S}=D;const {SC,DUR,TITRE}=require(path.join(dir,'scenes.js'));
+const dir=path.resolve(process.argv[2]);const D=require('./draw.js');const {g,cv,INK,cl,lerp,hash,S}=D;const {SC,DUR,TITRE,DYN}=require(path.join(dir,'scenes.js'));
 const FPS=30,W=1080,H=1920,words=JSON.parse(fs.readFileSync(path.join(dir,'words.json')));
 const cut=SC.map(s=>({t:s[0],nom:s[1].split('/')[0],tr:s[1].split('/')[1]||'coupe',f:s[2]}));
 // duree (avant, apres) la coupe
@@ -8,6 +8,13 @@ const DT={coupe:[0,0],zoom:[.13,.2],fouet:[.13,.17],fouetv:[.13,.17],rideau:[0,.
 const A=createCanvas(W,H),ga=A.getContext('2d'),B=createCanvas(W,H),gb=B.getContext('2d');
 const caps=[];let c=null;for(const w of words){if(/^[?!]$/.test(w.t)){c.w[c.w.length-1].t+=' '+w.t;c.close=1;continue}if(!c||c.close||c.w.length>=3||(c.w.map(x=>x.t).join(' ')+w.t).length>15){c={w:[],s:w.s};caps.push(c)}c.w.push({...w});if(/[.,…]$/.test(w.t))c.close=1}
 const FORTS=words.filter(w=>w.p).map(w=>w.s);
+// DYN={bpm:150,batterie:[[debut,fin],...]} : pulsation sur la batterie, camera vivante, recadrages secs dans les plans longs
+const JUMPS=[];if(DYN)cut.forEach((c,i)=>{if(c.nom=='globe'||c.nom=='choix')return;const z=cut[i+1]?cut[i+1].t:DUR,d=z-c.t;if(d<1.25)return;const n=Math.max(2,Math.round(d/.8));for(let k=1;k<n;k++){let t=c.t+d*k/n;const w=words.find(w=>w.s>t-.22&&w.s<t+.3);if(w)t=w.s-.03;if(z-t>.35&&t-c.t>.42&&!JUMPS.some(j=>Math.abs(j-t)<.55))JUMPS.push(+t.toFixed(3))}});
+function dyn(t){let i=cut.length-1;while(cut[i].t>t+1e-4)i--;const c=cut[i];let z=1.015,x=0,y=0,a=0;const js=JUMPS.filter(j=>j>=c.t&&j<=t),k=js.length;
+ if(k%2){z+=.15;x=(hash(i*7+k)-.5)*90;y=70}if(k){const q=Math.max(0,1-(t-js[k-1])/.16);z+=.07*q*q}
+ for(const [d,f] of DYN.batterie||[]){if(t<d||t>f)continue;const p=60/(DYN.bpm||150)/2,u=(t-d)/p,b=Math.floor(u)%8;const o=[0,3,6].filter(q=>q<=b).pop(),q=(u%8-o)*p;z+=.022*Math.exp(-q*13)}
+ if(c.nom!='globe'){x+=Math.sin(t*2.3+i)*7;y+=Math.sin(t*3.1+i*2)*6;a=Math.sin(t*1.7+i*3)*.006}
+ if(z<1.0151&&!x&&!y)return;grab(gb,cv);const m=1+Math.max(Math.abs(x),Math.abs(y))/900*(z<1.05?1:0);z*=m;g.setTransform(z*Math.cos(a),z*Math.sin(a),-z*Math.sin(a),z*Math.cos(a),540-540*z+x+540*z*0,820-820*z+y);g.drawImage(B,0,0);reset()}
 function cap(t){let i=caps.length-1;while(i>0&&caps[i].s>t+.03)i--;const c=caps[i];if(!c||t<caps[0].s-.05)return;const ws=c.w.map(w=>w.t.replace(/[.,]$/,'').toUpperCase());let z=104;g.font=z+'px Pop';const sum=()=>ws.reduce((a,w)=>a+g.measureText(w).width,0)+(ws.length-1)*z*.36;let tw=sum();if(tw>920){z*=920/tw;g.font=z+'px Pop';tw=sum()}
  const k=cl((t-c.s+.03)*9);let s=.8+.2*k+.12*Math.sin(k*Math.PI);const fw=c.w.find(w=>w.p&&t>=w.s-.03),fa=fw?t-fw.s+.03:9,fk=Math.max(0,1-fa/.32);if(fw)s*=1.16+.3*fk*fk;if(tw*s>1000)s=1000/tw;g.save();g.translate(540+(hash(Math.floor(t*30))-.5)*34*fk,1440+(hash(Math.floor(t*30)+3)-.5)*34*fk);g.rotate((c.w[0].s*7%2>1?1:-1)*(fw?.045:.012));g.scale(s,s);let x=-tw/2;g.textAlign='left';g.lineJoin='round';const xs=ws.map(w=>{const q=x;x+=g.measureText(w).width+z*.36;return q});ws.forEach((w,j)=>{g.lineWidth=30;g.strokeStyle=INK;g.strokeText(w,xs[j],0)});ws.forEach((w,j)=>{const on=t>=c.w[j].s-.03&&(j==ws.length-1||t<c.w[j+1].s-.03);g.fillStyle=c.w[j].p&&t>=c.w[j].s-.03?'#ff4326':on?'#ffd23f':'#fff';g.fillText(w,xs[j],0)});g.restore()}
 const vg=g.createRadialGradient(540,850,620,540,900,1300);vg.addColorStop(0,'rgba(0,0,0,0)');vg.addColorStop(1,'rgba(8,2,24,.62)');
@@ -35,11 +42,11 @@ function frame(t){let i=cut.length-1;while(cut[i].t>t+1e-4)i--;const n=cut[i+1],
    else{const y=lerp(-160,2080,e);p.push([-60,-200]);p.push([1140,-200]);for(let j=14;j>=0;j--)p.push([j*82-30,y+(hash(j)-.5)*230+Math.sin(t*16+j)*26])}
    D.path(p,me.tr!='rideau');g.save();g.clip();g.drawImage(A,0,0);g.restore();D.path(p,me.tr!='rideau');g.lineJoin='round';if(me.tr=='cendre'){g.lineWidth=58;g.strokeStyle='#ff7a22';g.stroke();g.lineWidth=30;g.strokeStyle='#ffd56a';g.stroke()}g.lineWidth=20;g.strokeStyle=INK;g.stroke();
    if(me.tr=='cendre')for(let j=0;j<40;j++){g.fillStyle=j%3?'#ffb04a':'#3a2a30';g.beginPath();g.arc(hash(j)*1080,lerp(-160,2080,e)+(hash(j+5)-.3)*330,5+hash(j+8)*9,0,7);g.fill()}}}
- reset();for(const f of FORTS){const q=t-f+.03;if(q<0||q>.34)continue;const k=Math.pow(1-q/.34,2),z=1+.2*k;grab(gb,cv);flou(5,u=>{const s=z*(1+u*.07*k);g.setTransform(s,0,0,s,540*(1-s)+(hash(Math.floor(t*30))-.5)*40*k,800*(1-s)+(hash(Math.floor(t*30)+5)-.5)*40*k);g.drawImage(B,0,0)});reset();
+ reset();if(DYN)dyn(t);for(const f of FORTS){const q=t-f+.03;if(q<0||q>.34)continue;const k=Math.pow(1-q/.34,2),z=1+.2*k;grab(gb,cv);flou(5,u=>{const s=z*(1+u*.07*k);g.setTransform(s,0,0,s,540*(1-s)+(hash(Math.floor(t*30))-.5)*40*k,800*(1-s)+(hash(Math.floor(t*30)+5)-.5)*40*k);g.drawImage(B,0,0)});reset();
   g.fillStyle=`rgba(255,248,225,${.85*k})`;const b=Math.floor(t*30);for(let i=0;i<34;i++){const a=i/34*6.283+hash(i+b)*.12,r=760+hash(i*3+b)*330;g.beginPath();g.moveTo(540+Math.cos(a-.014)*1500,800+Math.sin(a-.014)*1500);g.lineTo(540+Math.cos(a)*r,800+Math.sin(a)*r);g.lineTo(540+Math.cos(a+.014)*1500,800+Math.sin(a+.014)*1500);g.fill()}}
  reset();titre(t);if(!TITRE||t>=(TITRE.fin||1))cap(t)}
 const m=process.argv[3];
-if(m=='infos')console.log(JSON.stringify({DUR,images:Math.round(DUR*FPS),coupes:cut.map(({t,nom,tr})=>({t,nom,tr}))}));
+if(m=='infos')console.log(JSON.stringify({DUR,images:Math.round(DUR*FPS),coupes:cut.map(({t,nom,tr})=>({t,nom,tr})),sauts:JUMPS,titres:caps.map(c=>c.s)}));
 else if(m=='still'){fs.mkdirSync(path.join(dir,'st'),{recursive:true});for(const t of process.argv.slice(4)){frame(+t);fs.writeFileSync(path.join(dir,'st',(+t).toFixed(2).padStart(5,'0')+'.jpg'),cv.toBuffer('image/jpeg',90))}}
 else{const f=spawn('ffmpeg',['-v','error','-y','-f','rawvideo','-pix_fmt','rgba','-s','1080x1920','-r',''+FPS,'-i','-','-c:v','libx264','-preset','veryfast','-crf','21','-pix_fmt','yuv420p','-bf','0',process.argv[5]],{stdio:['pipe','inherit','inherit']});f.on('exit',c=>process.exitCode=c);
 (async()=>{for(let i=+m;i<+process.argv[4];i++){frame(i/FPS);if(!f.stdin.write(Buffer.from(cv.data())))await new Promise(r=>f.stdin.once('drain',r))}f.stdin.end()})()}

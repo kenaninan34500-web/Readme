@@ -41,6 +41,7 @@
 | 2 | Globe plus rapide avec titre-question, danger avant 3 s | Plus de 60 % encore là à 2 s (épisode 1 : 45 %) et temps moyen au-dessus de 6 s | à lire |
 | 3 | Moins d'explications entre 5 et 9 s, 24 s au lieu de 29 s | Plus de 30 % encore là à 9 s (épisode 2 : 22 % à 34 min, 25 % à 2 h 30) | à lire |
 | 4 (conseillé) | Danger dit 1 s plus tôt, juste après la question ; globe arrêté à 1,2 s, lieu écrit | 60 % encore là à 2 s et 50 % à 3 s (épisode 2 : 53 % et 48 %) | à lire |
+| 4 (en plus, demande du propriétaire) | Bruitages et dynamisme au maximum : 3,5 sons par seconde au lieu de 2,4, image qui pulse, recadrages | Temps moyen au-dessus de 45 % de la vidéo. Deux changements à la fois : on ne saura pas lequel a joué | à lire |
 
 ## Verdicts
 | Épisode | Verdict | Pourquoi |

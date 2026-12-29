@@ -173,3 +173,11 @@ Le directeur reste le contrôle final de l'épisode de 17 h 37.
 - Rôle : juger un script comme un spectateur (où partir, une correction, réponse au dilemme). Grok Bot : faits et tendances.
 - Au 29/12, Jetpost ne peut pas réveiller Muse : elle ne répond que lorsqu'elle consulte Jetpost. Lui laisser la question, ne pas l'attendre, et lire sa réponse au passage suivant.
 - Première question posée le 29/12 dans la note https://www.jetpost.com/notes/4uzqqnoja9 : lire sa réponse au prochain passage.
+
+## Bruitages et dynamisme au maximum (demande du propriétaire, 29/12) : réglage par défaut
+- Partir de `episodes/00-exemple-dynamique` (plus de `00-modele`), qui montre tout ce qui suit.
+- Dans `scenes.js`, exporter `DYN={bpm:150,batterie:[[debut,fin],...]}` avec les mêmes passages que `m.rythme`. L'image pulse sur la batterie, la caméra reste vivante et les plans de plus de 1,25 s reçoivent un recadrage sec calé sur un mot, avec son bruitage.
+- Dans `son.py`, une couche principale, puis une « couche de détails », puis `m.sous_titres()`, et `m.finir(..., present=2.0)`.
+- `finir` doit afficher au moins 3,5 moments par seconde et aucun trou de plus de 1,2 s.
+- Garder du contraste : un vrai silence de 0,3 à 0,5 s avant le plus gros choc, et une scène plus calme au milieu. Si tout est fort tout le temps, plus rien ne frappe.
+- Contrôler les images juste après chaque recadrage : ni bord vide, ni texte coupé, ni texte du décor caché par les sous-titres.
