@@ -133,3 +133,5 @@ Un agent séparé (outil Agent, type general-purpose, un seul à la fois), qui n
 - C'est un pari : si moins de gens restent à 2 s que sur l'épisode 1 (45 %), réduire le titre à 0,3 s ou l'enlever à l'épisode suivant.
 - Elle doit donner envie sans raconter la chute, et dire vrai. Même style à chaque épisode pour que le profil soit reconnaissable.
 - Regarder l'image 0 en petit (200 px de large) : tout doit rester lisible. Le directeur la note avec l'accroche.
+
+- Exemple d ouverture avec miniature : `episodes/00-exemple-ouverture` (envoyé au propriétaire le 29/12, avis en attente).
