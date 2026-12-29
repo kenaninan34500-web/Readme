@@ -1,42 +1,49 @@
+"""Son sobre, inspire de la video envoyee par le proprietaire : nappe grave continue, pas de batterie, un vrai bruit par action, un choc grave aux moments forts."""
 import sys,os,json,numpy as np
 H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,H+'/../../moteur')
+import mixage
 from mixage import Mix,boom,whoosh
 from bruitages import *
+from scipy.signal import butter,sosfilt
+mixage.impact=lambda:boom(1.1,44)*.55            # mots forts : simple choc grave
+mixage.declic=lambda:np.zeros(100)               # pas de clic aux recadrages
 m=Mix(H);W=json.load(open(H+'/words.json'))
 def mot(ph,x):return next(w['s'] for w in W if w['ph']==ph and x in w['t'].lower())
 def clic(f=1500):t=tt(.05);return np.sin(2*np.pi*f*t)*np.exp(-t*110)
 def grogne(d=1.2):
     t=tt(d);f=62+10*np.sin(2*np.pi*2.3*t);p=np.cumsum(f)/SR;return fades(nrm(flt((np.mod(p,1)<.25).astype(float)*(1+.5*nz(d))*(.6+.4*np.sin(2*np.pi*27*t)),70,900)),.05,.2)
+def nappe(d,base=55,tension=0):
+    """nappe grave originale : accord mineur tres lent, souffle sourd"""
+    t=tt(d);o=np.zeros(len(t))
+    for r,a in((1,1),(1.5,.5),(2,.4),(2.378,.3),(3,.16))+(((2.119,.3),(4.238,.1)) if tension else ()):
+        for q in(-.35,.35):o+=a*np.sin(2*np.pi*(base*r+q*r)*t+r+q)*(.75+.25*np.sin(2*np.pi*(.11+.04*r)*t+r))
+    return fades(nrm(nrm(o)+.3*nrm(flt(nz(d),60,260))),.4,.6)
+D=m.info['DUR'];S=lambda n:m.scene(n)
 us=np.linspace(0,1,4000);av=(1-us)**2*(1-us*.15)*2.6*8
-for k in range(int(av[0]),0,-1):m.put(clic(),us[np.argmin(np.abs(av-k))]*1.28,.08)
-m.put(whoosh(.5),1.5,.2);m.put(coeur(.9,120),1.95,.3);m.put(son('vent_2',.9),1.7,.16);m.put(coeur(1,110),.2,.16);m.put(boom(1.2,48),1.28,.4);m.put(son('frappe_1',.4),1.28,.3);m.put(cloche(1,660),1.34,.12)
-S=lambda n:m.scene(n)
-a,z=S('yeux');m.ambiance(son('vent_1'),a,z,.2);m.put(grogne(z-a),a,.4);m.put(grave(1.2),a+.1,.3);m.put(son('souffle_1',.6),a+.7,.24)
-a,z=S('sabot');m.ambiance(son('vent_2'),a,z,.18);m.put(cloche(1.8,196),a+.05,.2);m.put(son('corbeau_1',.9),a+.6,.2,.5);m.put(son('frappe_1',.4),a,.25);m.put(coeur(.9,110),a+1.2,.3)
-a,z=S('toi');m.ambiance(son('vent_1'),a,z,.14);m.put(coeur(z-a,130),a,.34);m.put(grogne(1.1),a+.5,.28);m.put(boom(.8,55),mot(3,'onze'),.3);m.put(son('souffle_2',.5),a+.2,.2)
-a,z=S('troupeau');m.ambiance(son('vent_2'),a,z,.12);m.put(son('vache_1',1.3),a+.25,.24,-.5);m.put(son('mouton_1',.8),a+.9,.16,.5);m.put(son('frappe_2',.4),a+.3,.3);m.put(cloche(.8,740),a+.8,.12,.4);m.put(cloche(.8,830),a+1.3,.12,-.4);pass
+for k in range(int(av[0]),0,-1):m.put(clic(1100),us[np.argmin(np.abs(av-k))]*1.28,.07)
+m.put(boom(1.2,48),1.28,.45);m.put(son('frappe_1',.4),1.28,.24);m.put(whoosh(.5),1.4,.14)
+a=S('yeux')[0];b=S('bond')[0];c=S('nom')[0];e=S('choix')[0]
+m._add(m.amb,nappe(a+.4,65.4),0,.10,0);m._add(m.amb,nappe(b-a+.5,55),a,.27,0);m._add(m.amb,nappe(c-b+.5,49,1),b,.32,0);m._add(m.amb,nappe(D-c,46.2,1),c,.30,0)
+a,z=S('yeux');m.ambiance(son('vent_1'),a,z,.14);m.put(boom(1.5,40),a,.4);m.put(son('souffle_1',.6),a+.9,.18);m.put(grogne(z-a-.2),a+.25,.3)
+a,z=S('sabot');m.ambiance(son('vent_2'),a,z,.16);m.put(son('frappe_1',.4),a+.03,.26);m.put(son('corbeau_1',.9),z-.55,.14,.5)
+a,z=S('toi');m.ambiance(son('vent_1'),a,z,.12);m.put(coeur(z-a,85),a,.4);m.put(son('souffle_2',.5),a+.3,.16);m.put(grave(1),a+1.05,.24)
+a,z=S('troupeau');m.ambiance(son('vent_2'),a,z,.12);m.put(son('vache_1',1.3),a+.2,.2,-.5);m.put(cloche(.8,740),a+.7,.09,.4);m.put(son('mouton_1',.8),a+1.4,.12,.5);m.put(cloche(.8,830),a+1.8,.08,-.4)
 a,z=S('batons');m.ambiance(son('vent_1'),a,z,.12)
-for i in range(3):m.put(frappe(1),a+.22+i*.14,.34,(i-1)*.5)
-m.put(epee(.8),a+.7,.18);m.put(son('pas_1',.8),a+.9,.24);m.put(coeur(.8,130),a+1.5,.3)
-a,z=S('lame');m.ambiance(son('vent_2'),a,z,.12);m.put(epee(1.2),a+.3,.3);m.put(son('porte_1',.6),a+.05,.18);m.put(cloche(.9,880),a+.75,.14);m.put(grave(.8),a+1.1,.28)
-a,z=S('tourne');m.ambiance(son('vent_1'),a,z,.2)
-for i in range(int((z-a)/.24)):m.put(son('pas_2',.22),a+i*.24,.24,np.sin(i*.9)*.9)
-m.put(grogne(1.4),a+.3,.36,.6);m.put(whoosh(.5),a+.9,.24,-.5);m.put(son('souffle_1',.5),a+.1,.2);m.put(coeur(.8,140),z-.95,.3)
-a,z=S('bond');b=mot(8,'bondit');m.put(montee(.5),a+.05,.3);m.put(grogne(z-b),b+.1,.3);m.put(boom(1.3,42),b+.3,.6);m.put(whoosh(.4),b-.15,.4);m.put(son('chien_1',.6),b+.1,.3)
-a,z=S('frappe');r,v=mot(9,'recule'),mot(9,'revient','déjà','enfants');m.put(foule(.9),a,.16)
-for i in range(3):m.put(frappe(1),a+.12+i*.13,.44,(i-1)*.5)
-m.put(epee(.6),a+.15,.2);m.put(son('chien_2',.5),a+.45,.24);m.put(whoosh(.4),r,.3,.4);m.put(son('pas_1',.6),r+.15,.24);m.put(montee(.45),v-.45,.24);m.put(boom(1,48),v,.45);m.put(grogne(.9),v,.44)
-a,z=S('bras');b=mot(10,'bras');m.put(whoosh(.3),a,.3);m.put(grogne(z-a),a+.1,.3);m.put(son('scie_1',.4),a+.55,.14);m.put(son('porte_2',.5),a+1,.18);m.put(frappe(1),b-.05,.4);m.put(coeur(.9,150),a+1.2,.3);m.ambiance(son('vent_2'),a,z,.12)
-a,z=S('emporte');m.ambiance(son('vent_1'),a,z,.22);m.put(sabots(z-a),a,.4,.4);m.put(whoosh(.6),a+.3,.3,.7);m.put(son('souffle_2',.5),a+.6,.24)
-a,z=S('nom');m.ambiance(son('vent_2'),a,z,.16);m.put(cloche(1.5,392),a+.02,.16);m.put(son('corbeau_2',.7),a+.6,.2,-.5);m.put(coeur(z-a,120),a+.15,.32)
-a,z=S('copain');m.ambiance(son('vent_1'),a,z,.12);m.put(son('souffle_1',.5),a+.05,.26);e=next(w['s'] for w in W if w['ph']==13 and 'enfuit' in w['t']);m.put(boom(.8,55),e-.35,.3);m.put(son('pas_1',.5),e+.5,.3,-.6);m.put(son('frappe_1',.4),a+.5,.2)
-a,z=S('serre');m.put(coeur(z-a,100),a,.4);m.put(son('porte_1',.6),a+.35,.24);m.put(son('souffle_2',.6),a+.9,.26);m.put(grave(.9),a+.2,.24)
+for i in range(3):m.put(frappe(1),a+.25+i*.16,.3,(i-1)*.5)
+m.put(son('pas_1',.7),a+1.3,.18)
+a,z=S('lame');m.ambiance(son('vent_2'),a,z,.1);m.put(epee(1.2),a+.35,.2);m.put(son('porte_1',.5),a+1.1,.1)
+a,z=S('tourne');m.ambiance(son('vent_1'),a,z,.14)
+for i in range(int((z-a)/.34)):m.put(son('pas_2',.25),a+i*.34,.22,np.sin(i*1.2)*.9)
+m.put(grogne(1.2),a+.4,.26,.6);m.put(son('souffle_1',.5),z-.45,.18)
+a,z=S('bond');b=mot(8,'bondit');m.put(montee(.45),max(a,b-.45),.2);m.put(boom(1.4,40),b+.28,.6);m.put(grogne(max(.4,z-b-.2)),b+.2,.3)
+a,z=S('frappe');r,v=mot(9,'recule'),mot(9,'revient');m.put(frappe(1),a+.12,.4,-.4);m.put(frappe(1),a+.3,.34,.4);m.put(whoosh(.4),r,.2,.4);m.put(boom(1,46),v+.2,.4);m.put(grogne(.8),v+.1,.3)
+a,z=S('bras');b=mot(10,'bras');m.ambiance(son('vent_2'),a,z,.12);m.put(whoosh(.3),a,.2);m.put(grogne(1),a+.4,.2);m.put(son('scie_1',.3),b-.25,.1);m.put(boom(.9,50),b+.15,.35)
+a,z=S('emporte');m.ambiance(son('vent_1'),a,z,.2);m.put(sabots(z-a),a,.22,.4);m.put(whoosh(.6),a+.7,.18,.6)
+a,z=S('nom');m.ambiance(son('vent_2'),a,z,.18);m.put(cloche(1.8,196),a+.05,.12);m.put(coeur(z-a-.3,95),a+.3,.36);m.put(son('corbeau_2',.6),z-.5,.1,-.5)
+a,z=S('copain');m.ambiance(son('vent_1'),a,z,.12);m.put(son('souffle_1',.5),a+.05,.2);m.put(frappe(1),a+.7,.18);m.put(whoosh(.4),z-.75,.16,-.5);m.put(son('pas_1',.6),z-.35,.26,-.6)
+a,z=S('serre');m.put(coeur(z-a,80),a,.42);m.put(son('porte_1',.5),a+.5,.14)
 a,z=S('secondes')
-for i in range(3):m.put(son('horloge_1',.4),a+i*(z-a)/3,.4);m.put(boom(.5,60),a+i*(z-a)/3,.4)
-m.put(sabots(z-a),a,.14,.6);m.put(montee(.8),z-.85,.24)
-a,z=S('choix');c=mot(16,'chercher');m.put(porte(.8),a+.15,.2,-.6);m.put(coeur(z-a-.2,130),a+.1,.36);m.put(son('pas_2',.6),a+.7,.24,-.5);m.put(clic(400),a+1.0,.3);m.put(boom(.7,50),c-.35,.4,.5);m.put(grogne(1),c-.2,.26,.7);m.ambiance(son('vent_1'),a,z,.12)
-f=c+.95;m.put(son('frappe_1',.5),f,.36);m.put(cloche(1.4,196),f+.05,.26)
-m.sous_titres()
-m.rythme(0,1.1,150,.17);m.rythme(S('yeux')[0],S('bond')[0]-.1,150,.19);m.rythme(S('bras')[0],S('nom')[0],150,.19)
-m.proteger('Gévaudan','tué','onze','chercher','bondit','Vous','frappez','enfuit','crie','emporte','Soudain','sauves','naître','vas-tu','nais','Toi','attrape','recule','petit','revient','déjà','enfants')
+for i in range(3):m.put(son('horloge_1',.4),a+i*(z-a)/3,.36);m.put(boom(.6,50),a+i*(z-a)/3,.3)
+a,z=S('choix');c=mot(16,'chercher');m.ambiance(son('vent_1'),a,z,.14);m.put(coeur(c-a+.6,75),a+.1,.36);m.put(boom(2,38),c+.75,.5);m.put(son('pas_2',.5),a+.9,.16,-.5);m.put(son('vent_2',1),c+1.9,.12);m.put(cloche(1.8,196),c+1.1,.14)
+m.proteger('Gévaudan','tué','onze','chercher','bondit','Vous','frappez','enfuit','emporte','Soudain','vas-tu','recule','petit','crie')
 m.finir(H+'/voice.wav',H+'/out/mix.wav',present=2.0)

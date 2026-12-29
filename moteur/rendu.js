@@ -7,7 +7,7 @@ const cut=SC.map(s=>({t:s[0],nom:s[1].split('/')[0],tr:s[1].split('/')[1]||'coup
 const DT={coupe:[0,0],zoom:[.13,.2],fouet:[.13,.17],fouetv:[.13,.17],rideau:[0,.3],iris:[0,.36],cendre:[0,.42],flash:[0,.16],secousse:[0,.25]};
 const A=createCanvas(W,H),ga=A.getContext('2d'),B=createCanvas(W,H),gb=B.getContext('2d');
 const caps=[];let c=null;for(const w of words){if(/^[?!]$/.test(w.t)){c.w[c.w.length-1].t+=' '+w.t;c.close=1;continue}if(!c||c.close||c.w.length>=3||(c.w.map(x=>x.t).join(' ')+w.t).length>15){c={w:[],s:w.s};caps.push(c)}c.w.push({...w});if(/[.,…]$/.test(w.t))c.close=1}
-const FORTS=words.filter(w=>w.p).map(w=>w.s);
+const FORTS=GRADE&&GRADE.sobre?[]:words.filter(w=>w.p).map(w=>w.s);
 // DYN={bpm:150,batterie:[[debut,fin],...]} : pulsation sur la batterie, camera vivante, recadrages secs dans les plans longs
 const JUMPS=[];if(DYN)cut.forEach((c,i)=>{if(c.nom=='globe'||c.nom=='choix')return;const z=cut[i+1]?cut[i+1].t:DUR,d=z-c.t;if(d<1.25)return;const n=Math.max(2,Math.round(d/.8));for(let k=1;k<n;k++){let t=c.t+d*k/n;const w=words.find(w=>w.s>t-.22&&w.s<t+.3);if(w)t=w.s-.03;if(z-t>.35&&t-c.t>.42&&!JUMPS.some(j=>Math.abs(j-t)<.55))JUMPS.push(+t.toFixed(3))}});
 function dyn(t){let i=cut.length-1;while(cut[i].t>t+1e-4)i--;const c=cut[i];let z=1.015,x=0,y=0,a=0;const js=JUMPS.filter(j=>j>=c.t&&j<=t),k=js.length;

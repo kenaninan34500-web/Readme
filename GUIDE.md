@@ -193,3 +193,6 @@ Le directeur reste le contrôle final de l'épisode de 17 h 37.
 - Partir de `episodes/04-gevaudan` : fonction `aiguille(t)` (globe de jour, aiguille fixe, pays allumé, question écrite au-dessus) et lieu dit juste après la question.
 - `GRADE={sat:.2,teinte:[...],sobre:1}` dans `scenes.js` : couleurs éteintes, seuls les jaunes et rouges vifs restent, sous-titres sobres. Sans `GRADE`, les anciens épisodes ne changent pas.
 - S'inspirer du style, jamais recopier les dessins, le texte ou le sujet d'un autre compte.
+- Son de ce style : `episodes/04-gevaudan/son.py` (nappe grave continue, pas de batterie, un vrai bruit par action). La vidéo modèle a environ 2,6 bruits par seconde. Pour ce style, cela remplace la règle « batterie et 3,5 moments par seconde ».
+- **Accent français avec Chatterbox** : la voix par défaut sonne anglaise. Fabriquer 12 s de référence avec Piper `fr_FR-upmc-medium` voix 1 « Pierre » (huggingface.co/rhasspy/piper-voices, données CC BY-SA 4.0), puis `prepare_conditionals('pierre.wav',exaggeration=.6)` et cfg_weight 0,4. Mettre dans la description : « Voix : Chatterbox, d'après UPMC Pierre (CC BY-SA 4.0) ».
+- La tâche programmée publie encore sur @dilemme.de.ouf : attendre que le propriétaire dise quel compte utiliser.
