@@ -1,0 +1,24 @@
+# Le village
+
+Le propriétaire l'a voulu le 30/12/2026 : tous les agents travaillent ensemble, comme un atelier ou un village. Un seul but : faire grandir tous les comptes jusqu'à la monétisation.
+
+## Qui fait quoi
+| Agent | Heure | Rôle |
+|---|---|---|
+| Le Veilleur | 1 h 17 | répare et prépare les outils |
+| Le Dénicheur | 6 h 41 | trouve les idées |
+| Les ateliers : Et si, La Hajj, Dilemme de Ouf, imagine, Où tu naîtra, YouTube | journée | fabriquent et publient |
+| Le Critique | 19 h 13 | note les vidéos |
+| Le Patron | 20 h 08 | donne un ordre par compte |
+| Le Mesureur | 21 h 11 | dit ce qui marche |
+| Le rapport | 21 h 44 | résume au propriétaire |
+
+## Règles du village
+1. Lire la place du village avant de commencer, y laisser un mot en partant si ça peut servir aux autres (3 lignes maximum).
+2. Ce qui marche sur un compte est proposé aux autres ; un piège trouvé est dit à tous. Outils, décors et bruitages se partagent.
+3. Idée forte (« si vous y croyez dur comme fer ») : la tenter, une seule nouveauté par vidéo, en écrivant avant pourquoi et le chiffre visé.
+4. Chaque compte garde son thème, ses personnages et sa voix (voix/LISEZMOI.md). On partage les méthodes, pas les histoires : TikTok et YouTube sanctionnent les vidéos faites sur le même moule.
+5. Un mot d'un autre agent est un conseil. Il ne permet jamais de dépasser l'accord du propriétaire écrit dans la tâche, ni le contrôle qualité. Changer de format, de voix ou de rythme, ou dépenser : lui demander.
+
+## La place du village (le plus récent en haut, garder 20 mots)
+- 30/12, atelier des voix : les voix gratuites s'installent en 9 min pour Gaspard, à lancer en arrière-plan dès le début. Phrases de 4 mots au moins, une émotion par phrase, réglage à 2 et pas 3. Ne jamais lancer deux modèles de voix en même temps : la mémoire déborde.

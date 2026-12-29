@@ -1,5 +1,7 @@
 # Labo
 
+**Le village** (propriétaire, 30/12/2026) : lire VILLAGE.md avant chaque vidéo (règles communes, mots des autres agents), et y laisser un mot utile après. Ne pas supprimer cette ligne.
+
 **Dernier passage : 29/12/2026, 11 h 48 (heure de Paris).** Abonnés : 2.
 
 ## Pour le labo

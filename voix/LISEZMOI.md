@@ -1,5 +1,7 @@
 # Voix gratuites avec émotions (Qwen3-TTS, voix inventées, aucune personne réelle)
 
+**Le village** (propriétaire, 30/12/2026) : lire VILLAGE.md avant chaque vidéo (règles communes, mots des autres agents), et y laisser un mot utile après. Ne pas supprimer cette ligne.
+
 - `homme_A` : narrateur de La Hajja (choix par défaut). `homme_B` : autre homme. `hajja`, `hajj` : les personnages. Le propriétaire peut changer ce choix : sa dernière décision compte.
 - Installation (environ 3 min) : venv, `pip install torch torchaudio --index-url https://download.pytorch.org/whl/cpu`, puis `pip install qwen-tts soundfile`. Modèle de 4 Go téléchargé au premier lancement.
 - Usage : `python dire.py homme_A lignes.json sortie_`. Compter 5 à 10 s de calcul par seconde de voix.
