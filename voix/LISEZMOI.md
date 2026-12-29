@@ -29,3 +29,14 @@ Accents : essais Qwen (maghrébin, marseillais) REFUSÉS par le propriétaire le
 
 ## Règle du propriétaire (29/12/2026)
 Quand il valide une voix, la ranger ici et mettre à jour le tableau « Voix par compte ». Tous les agents lisent ce fichier avant chaque vidéo.
+
+## Diriger la voix comme un acteur (propriétaire, 30/12/2026 : « les tons, les accentuations, la voix est très importante »)
+Pour TOUS les comptes, avant de fabriquer la voix, écrire une ligne de jeu par phrase : émotion, mot appuyé, vitesse, pause.
+1. **Une intention par phrase**, et jamais la même deux fois de suite : amusé, choqué, sûr de lui, inquiet, chuchoté, paniqué.
+2. **Un seul mot appuyé par phrase**, celui qui porte la blague ou le danger. Si tout est appuyé, rien ne l'est.
+3. **La pause fait la blague** : 0,3 à 0,5 s juste avant la chute, 0,1 s entre deux phrases qui s'enchaînent. Couper la musique pendant la pause.
+4. **Contraste** : calme avant de crier, lent avant d'accélérer, chuchoté avant le choc.
+5. **Écrire pour l'oreille** : phrases courtes, mots de tous les jours, le mot fort à la fin.
+6. **Vérifier phrase par phrase** : transcription juste, et ton qui change vraiment (comparer la hauteur et le volume des phrases entre elles). Phrase plate : la refaire, 3 prises au maximum. Personne ici n'entend comme un humain : écrire « estimation », et tenir compte des remarques du propriétaire sur le son.
+
+Avec Gaspard : mettre le mot appuyé entre étoiles dans le texte, « Mais c'est une *énorme* erreur ! ». Test du 30/12 : effet net sur « énorme » (la voix monte de 146 à 213 Hz), pas d'effet net sur « toutes » ; si l'appui ne s'entend pas dans les mesures, changer de mot ou le placer en fin de phrase. Avec les autres voix : isoler le mot fort dans une phrase courte, avec point d'exclamation, et jouer sur les pauses et le volume au montage.
