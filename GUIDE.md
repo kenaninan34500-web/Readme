@@ -125,3 +125,9 @@ Un agent séparé (outil Agent, type general-purpose, un seul à la fois), qui n
 - S'il répond « clé absente » ou échoue : continuer sans lui, l'écrire dans le bilan. Ne jamais chercher, demander ou écrire la clé, ni activer un service payant.
 - Son avis est une opinion, pas un ordre. Suivre une correction si elle est vérifiable ou si le directeur est d'accord. Noter ses notes dans JOURNAL.md et les comparer aux chiffres à 48 h.
 - Avec les vidéos, envoyer seulement la vidéo et la question, rien de personnel.
+
+## Miniature (demande du propriétaire)
+- La publication ne permet pas de choisir une miniature : la première image de la vidéo EST la miniature. Dans `scenes.js`, exporter `TITRE={haut:'PARIS, 1348',gros:['LA PESTE','EST CHEZ TOI']}` : elle s'affiche de 0 à 1 s, dès l'image 0.
+- 2 à 5 mots en gros, 2 lignes au plus, le lieu et la date dans le bandeau rouge. Derrière : le visage effrayé ou le danger, en gros plan, jamais un globe ni un décor vide.
+- Elle doit donner envie sans raconter la chute, et dire vrai. Même style à chaque épisode pour que le profil soit reconnaissable.
+- Regarder l'image 0 en petit (200 px de large) : tout doit rester lisible. Le directeur la note avec l'accroche.

@@ -1,6 +1,6 @@
 // node moteur/rendu.js DOSSIER still 1 5 9   |   node moteur/rendu.js DOSSIER infos   |   node moteur/rendu.js DOSSIER imgDebut imgFin sortie.mp4
 const path=require('path'),fs=require('fs'),{spawn}=require('child_process');const {createCanvas}=require('@napi-rs/canvas');
-const dir=path.resolve(process.argv[2]);const D=require('./draw.js');const {g,cv,INK,cl,lerp,hash,S}=D;const {SC,DUR}=require(path.join(dir,'scenes.js'));
+const dir=path.resolve(process.argv[2]);const D=require('./draw.js');const {g,cv,INK,cl,lerp,hash,S}=D;const {SC,DUR,TITRE}=require(path.join(dir,'scenes.js'));
 const FPS=30,W=1080,H=1920,words=JSON.parse(fs.readFileSync(path.join(dir,'words.json')));
 const cut=SC.map(s=>({t:s[0],nom:s[1].split('/')[0],tr:s[1].split('/')[1]||'coupe',f:s[2]}));
 // duree (avant, apres) la coupe
@@ -17,6 +17,11 @@ function flou(n,f){for(let j=0;j<n;j++){g.globalAlpha=1/(j+1);f(j/(n-1)-.5)}g.gl
 function pose(tr,k,sens){// k 0..1 : intensite ; sens 1 = sortie, -1 = entree
  if(tr=='zoom'){const z=1+(sens>0?.9:.35)*k*k;grab(gb,cv);flou(13,q=>{const s=z*(1+q*.16*k);g.setTransform(s,0,0,s,540*(1-s),820*(1-s));g.drawImage(B,0,0)});reset()}
  else if(tr=='fouet'||tr=='fouetv'){const v=tr=='fouetv',L=v?H:W,o=-sens*k*k*L*.85;grab(gb,cv);flou(19,q=>{const d=o+q*k*L*.28;for(const m of [-1,0,1]){g.save();if(v){g.translate(0,d+m*H);if(m){g.translate(0,H);g.scale(1,-1)}}else{g.translate(d+m*W,0);if(m){g.translate(W,0);g.scale(-1,1)}}g.drawImage(B,0,0);g.restore()}});reset()}}
+// miniature : TITRE={haut:'PARIS, 1348',gros:['TU OUVRES','OU PAS ?']} affichee des la 1re image, puis sort vers le haut
+function titre(t){if(!TITRE||t>1.25)return;const o=t<1?0:Math.pow((t-1)/.25,2)*-900;g.save();g.translate(540,300+o);g.rotate(-.03);g.textAlign='center';g.lineJoin='round';
+ const l=(x,y,z,c)=>{g.font=z+'px Pop';const w=g.measureText(x).width;if(w>940){z*=940/w;g.font=z+'px Pop'}g.lineWidth=z*.3;g.strokeStyle=INK;g.strokeText(x,0,y);g.fillStyle=c;g.fillText(x,0,y)};
+ if(TITRE.haut){g.font='62px Pop';const w=g.measureText(TITRE.haut).width+70;g.fillStyle='#d3272f';g.strokeStyle=INK;g.lineWidth=12;g.beginPath();g.roundRect(-w/2,-122,w,92,22);g.stroke();g.fill();g.fillStyle='#fff';g.fillText(TITRE.haut,0,-54)}
+ TITRE.gros.forEach((x,i)=>l(x,110+i*158,160,i==TITRE.gros.length-1?'#ffd23f':'#fff'));g.restore()}
 function frame(t){let i=cut.length-1;while(cut[i].t>t+1e-4)i--;const n=cut[i+1],me=cut[i],a=t-me.t;scene(i,t);
  if(n&&n.t-t<DT[n.tr][0])pose(n.tr,1-(n.t-t)/DT[n.tr][0],1);
  const d=DT[me.tr][1];if(i&&a<d){const k=a/d,e=1-Math.pow(1-k,3);
@@ -29,7 +34,7 @@ function frame(t){let i=cut.length-1;while(cut[i].t>t+1e-4)i--;const n=cut[i+1],
    else{const y=lerp(-160,2080,e);p.push([-60,-200]);p.push([1140,-200]);for(let j=14;j>=0;j--)p.push([j*82-30,y+(hash(j)-.5)*230+Math.sin(t*16+j)*26])}
    D.path(p,me.tr!='rideau');g.save();g.clip();g.drawImage(A,0,0);g.restore();D.path(p,me.tr!='rideau');g.lineJoin='round';if(me.tr=='cendre'){g.lineWidth=58;g.strokeStyle='#ff7a22';g.stroke();g.lineWidth=30;g.strokeStyle='#ffd56a';g.stroke()}g.lineWidth=20;g.strokeStyle=INK;g.stroke();
    if(me.tr=='cendre')for(let j=0;j<40;j++){g.fillStyle=j%3?'#ffb04a':'#3a2a30';g.beginPath();g.arc(hash(j)*1080,lerp(-160,2080,e)+(hash(j+5)-.3)*330,5+hash(j+8)*9,0,7);g.fill()}}}
- reset();cap(t)}
+ reset();titre(t);cap(t)}
 const m=process.argv[3];
 if(m=='infos')console.log(JSON.stringify({DUR,images:Math.round(DUR*FPS),coupes:cut.map(({t,nom,tr})=>({t,nom,tr}))}));
 else if(m=='still'){fs.mkdirSync(path.join(dir,'st'),{recursive:true});for(const t of process.argv.slice(4)){frame(+t);fs.writeFileSync(path.join(dir,'st',(+t).toFixed(2).padStart(5,'0')+'.jpg'),cv.toBuffer('image/jpeg',90))}}
