@@ -89,7 +89,7 @@ Claude n'entend pas le son : il le mesure avec `moteur/controle_son.py`.
 - L'outil ne juge ni le ton, ni l'émotion, ni la beauté des bruitages : demander l'avis du propriétaire.
 
 ## Bruitages (demande du propriétaire : en mettre plus)
-- PRIORITÉ (redemandé par le propriétaire le 29/12 : « plus de bruitages, c'est ça qui captive »). Finir avec `m.finir(voix, sortie, present=1.3)` : les bruitages passent bien devant. Ne plus utiliser le réglage normal.
+- PRIORITÉ (redemandé par le propriétaire le 29/12 : « plus de bruitages, c'est ça qui captive »). Finir avec `m.finir(voix, sortie, present=1.6)` : niveau choisi par le propriétaire le 29/12 après écoute (1.3 était encore un peu faible). Ne plus utiliser le réglage normal.
 - 2 à 3 bruitages par scène : l'action, le détail qu'on voit (tissu, bois, pas, souffle, objet) et la réaction. Tout ce qui bouge à l'écran s'entend, au moment exact où ça bouge.
 - Une ambiance de fond continue par lieu, différente à chaque changement de décor.
 - `finir` affiche les trous : aucun passage de plus de 1,2 s sans bruitage choisi, sauf un silence voulu de 0,3 à 0,6 s juste avant le choc. Éviter 4 sons identiques de suite.
