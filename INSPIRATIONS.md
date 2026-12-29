@@ -1,5 +1,7 @@
 # Inspirations
 
+**À lire aussi à chaque passage du labo : `VEILLE.md`, le relevé quotidien des comptes proches.**
+
 ## Veille du 2026-12-29
 | Compte | Constat | À tirer | Source |
 |---|---|---|---|

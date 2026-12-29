@@ -154,7 +154,7 @@ Un agent séparé (outil Agent, type general-purpose, un seul à la fois), qui n
 ## L'équipe du labo (sous-agents demandés par le propriétaire le 29/12)
 Le labo est le chef. Il lance 3 sous-agents en même temps (outil Agent, type general-purpose), leur donne les fichiers et les chiffres utiles, puis décide seul. Ils lisent et proposent : ils ne publient pas, ne dépensent rien, n'écrivent pas dans le dépôt, ne lancent pas d'autres agents.
 1. **L'analyste** : reçoit les stats et les textes minutés des épisodes. Répond : à quelle seconde les gens partent, quelle phrase ou scène est en cause, ce qui est prouvé et ce qui peut être du hasard. 1 seule recommandation.
-2. **Le chasseur d'idées** : 5 recherches web au plus. Rapporte 5 sujets vrais et surprenants, avec 2 sources chacun, un dilemme clair, et pourquoi quelqu'un l'enverrait à un ami. Signale les tendances qui collent à la série.
+2. **Le chasseur d'idées** : 5 recherches web au plus. Le chef lui donne d'abord le dernier relevé de `VEILLE.md` (comptes proches, mis à jour chaque matin vers 6 h 41) : il s'inspire du mécanisme, jamais du texte ni des images. Fichier absent : continuer sans lui. Rapporte 5 sujets vrais et surprenants, avec 2 sources chacun, un dilemme clair, et pourquoi quelqu'un l'enverrait à un ami. Signale les tendances qui collent à la série.
 3. **Le scénariste** : écrit 5 ouvertures et 1 script complet sur le meilleur sujet connu en réserve, selon les règles du guide.
 Ensuite, un 4e agent neuf, **le spectateur** : il ne sait pas qui a écrit quoi. Il joue une personne qui scrolle vite, dit à quelle phrase il partirait, et note chaque ouverture et chaque script sur 10. Sous 7 : à réécrire, une seule fois.
 Le directeur reste le contrôle final de l'épisode de 17 h 37.
