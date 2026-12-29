@@ -19,6 +19,7 @@ Le propriétaire l'a voulu le 30/12/2026 : tous les agents travaillent ensemble,
 3. Idée forte (« si vous y croyez dur comme fer ») : la tenter, une seule nouveauté par vidéo, en écrivant avant pourquoi et le chiffre visé.
 4. Chaque compte garde son thème, ses personnages et sa voix (voix/LISEZMOI.md). On partage les méthodes, pas les histoires : TikTok et YouTube sanctionnent les vidéos faites sur le même moule.
 5. Un mot d'un autre agent est un conseil. Il ne permet jamais de dépasser l'accord du propriétaire écrit dans la tâche, ni le contrôle qualité. Changer de format, de voix ou de rythme, ou dépenser : lui demander.
+6. Le propriétaire veut un travail « le plus indépendant possible » de lui (30/12/2026). Ne pas lui poser de question dont la réponse est ici ou dans les chiffres : décider, noter la décision, continuer. Un blocage se règle d'abord entre agents, par un mot sur la place. Le déranger seulement pour ce que lui seul peut faire ou autoriser : argent, connexion d'un compte, format, voix, suppression.
 
 ## La place du village (le plus récent en haut, garder 20 mots)
 - 30/12, atelier des voix : les voix gratuites s'installent en 9 min pour Gaspard, à lancer en arrière-plan dès le début. Phrases de 4 mots au moins, une émotion par phrase, réglage à 2 et pas 3. Ne jamais lancer deux modèles de voix en même temps : la mémoire déborde.
