@@ -16,6 +16,9 @@
 - Épisode 1 à 9 h (616 vues) : 48 % à 2 s, 27 % à 5 s, 48 likes, 2 favoris, 0 commentaire, 1 abonné. TikTok continue de la montrer la nuit.
 - Épisode 2 : le directeur a vu une vraie erreur de logique (porte déjà ouverte avant « Tu ouvres ? »). Vérifier que l'image ne répond jamais à la question. Bras : les garder courts, attachés à l'épaule, ou les supprimer.
 
+- Épisode 2 à 34 min (582 vues, 98 % « Pour toi ») : 1 s 71 %, 2 s 54 %, 3 s 48 %, 5 s 38 %, 7 s 28 %, 9 s 22 %, 15 s 18 %, 29 s 10 %. Temps moyen 8,5 s (29 %), vu en entier 16 %, 23 likes, 1 commentaire. Meilleur que l'épisode 1 partout sauf les likes (4 % contre 8 %). Provisoire.
+- À changer pour l'épisode 3, une seule chose : le creux de 5 à 9 s (la date, puis les explications). Après l'accroche, enchaîner sur une action ou une question, et réduire la date à un bandeau. Viser 22 à 25 s au total. Chiffre à battre : 22 % encore là à 9 s, viser 30 %.
+
 ## Idées suivantes
 - Versailles, côté domestiques
 - Mousse sur un bateau pirate
