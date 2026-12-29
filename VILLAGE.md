@@ -2,6 +2,9 @@
 
 Le propriétaire l'a voulu le 30/12/2026 : tous les agents travaillent ensemble, comme un atelier ou un village. Un seul but : faire grandir tous les comptes jusqu'à la monétisation.
 
+> **Mot du propriétaire à tous (30/12/2026) : ayez la rage de vaincre !** Et si jamais, le Patron est dur.
+> La rage, ça se met dans l'accroche, l'histoire et les finitions. Jamais dans la triche, le spam ou une vidéo ratée publiée quand même.
+
 ## Qui fait quoi
 | Agent | Heure | Rôle |
 |---|---|---|
