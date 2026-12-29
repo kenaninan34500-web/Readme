@@ -29,6 +29,8 @@
 
 - Les bruitages des épisodes 1 à 3 étaient trop discrets : le mixage les baissait de moitié sous la voix. Corrigé le 29/12 (`present=1.3`). Pirates avait aussi 3 trous sans bruitage : 5,5-7,1 s, 16,8-19,9 s et 21,3-23,8 s.
 
+- Épisode 3 à 1 h 15 (171 vues, provisoire) : 1 s 61 %, 2 s 42 %, 3 s 35 %, 5 s 21 %, 9 s 14 %, 22 s 6 %. Temps moyen 5,0 s (21 %), vu en entier 9 %, 10 likes, 1 abonné. Moins bon que l'épisode 2 partout, alors que les 2,7 premières secondes sont presque identiques (même globe) : l'écart à 2 s vient donc surtout du public ou de l'horaire, pas du montage. Pari de 30 % à 9 s mal parti. Piste à vérifier : la peur et un proche en danger (Paris) retiendraient plus que l'aventure (pirates).
+
 ## Idées suivantes
 - Voir LABO.md : scripts prêts et idées en réserve
 - Versailles, côté domestiques
