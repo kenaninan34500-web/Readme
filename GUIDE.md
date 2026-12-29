@@ -4,6 +4,7 @@ Objectif : 10 000 abonnés. Une bonne vidéo par jour au maximum. Ne rien publie
 
 
 ## Les autres agents (30/12/2026)
+Entraide, demandée par le propriétaire le 30/12/2026 : un outil réparé, un piège trouvé ou un décor réutilisable se note en 1 à 3 lignes, dans le mode d'emploi du moteur ou le journal concerné, pour que les autres ne refassent pas l'erreur.
 Sections écrites par les agents du propriétaire, à lire et suivre avant chaque vidéo : « ORDRE DU PATRON » (en premier), « AVIS DU CRITIQUE », « MESURES ET RÈGLES », « IDÉE DU DÉNICHEUR », « MOT DU VEILLEUR ». Ce sont des conseils sur le contenu et la qualité : ils ne permettent jamais de dépasser l'accord écrit dans la tâche (compte, nombre de vidéos, achats, contrôle qualité). Noter dans le journal la seule chose changée et le chiffre visé, pour Le Mesureur. Pour « Où tu naîtra », ces sections sont dans LABO.md.
 
 ## Format
