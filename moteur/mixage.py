@@ -8,12 +8,18 @@ def whoosh(d=.35):return b.nrm(b.flt(b.nz(d),300,3500)*np.sin(np.pi*b.tt(d)/d)**
 def boom(d=2.5,f=44):t=b.tt(d);return b.nrm(np.sin(2*np.pi*(f*t+30*(1-np.exp(-t*9))/9*2))*np.exp(-t*2)+.5*b.flt(b.nz(d),40,400)*np.exp(-t*3))
 def dechire(d=.32):return b.fades(b.nrm(b.flt(b.nz(d),1500,8000)*(b.rng.random(int(d*SR))>.55)),.01,.12)
 def brule(d=.5):return b.fades(b.nrm(b.flt(b.nz(d),250,2500)),.05,.25)
+def grosse_caisse():t=b.tt(.32);return b.nrm(np.sin(2*np.pi*(46*t+95*(1-np.exp(-t*38))/38))*np.exp(-t*9)+.25*b.nz(.32)*np.exp(-t*260))
+def caisse_claire():t=b.tt(.22);return b.nrm(.55*np.sin(2*np.pi*190*t)*np.exp(-t*24)+b.nrm(b.flt(b.nz(.22),900,7500))*np.exp(-t*20))
+def charley(d=.05):return b.nrm(b.flt(b.nz(d),6500,14000))*np.exp(-b.tt(d)*75)
+def impact():return b.nrm(np.concatenate([grosse_caisse(),np.zeros(int(.35*SR))])+.55*np.pad(caisse_claire(),(0,int(.67*SR)))[:int(.32*SR)+int(.35*SR)]+.6*b.nrm(np.sin(2*np.pi*38*b.tt(.67+1e-6))[:int(.32*SR)+int(.35*SR)]*np.exp(-np.arange(int(.32*SR)+int(.35*SR))/SR*5)))
 def pop():t=b.tt(.12);return np.sin(2*np.pi*(320+2600*t)*t)*np.exp(-t*28)
 TR=dict(zoom=(whoosh,.3),fouet=(whoosh,.34),fouetv=(whoosh,.34),rideau=(dechire,.22),iris=(pop,.2),cendre=(brule,.25),flash=(lambda:boom(1.2,50),.5),secousse=(lambda:boom(.8,55),.4))
 class Mix:
     def __init__(s,dossier):
         s.dir=os.path.abspath(dossier);r=os.path.join(os.path.dirname(os.path.abspath(__file__)),'rendu.js')
         s.info=json.loads(subprocess.run(['node',r,s.dir,'infos'],capture_output=True,text=True,check=True).stdout);s.N=int(s.info['DUR']*SR);s.fx=np.zeros((s.N,2));s.amb=np.zeros((s.N,2));s.words=json.load(open(s.dir+'/words.json'));s.prot=[]
+        for w in s.words:
+            if w.get('p'):s.put(impact(),w['s']-.02,.55)
         for c in s.info['coupes'][1:]:
             if c['tr'] in TR:f,v=TR[c['tr']];x=f();s.put(x,c['t']-(len(x)/SR/2 if f is whoosh else 0),v,b.rng.uniform(-.3,.3))
     def scene(s,nom):
@@ -26,6 +32,17 @@ class Mix:
         n=int((z-a)*SR);k=int(.25*SR);x=x[k//4:-k//4] if len(x)>3*k else x;o=np.zeros(n+len(x));i=0;f=np.ones(len(x));f[:k]=np.linspace(0,1,k);f[-k:]=np.linspace(1,0,k)
         while i<n:o[i:i+len(x)]+=x*f;i+=len(x)-k
         s._add(s.amb,b.fades(o[:n],.2,.3),a,v,0)
+    def rythme(s,a,z,bpm=140,v=.3,notes=(55,55,65.4,49)):
+        """batterie + basse originale de a a z ; couper 0,3 a 0,6 s avant le moment fort pour creer un vide"""
+        p=60/bpm/2;k=0;t=a
+        while t<z-.05:
+            i=k%8
+            if i in(0,3,6):s.put(grosse_caisse(),t,v)
+            if i==4:s.put(caisse_claire(),t,v*.75)
+            s.put(charley(),t,v*(.32 if k%2 else .2),.35)
+            if i in(0,3,6):
+                d=p*1.8;q=b.tt(d);f=notes[(k//8)%len(notes)];s.put(b.fades(b.nrm(np.tanh(2.2*np.sin(2*np.pi*f*q)+.5*np.sin(4*np.pi*f*q))),.005,.05),t,v*.5)
+            k+=1;t=a+k*p
     def proteger(s,*mots):
         """baisse tous les bruitages sur ces mots (lieu, chiffres, chute)"""
         for m in mots:

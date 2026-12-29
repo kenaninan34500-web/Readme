@@ -131,3 +131,10 @@ Un agent séparé (outil Agent, type general-purpose, un seul à la fois), qui n
 - Titre au-dessus du globe, lisible à 200 px de large, retiré avant que le lieu apparaisse. Pas de sous-titres pendant ce temps.
 - Pour varier d'un épisode à l'autre : couleur du ciel, angle du globe, titre (« TU NAIS OÙ ? », « BONNE CHANCE... », « PIRE ÉPOQUE ? »), un seul à la fois.
 - Exemple d ouverture avec miniature : `episodes/00-exemple-ouverture` (envoyé au propriétaire le 29/12, avis en attente).
+
+## Punch (demande du propriétaire, 29/12)
+- Le globe est le thème et l'identité du compte.
+- Mots forts : ajouter `"p":1` au mot dans `words.json`. Il devient rouge et plus gros, avec coup de zoom, traits de vitesse et impact sonore automatiques. 5 à 8 par épisode, jamais deux à moins de 1 s, toujours sur le mot qui compte (lieu, danger, chiffre, chute).
+- Rythme : `m.rythme(debut, fin, 150, .3)` dans `son.py` (batterie et basse originales, libres de droits). Le couper 0,3 à 0,6 s avant le moment fort : le vide rend le choc plus fort. Pas de batterie sur la chute émotive.
+- Montage : une nouvelle image toutes les 1 à 2 s, 3 s au maximum. Phrases courtes, aucun mot de remplissage.
+- Exemple : `episodes/00-exemple-ouverture`.
