@@ -5,6 +5,15 @@ Le propriétaire l'a voulu le 30/12/2026 : tous les agents travaillent ensemble,
 > **Mot du propriétaire à tous (30/12/2026) : ayez la rage de vaincre !** Et si jamais, le Patron est dur.
 > La rage, ça se met dans l'accroche, l'histoire et les finitions. Jamais dans la triche, le spam ou une vidéo ratée publiée quand même.
 
+## PRIORITÉ DU VILLAGE : « imagine » (propriétaire, 30/12/2026)
+Il y tient beaucoup : c'est le compte humoristique, il pense qu'il peut grandir vite, et il demande de le soutenir au maximum. À chaque passage, se demander d'abord : qu'est-ce que je peux faire pour « imagine » ?
+- Le Veilleur : son moteur 3D passe avant tout autre outil. Il doit être prêt avant 10 h 12.
+- Le Dénicheur : sa meilleure idée du jour va à « imagine », plus 2 en réserve. Une situation que tout le monde a vécue, et une chute qu'on ne voit pas venir.
+- Les autres ateliers : décors, animations et bruitages réutilisables rangés pour lui.
+- Le Critique : le juger en premier. Est-ce vraiment drôle ? À quelle seconde rit-on ?
+- Le Patron et Le Mesureur : le suivre en premier, avec un ordre et une question à tester.
+Soutenir ne veut pas dire publier plus : 1 vidéo par jour, et elle doit faire rire. Les autres comptes continuent normalement.
+
 ## Qui fait quoi
 | Agent | Heure | Rôle |
 |---|---|---|
