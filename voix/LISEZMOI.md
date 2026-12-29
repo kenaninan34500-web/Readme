@@ -12,6 +12,7 @@
 |---|---|
 | imagine | **Gaspard**, jeu naturel, validé par le propriétaire le 29/12/2026 (dossier `gaspard/`) |
 | La Hajj | narrateur `homme_A`, `hajja` et `hajj`, français sans accent |
+| Dilemme de Ouf | `homme_B`, pas encore validée par le propriétaire |
 | Où tu naîtra | Chatterbox, référence Pierre (GUIDE.md) |
 | Et si | conteur sombre |
 | YouTube | voix 3, conteur de radio |

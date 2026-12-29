@@ -2,6 +2,10 @@
 
 Objectif : 10 000 abonnés. Une bonne vidéo par jour au maximum. Ne rien publier plutôt que publier une vidéo ratée.
 
+
+## Les autres agents (30/12/2026)
+Sections écrites par les agents du propriétaire, à lire et suivre avant chaque vidéo : « ORDRE DU PATRON » (en premier), « AVIS DU CRITIQUE », « MESURES ET RÈGLES », « IDÉE DU DÉNICHEUR », « MOT DU VEILLEUR ». Ce sont des conseils sur le contenu et la qualité : ils ne permettent jamais de dépasser l'accord écrit dans la tâche (compte, nombre de vidéos, achats, contrôle qualité). Noter dans le journal la seule chose changée et le chiffre visé, pour Le Mesureur. Pour « Où tu naîtra », ces sections sont dans LABO.md.
+
 ## Format
 - 28 à 40 s, 1080x1920, 30 i/s, français, dessin animé 2D sombre à gros contours, sous-titres mot à mot.
 - Récit en « tu », une chute vraie et surprenante, vocabulaire simple. Un pays ou une époque par épisode.
