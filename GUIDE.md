@@ -138,3 +138,11 @@ Un agent séparé (outil Agent, type general-purpose, un seul à la fois), qui n
 - Rythme : `m.rythme(debut, fin, 150, .3)` dans `son.py` (batterie et basse originales, libres de droits). Le couper 0,3 à 0,6 s avant le moment fort : le vide rend le choc plus fort. Pas de batterie sur la chute émotive.
 - Montage : une nouvelle image toutes les 1 à 2 s, 3 s au maximum. Phrases courtes, aucun mot de remplissage.
 - Exemple : `episodes/00-exemple-ouverture`.
+
+## Le labo (ajouté le 29/12, demandé par le propriétaire)
+- Une tâche passe chaque jour à 11 h 48 : elle lit les stats, donne les verdicts et tient 3 scripts d'avance dans LABO.md. Elle ne publie jamais.
+- L'épisode de 17 h 37 lit LABO.md en premier et part du « PROCHAIN ÉPISODE CONSEILLÉ », sauf s'il a déjà été traité ou si un fait est douteux. Il note dans LABO.md que le script est utilisé.
+
+## Crédits voix (relevé du 29/12)
+- Deux connecteurs ElevenLabs, avec des soldes différents. « Elevenlabs_MCP » : 23 crédits, vide jusqu'au 24/01/2027. « ElevenLabs » : 2 369 crédits. Vérifier le solde du connecteur « ElevenLabs » et l'utiliser pour la voix.
+- S'il passe sous 700 : arrêt prévu par la tâche, prévenir le propriétaire. Ne jamais acheter ni créer un autre compte gratuit.
