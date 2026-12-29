@@ -1,0 +1,7 @@
+node_modules/
+st/
+out/
+voix/
+*.mp3
+__pycache__/
+package-lock.json

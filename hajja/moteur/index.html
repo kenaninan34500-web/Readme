@@ -1,0 +1,3 @@
+<!doctype html><meta charset=utf8><style>@font-face{font-family:Poppins;font-weight:800;src:url(/polices/a.woff2)}@font-face{font-family:Poppins;font-weight:800;font-style:italic;src:url(/polices/b.woff2)}</style>
+<script type=importmap>{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+<script type=module>const E='/episodes/'+new URLSearchParams(location.search).get('ep')+'/';await Promise.all([document.fonts.load('800 20px Poppins'),document.fonts.load('italic 800 20px Poppins')]);window.TL=await(await fetch(E+'tl.json')).json();window.ENV=await(await fetch(E+'env.json')).json();await import(E+'scenes.js');window.ready=1</script>
