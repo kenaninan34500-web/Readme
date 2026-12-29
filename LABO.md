@@ -5,9 +5,9 @@
 ## PROCHAIN ÉPISODE CONSEILLÉ : Gévaudan, la Bête (épisode 4)
 Statut : jamais traité. Vraie date : 12 janvier 1765.
 
-> Où vas-tu naître, cette fois ? Une bête te fixe ! Elle a déjà tué des enfants. Toi, tu as onze ans. Tu gardes le troupeau, dans le Gévaudan. Tes amis et toi, vous avez des bâtons. Soudain, elle bondit ! Elle attrape le plus petit, par le bras. Elle l'emporte ! Un copain crie : on s'enfuit ! Toi, tu serres ton bâton. Tu sauves ta peau… ou tu vas le chercher ?
+> Où vas-tu naître, cette fois ? Une bête te fixe ! Elle a déjà tué des enfants. Et toi, tu n'as que onze ans. Tu gardes le troupeau, dans le Gévaudan. Tes amis et toi, vous avez des bâtons. Soudain, elle bondit ! Elle attrape le plus petit, par le bras. Elle l'emporte ! Un copain crie : on s'enfuit ! Toi, tu serres ton bâton. Tu sauves ta peau… ou tu vas le chercher ?
 
-360 caractères, environ 23 s (estimation d'après le débit des épisodes 2 et 3).
+369 caractères, environ 23 s (estimation d'après le débit des épisodes 2 et 3).
 
 **La seule chose à changer : le danger arrive 1 s plus tôt.** Globe toujours en premier, mais arrêté à 1,2 s. GÉVAUDAN écrit en grand dès l'arrêt, titre retiré vers 1 s. Juste après la question, la voix dit le danger (vers 2 s, contre 2,8 à 3 s avant). Le lieu est dit plus tard. Garder le reste comme à l'épisode 3.
 **Pari :** 60 % encore là à 2 s, et 50 % à 3 s (épisode 2 : 53 % et 48 %). Entre 53 et 58 % à 2 s : pas clair. Si l'épisode 3 fait mieux que l'épisode 2, prendre ses chiffres comme base.
@@ -33,7 +33,7 @@ Statut : jamais traité. Vraie date : 12 janvier 1765.
 | Où vas-tu naître… | Globe, titre « TU NAIS OÙ ? », arrêt à 1,2 s sur GÉVAUDAN (lon 3,5, lat 44,7) | whoosh, boom à l'arrêt |
 | Une bête te fixe ! | Deux yeux jaunes dans la brume / coupe | grave, vent |
 | Elle a déjà tué des enfants. | Un petit sabot vide dans l'herbe, pas de sang / coupe | cloche |
-| Toi, tu as onze ans. | Toi, petit, face à une ombre énorme / zoom | coeur |
+| Et toi, tu n'as que onze ans. | Toi, petit, face à une ombre énorme / zoom | coeur |
 | Tu gardes le troupeau… | Montagne, vaches, bandeau « JANVIER 1765 » / coupe | vent |
 | Vous avez des bâtons. | Bâtons à pointe de fer dressés / fouet | frappe |
 | Soudain, elle bondit ! | Saut vers l'écran / secousse | boom |
@@ -95,7 +95,7 @@ Mots forts : bête, tué, onze, bondit, emporte, enfuit, chercher. Batterie coup
 | 29/12 | Chasseur d'idées | Gévaudan en premier, puis Halifax, Tromelin, Strasbourg, Égypte | à lire |
 | 29/12 | Scénariste | Préfère Halifax à Versailles | à lire |
 | 29/12 | Spectateur (à l'aveugle) | Gévaudan 8,5 ; Strasbourg 7,5 ; Tromelin 7,5 ; Halifax 7 | à lire |
-| 29/12 | Grok Bot (extérieur) | Seule correction proposée au Gévaudan : douze ans au lieu de onze ; aucune tendance historique trouvée sur X, TikTok pas ouvert | à lire |
+| 29/12 | Grok Bot (extérieur) | Seule correction proposée au Gévaudan : douze ans au lieu de onze ; aucune tendance historique trouvée sur X, TikTok pas ouvert. Partirait à « Toi, tu as onze ans » : phrase réécrite avec sa version | à lire |
 
 Le spectateur a noté les premières versions. Le chef a ensuite corrigé les 4 scripts une fois, sans nouvelle note.
 Anciens épisodes : personne ne peut encore être jugé, aucune vidéo n'a 48 h.
