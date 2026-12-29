@@ -19,7 +19,10 @@ Statut : jamais traité. Vraie date : 12 janvier 1765.
 - Suite, NE PAS la dire dans la vidéo ni la description, elle répond au dilemme : le roi récompense Portefaix (300 livres) et ses camarades (350 livres), et paie son éducation.
 
 **Pas d'accord entre les sources :** le nombre d'enfants (7 ou 8 selon les textes). Ne pas donner de chiffre.
-**À relire avant la voix :** « elle a déjà tué des enfants » est bien connu (attaques depuis 1764), mais non relu mot pour mot aujourd'hui. De même pour la garde du troupeau.
+**À ouvrir et lire avant la voix (pistes données par Grok Bot, pages pas encore lues) :**
+- « Elle a déjà tué des enfants » : Jeanne Boulet, 14 ans, tuée le 30 juin 1764, selon https://fr.wikipedia.org/wiki/B%C3%AAte_du_G%C3%A9vaudan
+- « Tu gardes le troupeau » : https://www.betedugevaudan.com/fr/documents/le-combat-du-jeune-portefaix-contre-la-bete.html
+- Âge : onze ans dans le récit déjà lu, douze ans pour Portefaix selon une autre relation. On garde onze : « tu » est un des enfants, pas forcément Portefaix.
 **Inventé :** le regard fixe du début, « tu serres ton bâton », la phrase exacte du copain.
 
 **Sources :** [récit d'époque, académie de Versailles](https://ec-dumas-evry.ac-versailles.fr/IMG/pdf/le_combat_du_jeune_portefaix_contre_la_bete.pdf) ; [Wikipédia, Beast of Gévaudan](https://en.wikipedia.org/wiki/Beast_of_G%C3%A9vaudan) (date, récompense) ; [TheCollector](https://www.thecollector.com/beast-of-gevaudan/) (enfant emporté puis sauvé) ; [National Geographic](https://www.nationalgeographic.com/history/history-magazine/article/did-a-werewolf-really-terrorize-france-in-the-1700s) (janvier 1765, bâtons)
@@ -48,7 +51,7 @@ Mots forts : bête, tué, onze, bondit, emporte, enfuit, chercher. Batterie coup
 > Où vas-tu naître, cette fois ? Ta sœur danse depuis quatre jours ! Elle pleure, mais ses pieds continuent. À Strasbourg, ils sont bientôt des centaines. La ville a une idée : il faut les faire danser encore plus ! Elle construit une scène. Et là… ton pied bouge tout seul. Ta sœur te tend la main. Si tu la lâches, elle tombe. Tu la tiens… ou tu t'enfuis ?
 
 - 356 caractères, environ 23 s.
-- **Vrai :** début le 14 juillet 1518, jusqu'à 400 danseurs, environ un mois. Musiciens et scène en bois payés par la ville : une seule source lue (Futura), en trouver une deuxième avant la voix.
+- **Vrai :** début le 14 juillet 1518, jusqu'à 400 danseurs, environ un mois. Musiciens et scène en bois payés par la ville : une seule source lue (Futura). Deuxième piste, donnée par Grok Bot, à lire avant la voix : https://publicdomainreview.org/essay/the-dancing-plague-of-1518
 - **Débattu :** la cause et le nombre de morts, ne pas en parler.
 - **Inventé :** la sœur, les quatre jours, les pleurs, le pied, la main.
 - **Scènes :** globe ; pieds usés ; visage en larmes ; rue pleine ; conseil de la ville ; scène qu'on cloue ; ton pied ; la main tendue ; toi entre elle et la rue.
@@ -92,6 +95,7 @@ Mots forts : bête, tué, onze, bondit, emporte, enfuit, chercher. Batterie coup
 | 29/12 | Chasseur d'idées | Gévaudan en premier, puis Halifax, Tromelin, Strasbourg, Égypte | à lire |
 | 29/12 | Scénariste | Préfère Halifax à Versailles | à lire |
 | 29/12 | Spectateur (à l'aveugle) | Gévaudan 8,5 ; Strasbourg 7,5 ; Tromelin 7,5 ; Halifax 7 | à lire |
+| 29/12 | Grok Bot (extérieur) | Seule correction proposée au Gévaudan : douze ans au lieu de onze ; aucune tendance historique trouvée sur X, TikTok pas ouvert | à lire |
 
 Le spectateur a noté les premières versions. Le chef a ensuite corrigé les 4 scripts une fois, sans nouvelle note.
 Anciens épisodes : personne ne peut encore être jugé, aucune vidéo n'a 48 h.
