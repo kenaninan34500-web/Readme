@@ -35,14 +35,16 @@ const rayons=(x,y,c)=>{for(let i=0;i<20;i++){const a=i*.314+T_()*.5;S([[x,y],[x+
 // globe de jour, aiguille fixe : le monde tourne dessous et le pays s'allume a l'arret
 const d3=require('d3-geo'),topo=require('topojson-client'),W1=require('world-atlas/countries-110m.json'),W5=require('world-atlas/countries-50m.json');
 const T1=topo.feature(W1,W1.objects.land),T5=topo.feature(W5,W5.objects.land),B5=topo.mesh(W5,W5.objects.countries,(a,b)=>a!==b),FR=topo.feature(W5,W5.objects.countries).features.find(f=>f.id=='250');
-function aiguille(t){const stop=1.55,u=cl(t/stop),turn=(1-u)*(1-u)*(1-u*.15)*1.7*360,ok=t>stop,q=ok?t-stop:0,z=1+ss(.05,.55,q)*1.5,R0=455*z,cy=860+(z-1)*250;
+// roue de la fortune : un tic tous les PAS degres, l'aiguille saute a chaque tic (memes valeurs dans son.py)
+const STOP=3.2,TOURS=2.2,NT=31,ANG=u=>(1-u)*(1-u)*(1-u*.15)*NT,TICS=[];for(let i=1;i<=3200;i++){const a=ANG((i-1)/3200)-.35,b=ANG(i/3200)-.35;if(Math.floor(a)>Math.floor(b)&&b>-1)TICS.push(i/3200*STOP)}
+function aiguille(t){const stop=STOP,u=cl(t/stop),turn=ANG(u)/NT*TOURS*360,ok=t>stop,q=ok?t-stop:0,z=1+ss(.05,.55,q)*1.5,R0=455*z,cy=860+(z-1)*250;
  bg(lg(0,1900,'#24508f','#3a6cb4','#1d3f78'));for(let i=0;i<60;i++)E(hash(i+3)*1080,hash(i+70)*1920,2+hash(i)*3,2+hash(i)*3,{f:'rgba(255,255,255,.55)',w:0});if(ok)shake(Math.max(0,1-q*3)*14);
  E(540,cy,R0+30,R0+30,{f:'#16305f',w:0});const pr=d3.geoOrthographic().scale(R0).translate([540,cy]).rotate([-3.5+turn,-20,0]).clipAngle(90).precision(.5),pa=d3.geoPath(pr,g);
  g.save();g.beginPath();g.arc(540,cy,R0,0,7);const o=g.createRadialGradient(540-R0*.3,cy-R0*.35,R0*.1,540,cy,R0*1.05);o.addColorStop(0,'#9ad6f2');o.addColorStop(1,'#4a97cf');g.fillStyle=o;g.fill();g.clip();g.lineJoin='round';
  g.beginPath();pa(u<.8?T1:T5);g.fillStyle='#9db36a';g.fill();g.strokeStyle='#4f6338';g.lineWidth=5;g.stroke();if(u>.8){g.beginPath();pa(B5);g.strokeStyle='rgba(60,80,40,.5)';g.lineWidth=3;g.stroke()}
  if(ok){g.beginPath();pa(FR);g.fillStyle=Math.sin(q*16)>-.3?'#ffd23f':'#ffe99a';g.fill();g.strokeStyle='#6a4a10';g.lineWidth=6;g.stroke()}
  const s=g.createRadialGradient(540-R0*.2,cy-R0*.2,R0*.5,540,cy,R0);s.addColorStop(0,'rgba(0,0,0,0)');s.addColorStop(1,'rgba(10,30,80,.45)');g.fillStyle=s;g.fillRect(-900,-900,2900,3900);g.restore();
- const c=pr([3.5+(ok?0:-0),44.7]),py=ok?c[1]:cy-R0*.418,w=ok?0:Math.sin(t*40)*.05*(1-u);at(540,py,1,w,()=>{S([[0,0],[-34,-190],[0,-236],[34,-190]],{f:'#e8352a',w:11,sm:false,sh(){R(0,-260,60,280,{f:'rgba(80,0,20,.3)',w:0})}});S([[0,-300],[-46,-236],[0,-186],[46,-236]],{f:'#fff',w:11,sm:false})});
+ const c=pr([3.5+(ok?0:-0),44.7]),py=ok?c[1]:cy-R0*.418,dt=t-(TICS.filter(x=>x<=t+.001).pop()??-9),w=.34*Math.exp(-dt*13)*Math.cos(dt*34);at(540,py-236,1,w,()=>{g.translate(0,236);S([[0,0],[-34,-190],[0,-236],[34,-190]],{f:'#e8352a',w:11,sm:false,sh(){R(0,-260,60,280,{f:'rgba(80,0,20,.3)',w:0})}});S([[0,-300],[-46,-236],[0,-186],[46,-236]],{f:'#fff',w:11,sm:false})});
  if(!ok){txt('Où vas-tu naître',540,215,104,'#fff',26);txt('cette fois ?',540,330,104,'#ffd23f',26)}else at(540,280,back(q*5),-.03,()=>{txt('GÉVAUDAN',0,-10,160,'#ffd23f',34);txt('France',0,84,72,'#fff',22)})}
 const SC=[
 [0,'globe/coupe',t=>aiguille(t)],
@@ -70,4 +72,4 @@ const SC=[
 ];
 const DYN={batterie:[]};
 const GRADE={sat:.2,teinte:[.92,.98,1.08],sobre:1};
-module.exports={SC,DUR,TITRE,DYN,GRADE,P};
+module.exports={SC,DUR,TITRE,DYN,GRADE,P,TICS};

@@ -19,9 +19,14 @@ def nappe(d,base=55,tension=0):
         for q in(-.35,.35):o+=a*np.sin(2*np.pi*(base*r+q*r)*t+r+q)*(.75+.25*np.sin(2*np.pi*(.11+.04*r)*t+r))
     return fades(nrm(nrm(o)+.3*nrm(flt(nz(d),60,260))),.4,.6)
 D=m.info['DUR'];S=lambda n:m.scene(n)
-us=np.linspace(0,1,4000);av=(1-us)**2*(1-us*.15)*1.7*8
-for k in range(int(av[0]),0,-1):m.put(clic(1100),us[np.argmin(np.abs(av-k))]*1.55,.12)
-m.put(boom(1.2,48),1.55,.5);m.put(son('frappe_1',.4),1.55,.3);m.put(whoosh(.5),1.75,.2)
+def tic(k):
+    """tic de roue de la fortune, fait maison : languette souple qui claque sur un picot en bois"""
+    t=tt(.13);f=1+.05*np.sin(k*2.7);return nrm(.9*np.sin(2*np.pi*350*f*t)*np.exp(-t*42)+.7*np.sin(2*np.pi*1240*f*t)*np.exp(-t*75)+.35*np.sin(2*np.pi*2650*f*t)*np.exp(-t*120)+.9*nrm(flt(nz(.13),1800,12000))*np.exp(-t*420))
+STOP,NT=3.2,31;us=np.linspace(0,1,32001);an=(1-us)**2*(1-us*.15)*NT-.35;ix=[i for i in range(1,32001) if np.floor(an[i-1])>np.floor(an[i]) and an[i]>-1];TICS=us[ix]*STOP
+print('tics',len(TICS),'ecarts ms',(np.diff(TICS)*1000).round().astype(int).tolist())
+for k,x in enumerate(TICS):m.put(tic(k),x,.5+.4*x/STOP,(k%2-.5)*.25)
+m.ambiance(son('vent_2'),0,STOP,.05)
+m.put(boom(1.2,48),STOP,.55);m.put(cloche(1.3,880),STOP,.2);m.put(whoosh(.5),STOP+.15,.18)
 a=S('yeux')[0];b=S('bond')[0];c=S('nom')[0];e=S('choix')[0]
 m._add(m.amb,nappe(a+.4,65.4),0,.10,0);m._add(m.amb,nappe(b-a+.5,55),a,.27,0);m._add(m.amb,nappe(c-b+.5,49,1),b,.32,0);m._add(m.amb,nappe(D-c,46.2,1),c,.30,0)
 a,z=S('yeux');m.ambiance(son('vent_1'),a,z,.14);m.put(boom(1.5,40),a,.4);m.put(son('souffle_1',.6),a+.9,.18);m.put(grogne(z-a-.2),a+.25,.3)
@@ -45,5 +50,5 @@ a,z=S('serre');m.put(coeur(z-a,80),a,.42);m.put(son('porte_1',.5),a+.5,.14)
 a,z=S('secondes')
 for i in range(3):m.put(son('horloge_1',.4),a+i*(z-a)/3,.36);m.put(boom(.6,50),a+i*(z-a)/3,.3)
 a,z=S('choix');c=mot(16,'chercher');m.ambiance(son('vent_1'),a,z,.14);m.put(coeur(c-a+.6,75),a+.1,.36);m.put(boom(2,38),c+.75,.5);m.put(son('pas_2',.5),a+.9,.16,-.5);m.put(son('vent_2',1),c+1.9,.12);m.put(cloche(1.8,196),c+1.1,.14)
-m.proteger('Gévaudan','tué','onze','chercher','bondit','Vous','frappez','enfuit','emporte','Soudain','vas-tu','recule','petit','crie')
-m.finir(H+'/voice.wav',H+'/out/mix.wav',present=3.2)
+m.proteger('troupeau','tourne','nom','copain','Gévaudan','tué','onze','chercher','bondit','Vous','frappez','enfuit','emporte','Soudain','recule','petit','crie')
+m.finir(H+'/voice.wav',H+'/out/mix.wav',present=2.3)

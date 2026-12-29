@@ -3,9 +3,9 @@ python3 voix.py dossier 00_1 01_2 ...   (un nom de fichier par phrase de texte.j
 import sys,json,re,os,numpy as np,soundfile as sf,librosa
 H=os.path.dirname(os.path.abspath(__file__));d=sys.argv[1];F=sys.argv[2:];P=json.load(open(H+'/texte.json'));SR=24000;assert len(F)==len(P)
 FORT={(0,'x'),(0,'gévaudan'),(1,'bête'),(2,'tué'),(3,'onze'),(6,'lame'),(8,'bondit'),(9,'revient'),(11,"l'emporte"),(13,"s'enfuit"),(15,'trois'),(16,'chercher')}
-FINS={12:1.56}# coupe a la main : l'outil ajoute parfois un bruit apres la phrase
-PAUSES={0:[(1.38,1.62)],12:[(.5,.72)]}# pauses relevees a la main
-AV={1:.18,8:.35,12:.2,16:.35};out=[np.zeros(int(.06*SR))];n=len(out[0]);W=[]
+FINS={6:2.62,13:2.88}# coupe a la main : l'outil ajoute parfois un bruit apres la phrase
+PAUSES={0:[(1.3,3.34)],12:[(.5,.6)],13:[(1.68,2.08)]}# pauses relevees a la main
+AV={1:.15,8:.35,12:.16,16:.32};out=[np.zeros(int(.06*SR))];n=len(out[0]);W=[]
 for i,(f,p) in enumerate(zip(F,P)):
     x,s=sf.read(f'{d}/{f}.wav');assert s==SR;x=x[:int(FINS.get(i,99)*SR)];h=240;e=np.array([np.sqrt((x[k:k+h]**2).mean()) for k in range(0,len(x)-h,h)]);e=np.convolve(e,np.ones(3)/3,'same');on=e>max(.02,.14*e.max())
     # coupe apres le premier vrai silence long final (bruits parasites)
@@ -14,9 +14,9 @@ for i,(f,p) in enumerate(zip(F,P)):
     keep=np.ones(len(e),bool);r=0
     for k in range(len(e)):
         r=0 if on[k] else r+1
-        if r>22:keep[k]=False
-    x=np.concatenate([x[k*h:(k+1)*h] for k in range(len(e)) if keep[k]]);e=e[keep];on=on[keep];y=np.sqrt((x**2).mean());x=x*min(.09/y,.95/np.abs(x).max());x[-600:]*=np.linspace(1,0,600);x[:120]*=np.linspace(0,1,120)
-    g=np.zeros(int(AV.get(i,.13)*SR)) if i else np.zeros(0);out+=[g,x];n+=len(g);t0=n/SR;T=len(e)*h/SR
+        if r>22 and i:keep[k]=False
+    x=np.concatenate([x[k*h:(k+1)*h] for k in range(len(e)) if keep[k]]);e=e[keep];on=on[keep];y=np.sqrt((x**2).mean());x=x*min(.13/y,.95/np.abs(x).max());x[-600:]*=np.linspace(1,0,600);x[:120]*=np.linspace(0,1,120)
+    g=np.zeros(int(AV.get(i,.08)*SR)) if i else np.zeros(0);out+=[g,x];n+=len(g);t0=n/SR;T=len(e)*h/SR
     ws=p.replace(' :','').replace(' !','!').replace(' ?','?').split();parts=[[]]
     for w in ws:
         parts[-1].append(w)
