@@ -19,7 +19,7 @@
 Accents : essais Qwen (maghrébin, marseillais) REFUSÉS par le propriétaire le 29/12/2026. Ne pas en fabriquer ni en publier sans son accord. Piste suivante : Fish Audio, s'il relie le connecteur.
 
 ## Gaspard (ZONOS3-Mini, Apache 2.0, usage commercial permis)
-- Installer : `bash voix/gaspard/installer.sh` (délai de 10 min). Puis `~/zonos/v/bin/python voix/gaspard/jouer.py lignes.json sortie` écrit `sortie.mp3` et `sortie.wav`, garde la meilleure de 6 prises et affiche la transcription.
+- Installer : `bash voix/gaspard/installer.sh` EN ARRIÈRE-PLAN dès le début (9 min mesurées, le délai normal d'une commande est de 10 min), et attendre la ligne « pret ». Interrompue, la relancer : elle reprend où elle en était. Puis `~/zonos/v/bin/python voix/gaspard/jouer.py lignes.json sortie` écrit `sortie.mp3` et `sortie.wav`, garde la meilleure de 6 prises et affiche la transcription.
 - `exemple.json` est le réglage VALIDÉ, `exemple_valide.mp3` le son attendu. Une ligne : [texte, [réglages], pause en secondes].
 - Réglages : `emotions.X=2` avec X parmi happy, surprised, ecstatic, distressed, scared, fearful, sad, angry, confused, embarrassed, relieved, proud... ; `delivery.whisper=2`, `delivery.loud=1`, `delivery.tempo=1`. Rester à 2 : à 3 la voix peut dérailler, et le propriétaire a préféré le naturel à la version « max ».
 - Phrases de 4 mots au moins : « Maman ?! » ou « Oh non » seuls sortent mal. Changer d'émotion à chaque phrase.

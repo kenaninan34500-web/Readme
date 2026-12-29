@@ -1,5 +1,5 @@
 #!/bin/bash
-# Installe ZONOS3-Mini (Apache 2.0) sur processeur, environ 6 min. A lancer avec un delai long (10 min).
+# Installe ZONOS3-Mini (Apache 2.0) sur processeur, environ 10 min. A lancer en arriere-plan (run_in_background), puis attendre la ligne "pret". Relancable sans tout refaire.
 set -e
 Z=${1:-$HOME/zonos}; mkdir -p $Z; cd $Z
 [ -d s ] || git clone -q https://github.com/Zyphra/ZONOS3-Mini.git s
