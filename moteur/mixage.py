@@ -76,7 +76,7 @@ class Mix:
         c=np.ones(s.N)
         for i in range(0,s.N-w,w):
             a,z=np.sqrt((V[i:i+w]**2).mean()),np.sqrt((B[i:i+w]**2).mean())
-            m=.63 if present<=1 else .76 if present<1.5 else .88 if present<1.9 else 1.0
+            m=.63 if present<=1 else .76 if present<1.5 else .88 if present<1.9 else 1.0 if present<3 else 1.3
             if a>.03 and z>a*m:c[i:i+w]=a*m/z
         B*=np.convolve(np.pad(c,1500,mode='edge'),np.ones(3001)/3001,'valid')[:s.N,None]
         o=np.tanh((B+V[:,None])*1.05);o/=np.abs(o).max()/.95;o[-900:]*=np.linspace(1,0,900)[:,None]

@@ -19,9 +19,9 @@ def nappe(d,base=55,tension=0):
         for q in(-.35,.35):o+=a*np.sin(2*np.pi*(base*r+q*r)*t+r+q)*(.75+.25*np.sin(2*np.pi*(.11+.04*r)*t+r))
     return fades(nrm(nrm(o)+.3*nrm(flt(nz(d),60,260))),.4,.6)
 D=m.info['DUR'];S=lambda n:m.scene(n)
-us=np.linspace(0,1,4000);av=(1-us)**2*(1-us*.15)*2.6*8
-for k in range(int(av[0]),0,-1):m.put(clic(1100),us[np.argmin(np.abs(av-k))]*1.28,.07)
-m.put(boom(1.2,48),1.28,.45);m.put(son('frappe_1',.4),1.28,.24);m.put(whoosh(.5),1.4,.14)
+us=np.linspace(0,1,4000);av=(1-us)**2*(1-us*.15)*1.7*8
+for k in range(int(av[0]),0,-1):m.put(clic(1100),us[np.argmin(np.abs(av-k))]*1.55,.12)
+m.put(boom(1.2,48),1.55,.5);m.put(son('frappe_1',.4),1.55,.3);m.put(whoosh(.5),1.75,.2)
 a=S('yeux')[0];b=S('bond')[0];c=S('nom')[0];e=S('choix')[0]
 m._add(m.amb,nappe(a+.4,65.4),0,.10,0);m._add(m.amb,nappe(b-a+.5,55),a,.27,0);m._add(m.amb,nappe(c-b+.5,49,1),b,.32,0);m._add(m.amb,nappe(D-c,46.2,1),c,.30,0)
 a,z=S('yeux');m.ambiance(son('vent_1'),a,z,.14);m.put(boom(1.5,40),a,.4);m.put(son('souffle_1',.6),a+.9,.18);m.put(grogne(z-a-.2),a+.25,.3)
@@ -46,4 +46,4 @@ a,z=S('secondes')
 for i in range(3):m.put(son('horloge_1',.4),a+i*(z-a)/3,.36);m.put(boom(.6,50),a+i*(z-a)/3,.3)
 a,z=S('choix');c=mot(16,'chercher');m.ambiance(son('vent_1'),a,z,.14);m.put(coeur(c-a+.6,75),a+.1,.36);m.put(boom(2,38),c+.75,.5);m.put(son('pas_2',.5),a+.9,.16,-.5);m.put(son('vent_2',1),c+1.9,.12);m.put(cloche(1.8,196),c+1.1,.14)
 m.proteger('Gévaudan','tué','onze','chercher','bondit','Vous','frappez','enfuit','emporte','Soudain','vas-tu','recule','petit','crie')
-m.finir(H+'/voice.wav',H+'/out/mix.wav',present=2.0)
+m.finir(H+'/voice.wav',H+'/out/mix.wav',present=3.2)

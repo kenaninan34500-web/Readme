@@ -35,7 +35,7 @@ const rayons=(x,y,c)=>{for(let i=0;i<20;i++){const a=i*.314+T_()*.5;S([[x,y],[x+
 // globe de jour, aiguille fixe : le monde tourne dessous et le pays s'allume a l'arret
 const d3=require('d3-geo'),topo=require('topojson-client'),W1=require('world-atlas/countries-110m.json'),W5=require('world-atlas/countries-50m.json');
 const T1=topo.feature(W1,W1.objects.land),T5=topo.feature(W5,W5.objects.land),B5=topo.mesh(W5,W5.objects.countries,(a,b)=>a!==b),FR=topo.feature(W5,W5.objects.countries).features.find(f=>f.id=='250');
-function aiguille(t){const stop=1.28,u=cl(t/stop),turn=(1-u)*(1-u)*(1-u*.15)*2.6*360,ok=t>stop,q=ok?t-stop:0,z=1+ss(.05,.55,q)*1.5,R0=455*z,cy=860+(z-1)*250;
+function aiguille(t){const stop=1.55,u=cl(t/stop),turn=(1-u)*(1-u)*(1-u*.15)*1.7*360,ok=t>stop,q=ok?t-stop:0,z=1+ss(.05,.55,q)*1.5,R0=455*z,cy=860+(z-1)*250;
  bg(lg(0,1900,'#24508f','#3a6cb4','#1d3f78'));for(let i=0;i<60;i++)E(hash(i+3)*1080,hash(i+70)*1920,2+hash(i)*3,2+hash(i)*3,{f:'rgba(255,255,255,.55)',w:0});if(ok)shake(Math.max(0,1-q*3)*14);
  E(540,cy,R0+30,R0+30,{f:'#16305f',w:0});const pr=d3.geoOrthographic().scale(R0).translate([540,cy]).rotate([-3.5+turn,-20,0]).clipAngle(90).precision(.5),pa=d3.geoPath(pr,g);
  g.save();g.beginPath();g.arc(540,cy,R0,0,7);const o=g.createRadialGradient(540-R0*.3,cy-R0*.35,R0*.1,540,cy,R0*1.05);o.addColorStop(0,'#9ad6f2');o.addColorStop(1,'#4a97cf');g.fillStyle=o;g.fill();g.clip();g.lineJoin='round';
