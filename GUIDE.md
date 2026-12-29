@@ -146,3 +146,13 @@ Un agent séparé (outil Agent, type general-purpose, un seul à la fois), qui n
 ## Crédits voix (relevé du 29/12)
 - Deux connecteurs ElevenLabs, avec des soldes différents. « Elevenlabs_MCP » : 23 crédits, vide jusqu'au 24/01/2027. « ElevenLabs » : 2 369 crédits. Vérifier le solde du connecteur « ElevenLabs » et l'utiliser pour la voix.
 - S'il passe sous 700 : arrêt prévu par la tâche, prévenir le propriétaire. Ne jamais acheter ni créer un autre compte gratuit.
+
+## L'équipe du labo (sous-agents demandés par le propriétaire le 29/12)
+Le labo est le chef. Il lance 3 sous-agents en même temps (outil Agent, type general-purpose), leur donne les fichiers et les chiffres utiles, puis décide seul. Ils lisent et proposent : ils ne publient pas, ne dépensent rien, n'écrivent pas dans le dépôt, ne lancent pas d'autres agents.
+1. **L'analyste** : reçoit les stats et les textes minutés des épisodes. Répond : à quelle seconde les gens partent, quelle phrase ou scène est en cause, ce qui est prouvé et ce qui peut être du hasard. 1 seule recommandation.
+2. **Le chasseur d'idées** : 5 recherches web au plus. Rapporte 5 sujets vrais et surprenants, avec 2 sources chacun, un dilemme clair, et pourquoi quelqu'un l'enverrait à un ami. Signale les tendances qui collent à la série.
+3. **Le scénariste** : écrit 5 ouvertures et 1 script complet sur le meilleur sujet connu en réserve, selon les règles du guide.
+Ensuite, un 4e agent neuf, **le spectateur** : il ne sait pas qui a écrit quoi. Il joue une personne qui scrolle vite, dit à quelle phrase il partirait, et note chaque ouverture et chaque script sur 10. Sous 7 : à réécrire, une seule fois.
+Le directeur reste le contrôle final de l'épisode de 17 h 37.
+- Chaque avis est une opinion ; ce sont les chiffres à 48 h qui tranchent. Noter dans LABO.md qui avait vu juste. Un rôle qui n'aide pas après 10 épisodes est supprimé.
+- Si l'outil Agent est absent, le labo fait ces rôles lui-même, l'un après l'autre.
