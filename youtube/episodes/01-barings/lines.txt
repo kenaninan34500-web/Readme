@@ -1,0 +1,60 @@
+1|Singapour, le 23 février 1995. Un jeune homme quitte son bureau en prétextant une visite à sa femme à l'hôpital. En réalité, il rentre faire sa valise.
+1|Il a 27 ans, il aura 28 ans dans deux jours. Et le lendemain de son anniversaire, la plus ancienne banque d'affaires d'Angleterre sera morte.
+1|Cette banque a survécu à Napoléon, à deux guerres mondiales et à tous les krachs. Elle gère une partie de la fortune de la reine. Elle ne survivra pas à un seul employé.
+1|Il s'appelle Nick Leeson. Et le plus incroyable dans cette histoire, ce n'est pas ce qu'il a fait. C'est que sa banque avait été prévenue.
+2|Pour comprendre le choc, il faut remonter en 1762. À Londres, les frères Baring fondent une maison de commerce qui va devenir une banque hors norme.
+2|En 1890, elle manque déjà de mourir. Elle a trop misé sur l'Argentine, et il faut que la Banque d'Angleterre organise son sauvetage.
+2|Retenez bien ce détail, parce que la deuxième fois, personne ne viendra.
+2|Elle s'en relève, et elle retrouve même tout son prestige. En 1952, la jeune reine Elizabeth II la choisit pour veiller sur une partie de la fortune royale.
+2|Mais dans les années 1990, Barings est une vieille dame très respectable. Et le monde a changé.
+3|Nick Leeson n'a rien d'un héritier. Son père est plâtrier, dans la banlieue de Londres.
+3|Il entre chez Barings en 1989, au service qui vérifie et enregistre les opérations. C'est l'arrière-boutique de la banque, loin des projecteurs.
+3|Il est doué. On l'envoie en Indonésie, démêler un dossier d'environ 100 millions de livres.
+3|Il s'en sort si bien qu'en 1992, on lui confie un poste à Singapour.
+3|Et là, Barings commet l'erreur qui va tout déclencher. Leeson passe les ordres en bourse, et c'est aussi lui qui dirige ceux qui les contrôlent.
+3|Imaginez un joueur de casino qui tiendrait lui-même la comptabilité de ses pertes. Voilà exactement la situation.
+4|En juillet 1992, un compte un peu spécial est ouvert. Il sert à ranger les petites erreurs, celles qui arrivent tous les jours sur un marché où tout le monde crie.
+4|Son numéro, facile à retenir, est composé de cinq 8 à la suite : 88888.
+4|Un jour, un membre de son équipe se trompe : il vend au lieu d'acheter. La perte est de 20 000 livres.
+4|Leeson pourrait le signaler, mais il préfère la cacher dans ce compte.
+4|C'est là que tout bascule. Car une fois qu'on a caché une perte, il est très tentant de cacher la suivante.
+4|Leeson se met à parier sans autorisation, pour se refaire. Quand il gagne, il l'annonce à Londres. Quand il perd, il range la perte dans le compte secret.
+4|Fin 1992, il affiche 10 millions de livres de bénéfices. On lui verse une prime de 150 000 livres, trois fois son salaire.
+4|En réalité, le compte secret cache déjà environ 2 millions de pertes.
+4|Fin 1993, le trou dépasse les 20 millions. Fin 1994, il dépasse les 200 millions.
+4|Pour tenir, il doit mentir tous les jours. Il trafique les rapports, il invente des opérations, il s'arrange pour que les chiffres tombent juste.
+4|Chaque mensonge en demande un autre, un peu plus gros que le précédent.
+4|Et pendant ce temps, à Londres, on le prend toujours pour un génie. Son petit bureau à l'autre bout du monde semble rapporter plus que des services entiers.
+5|À l'été 1994, des contrôleurs internes débarquent à Singapour. Leur rapport est clair : le même homme ne doit pas parier et vérifier ses propres paris. C'est un risque majeur pour toute la banque.
+5|La direction lit le rapport. Et elle laisse Leeson en place, parce qu'il rapporte beaucoup d'argent.
+5|Pourtant, il y avait un signe énorme. Leeson prétendait gagner des fortunes avec une méthode presque sans risque.
+5|Mais plus il gagnait, plus il réclamait d'argent à Londres. Et Londres envoyait les fonds, sans vraiment vérifier à quoi ils servaient.
+5|Pourquoi personne ne pose la question ? Peut-être parce que la réponse coûterait cher à tout le monde.
+5|Pour l'année 1994, la banque s'apprête à annoncer 102 millions de livres de bénéfices, et elle a prévu de distribuer autant en primes.
+5|En réalité, avec le trou caché à Singapour, il n'y a pas de bénéfices du tout. Il y a une perte.
+5|En janvier 1995, un contrôleur repère enfin une anomalie. Leeson invente une transaction, fabrique un faux justificatif, et gagne encore quelques semaines.
+5|Au même moment, la bourse de Singapour s'inquiète elle aussi. Elle alerte Barings, car les paris de Leeson deviennent gigantesques.
+5|La réponse de la direction tient en une idée : ne vous en faites pas, nous avons les moyens.
+6|Le 16 janvier 1995, Leeson parie que la bourse japonaise ne va presque pas bouger. Pour gagner, il lui suffit que rien ne se passe.
+6|Le lendemain, avant l'aube, un séisme terrible frappe la ville de Kobe. Plus de 6 000 personnes perdent la vie.
+6|C'est d'abord une tragédie humaine. Mais c'est aussi un choc pour les marchés, et la bourse décroche.
+6|Leeson pourrait encore tout avouer. À la place, il augmente ses paris. Il achète, encore et encore, en espérant que les cours remontent.
+6|Mais les cours ne remontent pas. En moins de deux mois, les pertes cachées sont multipliées par quatre. Elles atteignent 827 millions de livres.
+6|Pour vous donner une idée, la banque entière dispose d'environ 350 millions de capital. Leeson a perdu plus de deux fois ce qu'elle possède.
+7|Le 23 février, un employé venu de Londres pose une question de trop. Leeson comprend que c'est fini.
+7|Il laisse un mot où il s'excuse, et s'envole le soir même pour la Malaisie avec sa femme.
+7|Le lendemain, ses collègues ouvrent enfin le compte aux cinq 8. Et ils découvrent le gouffre.
+7|À Londres, la Banque d'Angleterre tente un sauvetage en urgence. Il faut trouver un sauveur, comme en 1890. Mais cette fois, l'opération échoue.
+7|Le dimanche 26 février 1995, Barings s'effondre. Elle avait 233 ans.
+7|Quelques jours plus tard, la banque néerlandaise ING la rachète pour une livre symbolique.
+7|Attention, ce n'était pas une si bonne affaire : ING doit aussi injecter 540 millions de livres pour payer les créanciers.
+7|Leeson, lui, tente de rentrer en Europe. Le 2 mars, il est arrêté à l'aéroport de Francfort.
+8|En décembre 1995, il plaide coupable à Singapour. Il est condamné à six ans et demi de prison.
+8|Pendant sa détention, son mariage prend fin et on lui découvre un cancer du côlon. Il guérit, et retrouve la liberté en juillet 1999.
+8|Depuis, il donne des conférences. Et il a même rejoint une société qui enquête sur les fraudes financières.
+8|Alors, qui a tué Barings ? Leeson a menti, falsifié et trompé tout le monde, et il a été condamné pour ça.
+8|Mais les enquêteurs ont aussi mis en cause la direction. Les alertes existaient. Le rapport était écrit.
+8|Personne n'a voulu regarder de trop près l'homme qui rapportait autant.
+8|C'est peut-être la vraie leçon de cette histoire. Quand quelqu'un gagne beaucoup, sans risque et sans explication, ce n'est pas le moment d'applaudir. C'est le moment de poser des questions.
+8|Et vous, à qui donnez-vous le plus de torts : au trader, ou à ses patrons ? Dites-le en commentaire.
+8|Et si vous aimez les histoires vraies que l'argent préfère cacher, abonnez-vous à L'Envers du Billet.

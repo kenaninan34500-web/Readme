@@ -1,0 +1,26 @@
+# Journal YouTube « L'Envers du Billet »
+
+## Épisodes
+| N° | Sujet | État |
+|---|---|---|
+| 0 | Ponzi (1920), fait avant ce moteur | public depuis le 29/12/2026 |
+| 1 | Barings, compte 88888 | envoi prévu le 30/12/2026 vers 9 h 20, sortie à 17 h 30, par la conversation d'origine |
+
+Shorts déjà faits : Tour Eiffel (Lustig), Blockbuster et Netflix, Barings, tulipes, billet de 20 €.
+
+## Départ au 30/12/2026
+98 abonnés, vidéos récentes : moins de 10 vues chacune. Pas assez de vues pour tirer une leçon.
+
+## Sujets conseillés (à vérifier avant de choisir)
+1. Affaire Kerviel et Société Générale (conseillé par Muse) : personne vivante, s'en tenir aux jugements définitifs.
+2. Bernie Madoff
+3. Le scandale de Panama (1892)
+4. John Law et la première bulle française (1720)
+5. La faillite d'Enron
+
+## À tester
+Épisode 2 : l'objet mystère dit à voix haute dans les 30 premières secondes. Chiffre visé : plus de 40 % de la vidéo regardée.
+
+## Remarques du propriétaire
+- Accent : la première voix (Chatterbox) était « nulle ». Voix 3 choisie le 29/12.
+- Rester économe. Il veut une miniature à chaque vidéo.

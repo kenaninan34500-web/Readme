@@ -1,0 +1,492 @@
+1
+00:00:00,500 --> 00:00:05,612
+Singapour, le 23 février 1995. Un jeune homme quitte son bureau en
+
+2
+00:00:05,612 --> 00:00:11,266
+prétextant une visite à sa femme à l'hôpital. En réalité, il rentre faire
+
+3
+00:00:11,266 --> 00:00:12,041
+sa valise.
+
+4
+00:00:12,421 --> 00:00:17,056
+Il a 27 ans, il aura 28 ans dans deux jours. Et le lendemain de son
+
+5
+00:00:17,056 --> 00:00:22,106
+anniversaire, la plus ancienne banque d'affaires d'Angleterre sera morte.
+
+6
+00:00:22,486 --> 00:00:27,340
+Cette banque a survécu à Napoléon, à deux guerres mondiales et à tous les
+
+7
+00:00:27,340 --> 00:00:32,127
+krachs. Elle gère une partie de la fortune de la reine. Elle ne survivra
+
+8
+00:00:32,127 --> 00:00:33,590
+pas à un seul employé.
+
+9
+00:00:33,970 --> 00:00:38,520
+Il s'appelle Nick Leeson. Et le plus incroyable dans cette histoire, ce
+
+10
+00:00:38,520 --> 00:00:42,749
+n'est pas ce qu'il a fait. C'est que sa banque avait été prévenue.
+
+11
+00:00:48,779 --> 00:00:53,858
+Pour comprendre le choc, il faut remonter en 1762. À Londres, les frères
+
+12
+00:00:53,858 --> 00:00:58,654
+Baring fondent une maison de commerce qui va devenir une banque hors
+
+13
+00:00:58,654 --> 00:00:59,077
+norme.
+
+14
+00:00:59,457 --> 00:01:05,039
+En 1890, elle manque déjà de mourir. Elle a trop misé sur l'Argentine, et
+
+15
+00:01:05,039 --> 00:01:09,474
+il faut que la Banque d'Angleterre organise son sauvetage.
+
+16
+00:01:09,853 --> 00:01:14,675
+Retenez bien ce détail, parce que la deuxième fois, personne ne viendra.
+
+17
+00:01:15,055 --> 00:01:20,243
+Elle s'en relève, et elle retrouve même tout son prestige. En 1952, la
+
+18
+00:01:20,243 --> 00:01:25,356
+jeune reine Elizabeth II la choisit pour veiller sur une partie de la
+
+19
+00:01:25,356 --> 00:01:26,468
+fortune royale.
+
+20
+00:01:26,848 --> 00:01:32,382
+Mais dans les années 1990, Barings est une vieille dame très respectable.
+
+21
+00:01:32,382 --> 00:01:33,974
+Et le monde a changé.
+
+22
+00:01:37,004 --> 00:01:41,293
+Nick Leeson n'a rien d'un héritier. Son père est plâtrier, dans la
+
+23
+00:01:41,293 --> 00:01:42,593
+banlieue de Londres.
+
+24
+00:01:42,973 --> 00:01:48,279
+Il entre chez Barings en 1989, au service qui vérifie et enregistre les
+
+25
+00:01:48,279 --> 00:01:53,661
+opérations. C'est l'arrière-boutique de la banque, loin des projecteurs.
+
+26
+00:01:54,041 --> 00:01:58,770
+Il est doué. On l'envoie en Indonésie, démêler un dossier d'environ 100
+
+27
+00:01:58,770 --> 00:02:00,036
+millions de livres.
+
+28
+00:02:00,416 --> 00:02:06,144
+Il s'en sort si bien qu'en 1992, on lui confie un poste à Singapour.
+
+29
+00:02:06,524 --> 00:02:11,200
+Et là, Barings commet l'erreur qui va tout déclencher. Leeson passe les
+
+30
+00:02:11,200 --> 00:02:15,942
+ordres en bourse, et c'est aussi lui qui dirige ceux qui les contrôlent.
+
+31
+00:02:16,322 --> 00:02:21,002
+Imaginez un joueur de casino qui tiendrait lui-même la comptabilité de
+
+32
+00:02:21,002 --> 00:02:23,810
+ses pertes. Voilà exactement la situation.
+
+33
+00:02:26,840 --> 00:02:31,380
+En juillet 1992, un compte un peu spécial est ouvert. Il sert à ranger
+
+34
+00:02:31,380 --> 00:02:36,050
+les petites erreurs, celles qui arrivent tous les jours sur un marché où
+
+35
+00:02:36,050 --> 00:02:37,283
+tout le monde crie.
+
+36
+00:02:37,663 --> 00:02:41,844
+Son numéro, facile à retenir, est composé de cinq 8 à la suite : 88888.
+
+37
+00:02:42,224 --> 00:02:47,203
+Un jour, un membre de son équipe se trompe : il vend au lieu d'acheter.
+
+38
+00:02:47,203 --> 00:02:49,307
+La perte est de 20 000 livres.
+
+39
+00:02:49,687 --> 00:02:53,879
+Leeson pourrait le signaler, mais il préfère la cacher dans ce compte.
+
+40
+00:02:54,259 --> 00:02:58,560
+C'est là que tout bascule. Car une fois qu'on a caché une perte, il est
+
+41
+00:02:58,560 --> 00:03:00,680
+très tentant de cacher la suivante.
+
+42
+00:03:01,060 --> 00:03:05,644
+Leeson se met à parier sans autorisation, pour se refaire. Quand il
+
+43
+00:03:05,644 --> 00:03:10,502
+gagne, il l'annonce à Londres. Quand il perd, il range la perte dans le
+
+44
+00:03:10,502 --> 00:03:11,460
+compte secret.
+
+45
+00:03:11,840 --> 00:03:17,876
+Fin 1992, il affiche 10 millions de livres de bénéfices. On lui verse une
+
+46
+00:03:17,876 --> 00:03:21,846
+prime de 150 000 livres, trois fois son salaire.
+
+47
+00:03:22,226 --> 00:03:26,887
+En réalité, le compte secret cache déjà environ 2 millions de pertes.
+
+48
+00:03:27,267 --> 00:03:35,673
+Fin 1993, le trou dépasse les 20 millions. Fin 1994, il dépasse les 200
+
+49
+00:03:35,673 --> 00:03:36,739
+millions.
+
+50
+00:03:37,119 --> 00:03:41,531
+Pour tenir, il doit mentir tous les jours. Il trafique les rapports, il
+
+51
+00:03:41,531 --> 00:03:46,068
+invente des opérations, il s'arrange pour que les chiffres tombent juste.
+
+52
+00:03:46,448 --> 00:03:50,758
+Chaque mensonge en demande un autre, un peu plus gros que le précédent.
+
+53
+00:03:51,138 --> 00:03:55,721
+Et pendant ce temps, à Londres, on le prend toujours pour un génie. Son
+
+54
+00:03:55,721 --> 00:03:59,981
+petit bureau à l'autre bout du monde semble rapporter plus que des
+
+55
+00:03:59,981 --> 00:04:01,079
+services entiers.
+
+56
+00:04:04,109 --> 00:04:09,130
+À l'été 1994, des contrôleurs internes débarquent à Singapour. Leur
+
+57
+00:04:09,130 --> 00:04:14,226
+rapport est clair : le même homme ne doit pas parier et vérifier ses
+
+58
+00:04:14,226 --> 00:04:18,648
+propres paris. C'est un risque majeur pour toute la banque.
+
+59
+00:04:19,028 --> 00:04:23,643
+La direction lit le rapport. Et elle laisse Leeson en place, parce qu'il
+
+60
+00:04:23,643 --> 00:04:25,374
+rapporte beaucoup d'argent.
+
+61
+00:04:25,754 --> 00:04:30,393
+Pourtant, il y avait un signe énorme. Leeson prétendait gagner des
+
+62
+00:04:30,393 --> 00:04:33,626
+fortunes avec une méthode presque sans risque.
+
+63
+00:04:34,006 --> 00:04:38,670
+Mais plus il gagnait, plus il réclamait d'argent à Londres. Et Londres
+
+64
+00:04:38,670 --> 00:04:42,934
+envoyait les fonds, sans vraiment vérifier à quoi ils servaient.
+
+65
+00:04:43,314 --> 00:04:47,340
+Pourquoi personne ne pose la question ? Peut-être parce que la réponse
+
+66
+00:04:47,340 --> 00:04:49,122
+coûterait cher à tout le monde.
+
+67
+00:04:49,502 --> 00:04:54,855
+Pour l'année 1994, la banque s'apprête à annoncer 102 millions de livres
+
+68
+00:04:54,855 --> 00:04:59,390
+de bénéfices, et elle a prévu de distribuer autant en primes.
+
+69
+00:04:59,770 --> 00:05:05,227
+En réalité, avec le trou caché à Singapour, il n'y a pas de bénéfices du
+
+70
+00:05:05,227 --> 00:05:06,970
+tout. Il y a une perte.
+
+71
+00:05:07,350 --> 00:05:13,047
+En janvier 1995, un contrôleur repère enfin une anomalie. Leeson invente
+
+72
+00:05:13,047 --> 00:05:18,745
+une transaction, fabrique un faux justificatif, et gagne encore quelques
+
+73
+00:05:18,745 --> 00:05:19,457
+semaines.
+
+74
+00:05:19,837 --> 00:05:24,838
+Au même moment, la bourse de Singapour s'inquiète elle aussi. Elle alerte
+
+75
+00:05:24,838 --> 00:05:28,743
+Barings, car les paris de Leeson deviennent gigantesques.
+
+76
+00:05:29,124 --> 00:05:33,604
+La réponse de la direction tient en une idée : ne vous en faites pas,
+
+77
+00:05:33,604 --> 00:05:35,033
+nous avons les moyens.
+
+78
+00:05:38,063 --> 00:05:43,657
+Le 16 janvier 1995, Leeson parie que la bourse japonaise ne va presque
+
+79
+00:05:43,657 --> 00:05:48,452
+pas bouger. Pour gagner, il lui suffit que rien ne se passe.
+
+80
+00:05:48,832 --> 00:05:53,617
+Le lendemain, avant l'aube, un séisme terrible frappe la ville de Kobe.
+
+81
+00:05:53,617 --> 00:05:56,246
+Plus de 6 000 personnes perdent la vie.
+
+82
+00:05:56,626 --> 00:06:01,027
+C'est d'abord une tragédie humaine. Mais c'est aussi un choc pour les
+
+83
+00:06:01,027 --> 00:06:03,004
+marchés, et la bourse décroche.
+
+84
+00:06:03,384 --> 00:06:08,875
+Leeson pourrait encore tout avouer. À la place, il augmente ses paris. Il
+
+85
+00:06:08,875 --> 00:06:13,539
+achète, encore et encore, en espérant que les cours remontent.
+
+86
+00:06:13,919 --> 00:06:18,361
+Mais les cours ne remontent pas. En moins de deux mois, les pertes
+
+87
+00:06:18,361 --> 00:06:23,005
+cachées sont multipliées par quatre. Elles atteignent 827 millions de
+
+88
+00:06:23,005 --> 00:06:23,476
+livres.
+
+89
+00:06:23,856 --> 00:06:28,678
+Pour vous donner une idée, la banque entière dispose d'environ 350
+
+90
+00:06:28,678 --> 00:06:34,011
+millions de capital. Leeson a perdu plus de deux fois ce qu'elle possède.
+
+91
+00:06:37,041 --> 00:06:42,470
+Le 23 février, un employé venu de Londres pose une question de trop.
+
+92
+00:06:42,470 --> 00:06:44,945
+Leeson comprend que c'est fini.
+
+93
+00:06:45,325 --> 00:06:49,312
+Il laisse un mot où il s'excuse, et s'envole le soir même pour la
+
+94
+00:06:49,312 --> 00:06:50,722
+Malaisie avec sa femme.
+
+95
+00:06:51,102 --> 00:06:55,671
+Le lendemain, ses collègues ouvrent enfin le compte aux cinq 8. Et ils
+
+96
+00:06:55,671 --> 00:06:57,108
+découvrent le gouffre.
+
+97
+00:06:57,488 --> 00:07:03,159
+À Londres, la Banque d'Angleterre tente un sauvetage en urgence. Il faut
+
+98
+00:07:03,159 --> 00:07:08,752
+trouver un sauveur, comme en 1890. Mais cette fois, l'opération échoue.
+
+99
+00:07:09,132 --> 00:07:16,769
+Le dimanche 26 février 1995, Barings s'effondre. Elle avait 233 ans.
+
+100
+00:07:17,149 --> 00:07:22,456
+Quelques jours plus tard, la banque néerlandaise ING la rachète pour une
+
+101
+00:07:22,456 --> 00:07:23,709
+livre symbolique.
+
+102
+00:07:24,089 --> 00:07:30,017
+Attention, ce n'était pas une si bonne affaire : ING doit aussi injecter
+
+103
+00:07:30,017 --> 00:07:34,052
+540 millions de livres pour payer les créanciers.
+
+104
+00:07:34,432 --> 00:07:40,133
+Leeson, lui, tente de rentrer en Europe. Le 2 mars, il est arrêté à
+
+105
+00:07:40,133 --> 00:07:42,176
+l'aéroport de Francfort.
+
+106
+00:07:45,206 --> 00:07:51,313
+En décembre 1995, il plaide coupable à Singapour. Il est condamné à six
+
+107
+00:07:51,313 --> 00:07:53,206
+ans et demi de prison.
+
+108
+00:07:53,586 --> 00:07:59,183
+Pendant sa détention, son mariage prend fin et on lui découvre un cancer
+
+109
+00:07:59,183 --> 00:08:03,847
+du côlon. Il guérit, et retrouve la liberté en juillet 1999.
+
+110
+00:08:04,227 --> 00:08:08,834
+Depuis, il donne des conférences. Et il a même rejoint une société qui
+
+111
+00:08:08,834 --> 00:08:11,203
+enquête sur les fraudes financières.
+
+112
+00:08:11,583 --> 00:08:16,854
+Alors, qui a tué Barings ? Leeson a menti, falsifié et trompé tout le
+
+113
+00:08:16,854 --> 00:08:19,604
+monde, et il a été condamné pour ça.
+
+114
+00:08:19,984 --> 00:08:24,850
+Mais les enquêteurs ont aussi mis en cause la direction. Les alertes
+
+115
+00:08:24,850 --> 00:08:27,355
+existaient. Le rapport était écrit.
+
+116
+00:08:27,735 --> 00:08:31,458
+Personne n'a voulu regarder de trop près l'homme qui rapportait autant.
+
+117
+00:08:31,838 --> 00:08:36,253
+C'est peut-être la vraie leçon de cette histoire. Quand quelqu'un gagne
+
+118
+00:08:36,253 --> 00:08:40,295
+beaucoup, sans risque et sans explication, ce n'est pas le moment
+
+119
+00:08:40,295 --> 00:08:43,528
+d'applaudir. C'est le moment de poser des questions.
+
+120
+00:08:43,908 --> 00:08:48,942
+Et vous, à qui donnez-vous le plus de torts : au trader, ou à ses patrons
+
+121
+00:08:48,942 --> 00:08:50,735
+? Dites-le en commentaire.
+
+122
+00:08:51,115 --> 00:08:54,888
+Et si vous aimez les histoires vraies que l'argent préfère cacher,
+
+123
+00:08:54,888 --> 00:08:56,832
+abonnez-vous à L'Envers du Billet.
+

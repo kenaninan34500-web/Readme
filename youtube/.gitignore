@@ -1,0 +1,8 @@
+vo/
+*.mp4
+mix.wav
+part*
+l.txt
+planche*.png
+voix.log
+__pycache__/
