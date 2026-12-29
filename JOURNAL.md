@@ -10,7 +10,7 @@
 - Corrigé le 29/12 : le boum du globe ne couvrait pas « Pompéi ». La voix seule est aussi entendue « peu pays » par l'outil sur un court extrait. Écrire les lieux en grand à l'écran.
 
 - Courbe de l'épisode 1 (45 min, 131 vues, 97 % via « Pour toi ») : encore présents à 1 s 63 %, 2 s 45 %, 3 s 41 %, 5 s 24 %, 10 s 12 %, 21 s 6 %, 33 s 5 %. 55 % partent avant 2 s : l'ouverture est LE problème. De 21 à 33 s presque personne ne part : l'histoire et la chute tiennent. 10 likes pour 131 vues.
-- Priorité de l'épisode 2 : image forte et phrase choc à l'image 1, aucun globe avant 1,5 s, lieu écrit en grand. Chiffre à battre : 45 % encore là à 2 s.
+- Priorité de l'épisode 2 (choix du propriétaire) : garder le globe au début pour le suspense, mais arrêt à 1,75 s au lieu de 2,05 s, danger à 3 s au lieu de 4,6 s, titre « TU NAIS OÙ ? ». Chiffre à battre : 45 % encore là à 2 s.
 
 ## Idées suivantes
 - Paris 1348, la peste arrive
@@ -22,7 +22,7 @@
 ## Paris
 | Épisode | Ce qui change | Chiffre visé | Résultat à 48 h |
 |---|---|---|---|
-| 2 | Danger dès la 1re seconde, globe 1 s max, histoire avant 2 s | Plus de 60 % encore là à 2 s (épisode 1 : 45 %) et temps moyen au-dessus de 6 s | à lire |
+| 2 | Globe plus rapide avec titre-question, danger avant 3 s | Plus de 60 % encore là à 2 s (épisode 1 : 45 %) et temps moyen au-dessus de 6 s | à lire |
 
 ## Verdicts
 | Épisode | Verdict | Pourquoi |

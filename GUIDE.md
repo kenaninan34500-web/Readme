@@ -5,14 +5,14 @@ Objectif : 10 000 abonnés. Une bonne vidéo par jour au maximum. Ne rien publie
 ## Format
 - 28 à 40 s, 1080x1920, 30 i/s, français, dessin animé 2D sombre à gros contours, sous-titres mot à mot.
 - Récit en « tu », une chute vraie et surprenante, vocabulaire simple. Un pays ou une époque par épisode.
-- Début (règle du 29/12, à garder tant que les chiffres ne la contredisent pas) : le danger ou l'image la plus forte dès la 1re seconde, globe en éclair (1 s max) avec le nom du lieu, histoire lancée avant 2 s. Le globe long de l'épisode 1 (4,6 s) est abandonné. Fin : globe et question au spectateur.
+- Début (décision du propriétaire, 29/12, ne pas changer sans lui) : TOUJOURS le globe, dès l'image 0, avec la voix « Où vas-tu naître, cette fois ? ». Le suspense est de savoir où il s'arrête : départ très rapide, freinage, arrêt avant 1,8 s, lieu révélé, puis coupe vers le danger avant 3 s (épisode 1 : 4,6 s). La première phrase après le lieu est la plus forte de l'épisode. Fin : globe et question au spectateur.
 - Pas de gore, pas de personne vivante réelle, pas de sujet politique ou religieux clivant, pas de copie d'une autre vidéo.
 
 ## Fabrication
 1. `npm i` à la racine. Copier `episodes/00-modele` vers `episodes/NN-sujet` (ne pas modifier le modèle ni `moteur/` sauf vrai bug).
 2. Vérifier les faits avec au moins 2 sources web. Séparer le vrai de l'inventé.
 3. Voix : ElevenLabs, voix `3Tp5mYhT9wrfnry9pzvV` (Hugo), modèle `eleven_v4`, 1 seule prise, 600 caractères max. `creative_get_flow_run_status` donne l'URL du MP3 (à enregistrer en `voice.mp3` dans le dossier) et le minutage des mots (à recopier dans `words.json` : {t, s}, chiffres écrits en chiffres, sans les balises [..]).
-4. `scenes.js` : réécrire les scènes et DUR (dernier mot + 0,8 s). Dessins réutilisables dans `moteur/decors.js`. Globe éclair : `globe(t,{stop:.45,lon,lat,nom:'PARIS'})`, scène de 1 s max.
+4. `scenes.js` : réécrire les scènes et DUR (dernier mot + 0,8 s). Dessins réutilisables dans `moteur/decors.js`. Globe d'ouverture : `globe(t,{stop:1.75,tours:3.2,zoom:.45,lon,lat,nom:'PARIS'})`, caler l'arrêt juste avant le nom du lieu dans la voix.
 5. `son.py` : bruitages par scène et `m.proteger(...)` sur le lieu, les chiffres et la chute.
 6. Images de contrôle : `node moteur/rendu.js episodes/NN-sujet still 0.1 1 2.5 ...` puis regarder `st/`.
 7. Tout fabriquer (environ 1 min) : `bash moteur/faire.sh episodes/NN-sujet Nom_du_fichier`, regarder `out/planche.jpg`, puis relire le son.
@@ -40,7 +40,7 @@ Lire en plus `video_view_retention_second` et `video_view_retention_percentage` 
 
 | Ce que montrent les chiffres | Solution |
 |---|---|
-| Départs dans les 3 premières secondes | Commencer par le moment le plus fort ou une phrase choc, globe raccourci à 1 s |
+| Départs dans les 3 premières secondes | Garder le globe mais le raccourcir encore (arrêt à 1,2 s), changer le titre ou la première phrase après le lieu. Si 3 épisodes de suite restent sous 50 % à 2 s, montrer les chiffres au propriétaire et lui proposer un essai sans globe |
 | Chute à une seconde précise | Trouver la scène en cause, la couper ou la remplacer |
 | Bonne rétention, peu de partages et commentaires | Sujet plus surprenant, question finale plus facile à répondre |
 | Presque aucune vue « Pour toi » | Vérifier que la vidéo est publique et la signaler au propriétaire ; changer sujet, description et hashtags |
@@ -126,12 +126,8 @@ Un agent séparé (outil Agent, type general-purpose, un seul à la fois), qui n
 - Son avis est une opinion, pas un ordre. Suivre une correction si elle est vérifiable ou si le directeur est d'accord. Noter ses notes dans JOURNAL.md et les comparer aux chiffres à 48 h.
 - Avec les vidéos, envoyer seulement la vidéo et la question, rien de personnel.
 
-## Miniature (demande du propriétaire)
-- La publication ne permet pas de choisir une miniature : la première image de la vidéo EST la miniature. Dans `scenes.js`, exporter `TITRE={haut:'PARIS, 1348',gros:['LA PESTE','EST CHEZ TOI']}` : elle s'affiche de 0 à 1 s, dès l'image 0.
-- 2 à 5 mots en gros, 2 lignes au plus, le lieu et la date dans le bandeau rouge. Derrière : le visage effrayé ou le danger, en gros plan, jamais un globe ni un décor vide.
-- Elle ne doit pas gêner l'accroche : la voix dit la même phrase que le titre, dès 0 s (« Tu cours, ou tu meurs ? »). Une seule idée à l'écran : les sous-titres sont coupés pendant la 1re seconde. L'image derrière bouge dès l'image 0, jamais un écran figé.
-- C'est un pari : si moins de gens restent à 2 s que sur l'épisode 1 (45 %), réduire le titre à 0,3 s ou l'enlever à l'épisode suivant.
-- Elle doit donner envie sans raconter la chute, et dire vrai. Même style à chaque épisode pour que le profil soit reconnaissable.
-- Regarder l'image 0 en petit (200 px de large) : tout doit rester lisible. Le directeur la note avec l'accroche.
-
+## Miniature et titre d'ouverture
+- La publication ne permet pas de choisir une miniature : la première image de la vidéo EST la miniature. C'est donc le globe avec un titre court qui pose la question sans donner le lieu : `TITRE={gros:['TU NAIS OÙ ?'],y:170,fin:1.5}`. Pas de lieu dans le titre, il casserait le suspense.
+- Titre au-dessus du globe, lisible à 200 px de large, retiré avant que le lieu apparaisse. Pas de sous-titres pendant ce temps.
+- Pour varier d'un épisode à l'autre : couleur du ciel, angle du globe, titre (« TU NAIS OÙ ? », « BONNE CHANCE... », « PIRE ÉPOQUE ? »), un seul à la fois.
 - Exemple d ouverture avec miniature : `episodes/00-exemple-ouverture` (envoyé au propriétaire le 29/12, avis en attente).
