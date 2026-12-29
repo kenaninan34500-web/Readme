@@ -57,18 +57,18 @@ class Mix:
         t=sorted(set(round(x,1) for x in s.t));D=s.info['DUR'];g=[(a,z) for a,z in zip([0]+t,t+[D]) if z-a>1.2]
         print(f'bruitages : {len(t)} moments, {len(t)/D:.1f} par seconde ; trous de plus de 1,2 s :',g or 'aucun')
     def finir(s,voix,sortie,present=1.0):
-        """present : 1 = normal, 1.3 = bruitages en avant, 1.6 = tres en avant (niveau choisi par le proprietaire)"""
+        """present : 1 = normal, 1.3 = bruitages en avant, 1.6 = tres en avant, 2.0 = maximum utile (niveau choisi par le proprietaire)"""
         s.bilan()
         ir=b.rng.standard_normal((int(.8*SR),2))*np.exp(-np.arange(int(.8*SR))/SR*7)[:,None];ir/=np.sqrt((ir**2).sum(0));B=s.fx+s.amb;B=B+.15*np.stack([fftconvolve(B[:,c],ir[:,c])[:s.N] for c in(0,1)],1)
         v=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',voix,'-af','highpass=f=80,acompressor=threshold=-20dB:ratio=3:attack=5:release=80:makeup=2','-ac','1','-ar',str(SR),'-f','f32le','-'],capture_output=True,check=True).stdout,np.float32)[:s.N]
-        V=np.zeros(s.N);V[:len(v)]=v/np.abs(v).max()*.92;e=np.convolve(np.abs(V),np.ones(4000)/4000,'same');g=present*(1-(.5 if present<=1 else .3 if present<1.5 else .2)*np.clip(e/.06,0,1));p=np.ones(s.N)
+        V=np.zeros(s.N);V[:len(v)]=v/np.abs(v).max()*.92;e=np.convolve(np.abs(V),np.ones(4000)/4000,'same');g=present*(1-(.5 if present<=1 else .3 if present<1.5 else .2 if present<1.9 else .1)*np.clip(e/.06,0,1));p=np.ones(s.N)
         for a,z in s.prot:p[max(0,int((a-.06)*SR)):int(z*SR)]=.3
         g*=np.convolve(p,np.ones(2600)/2600,'same');B=np.tanh(B*g[:,None]*.8)*.62
         w=int(.3*SR)# garde-fou : bruitages au moins 4 dB (ou 2,4 dB si present>1) sous la voix quand elle parle
         c=np.ones(s.N)
         for i in range(0,s.N-w,w):
             a,z=np.sqrt((V[i:i+w]**2).mean()),np.sqrt((B[i:i+w]**2).mean())
-            m=.63 if present<=1 else .76 if present<1.5 else .88
+            m=.63 if present<=1 else .76 if present<1.5 else .88 if present<1.9 else 1.0
             if a>.03 and z>a*m:c[i:i+w]=a*m/z
         B*=np.convolve(np.pad(c,1500,mode='edge'),np.ones(3001)/3001,'valid')[:s.N,None]
         o=np.tanh((B+V[:,None])*1.05);o/=np.abs(o).max()/.95;o[-900:]*=np.linspace(1,0,900)[:,None]
