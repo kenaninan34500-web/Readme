@@ -2,7 +2,8 @@
 
 | N° | Publié le | Sujet | Durée | Description | Vues | Temps moyen | Vu en entier | Abonnés gagnés |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 2026-12-28 23:49 | Pompéi, le boulanger et les 81 pains | 34 s | Tu nais boulanger à Pompéi… | 131 (à 45 min) | 6,0 s | 3 % | 0 |
+| 1 | 2026-12-28 23:49 | Pompéi, le boulanger et les 81 pains | 34 s | Tu nais boulanger à Pompéi… | 616 (à 9 h) | 6,7 s | 8 % | 1 |
+| 2 | tentative de publication 2026-12-29 vers 09:30 | Paris 1348, la peste et les planètes | 29 s | Tu nais à Paris en 1348… | à lire | | | |
 
 ## Leçons
 - Provisoire (29/12, 15 min après publication, 61 vues) : 5,4 s regardées en moyenne sur 34 s. Les départs semblent arriver juste après le globe (fini à 4,6 s). À tester dans l'épisode 2 : globe raccourci et moment fort dès les premières secondes. À confirmer avec les chiffres complets.
@@ -12,8 +13,10 @@
 - Courbe de l'épisode 1 (45 min, 131 vues, 97 % via « Pour toi ») : encore présents à 1 s 63 %, 2 s 45 %, 3 s 41 %, 5 s 24 %, 10 s 12 %, 21 s 6 %, 33 s 5 %. 55 % partent avant 2 s : l'ouverture est LE problème. De 21 à 33 s presque personne ne part : l'histoire et la chute tiennent. 10 likes pour 131 vues.
 - Priorité de l'épisode 2 (choix du propriétaire) : garder le globe au début pour le suspense, mais arrêt à 1,75 s au lieu de 2,05 s, danger à 3 s au lieu de 4,6 s, titre « TU NAIS OÙ ? ». Chiffre à battre : 45 % encore là à 2 s.
 
+- Épisode 1 à 9 h (616 vues) : 48 % à 2 s, 27 % à 5 s, 48 likes, 2 favoris, 0 commentaire, 1 abonné. TikTok continue de la montrer la nuit.
+- Épisode 2 : le directeur a vu une vraie erreur de logique (porte déjà ouverte avant « Tu ouvres ? »). Vérifier que l'image ne répond jamais à la question. Bras : les garder courts, attachés à l'épaule, ou les supprimer.
+
 ## Idées suivantes
-- Paris 1348, la peste arrive
 - Versailles, côté domestiques
 - Mousse sur un bateau pirate
 - Japon, village maudit
@@ -32,3 +35,4 @@
 ## Notes du directeur
 | Épisode | Accroche | Clarté | Dessin | Rythme | Fin | Décision | Avait-il raison (48 h) ? |
 |---|---|---|---|---|---|---|---|
+| 2 | 7 | 8 | 6, puis 7 après retrait d'un bras raté | 7 | 7 | PUBLIER après 2 tours | à lire |
