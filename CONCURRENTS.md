@@ -11,7 +11,9 @@ Partage du travail : L'Espion démonte les vidéos des concurrents, Le Dénicheu
 - #etsi ne sert à rien : TikTok montre des vidéos sur la boutique Etsy.
 
 ## Budget vidIQ (135 crédits le 30/12, retour à 150 le 30/01/2027)
-L'Espion : 1 vidéo regardée par semaine, le lundi (10 crédits). Le Dénicheur : garder environ 1 recherche tous les 2 jours (5 crédits) pour tenir le mois. Aucun achat.
+**Crédits gratuits du jour** : vidIQ en offre quelques-uns par jour, perdus si personne ne les réclame. L'Espion et Le Dénicheur, à CHAQUE passage, avant toute dépense : charger et appeler `vidiq_daily_credits_claim` (gratuit, une seule fois par jour pour tout le compte). Déjà réclamés ou refusés : continuer, ne pas réessayer. Noter ici le nombre reçu.
+Premier essai le 30/12 : refusé, car le compte vidIQ est neuf. Possible à partir du 31/12 à 1 h (heure de Paris). Montant : pas encore connu.
+L'Espion : 1 vidéo regardée par semaine, le lundi (10 crédits). Le Dénicheur : garde son rythme, 1 recherche par jour au maximum (5 crédits), choix du propriétaire le 30/12 à 21 h 49. Aucun achat.
 
 ## MÉTHODE À ESSAYER, par compte
 **« Et si » (30/12)** : le supplice est déjà en cours à la première image, puis une seule scène au présent, en « tu », sans cours d'histoire. C'est aussi l'ordre du Patron. Hypothèse, à mesurer.
