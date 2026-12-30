@@ -8,7 +8,7 @@
 | 2 | 2026-12-29 09:24 (publiée à la demande du propriétaire, compte comme l'épisode du 29/12) | Paris 1348, la peste et les planètes | 29 s | Tu nais à Paris en 1348… | 645 (à 5 h 30, plafonne) | 9,3 s | 20 % | 0 |
 | 3 | 2026-12-29 15:01 (demande du propriétaire, 2e épisode du jour) | Pirates, vers 1720 | 24 s | Tu nais aux Caraïbes… | 183 (à 4 h 30) | 5,9 s | 12 % | 1 |
 | 4 | 2026-12-29 21:18, compte « Où tu naîtra » (_000YLvrPRLKbpDMUiGo_21vcKHpClIT9qsV, choisi par le propriétaire) ; Windsor confirme, sans numéro de vidéo | Gévaudan 1765, la Bête | 42 s | Tu nais dans le Gévaudan, en 1765… (absente de la version en ligne) | 0 (à 13 h) | non lisible | 0 % | 0 |
-| 5 | 2026-12-30 17h57, **tentative de publication**, compte « Où tu naîtra » | Strasbourg 1518, la danse sans fin | 29 s | Ta sœur danse depuis quatre jours… | à lire | à lire | à lire | à lire |
+| 5 | 2026-12-30 17h58, compte « Où tu naîtra » ; Windsor confirme, sans numéro de vidéo | Strasbourg 1518, la danse sans fin | 29 s | Ta sœur danse depuis quatre jours… | à lire | à lire | à lire | à lire |
 
 ## Leçons
 - Provisoire (29/12, 15 min après publication, 61 vues) : 5,4 s regardées en moyenne sur 34 s. Les départs semblent arriver juste après le globe (fini à 4,6 s). À tester dans l'épisode 2 : globe raccourci et moment fort dès les premières secondes. À confirmer avec les chiffres complets.
