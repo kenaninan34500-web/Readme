@@ -1,0 +1,4 @@
+{"voix":"gaspard","lignes":[
+["Alors dis-moi, est-ce que tu serais disponible demain matin pour ça ?",["emotions.happy=2","delivery.tempo=1"],0.3],
+["Attention, êtes-vous vraiment certain de vouloir continuer maintenant ?",["delivery.tempo=1"],0.3]
+]}

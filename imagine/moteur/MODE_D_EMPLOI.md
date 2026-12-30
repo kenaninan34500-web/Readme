@@ -1,0 +1,16 @@
+# Moteur 3D « imagine » (construit le 30/12/2026)
+Three.js dans Chromium (SwiftShader), avatars Microsoft Rocketbox (licence MIT), images vers ffmpeg. Environ 1 image par seconde : 28 s de vidéo = 15 min.
+
+1. `bash voix/gaspard/installer.sh` en arrière-plan DÈS LE DÉBUT (9 min).
+2. `cd imagine/moteur && npm i && bash recuperer.sh` (20 s). Ajouter un personnage ou une animation : une ligne dans `avatars.txt` / `animations.txt` (noms du dépôt Rocketbox).
+3. Copier `episodes/01-oui-oui` vers `episodes/NN-sujet`. Écrire `voix.json`, puis `~/zonos/v/bin/python voix.py episode/voix.json /tmp/v` (une phrase = un wav, silences raccourcis). Refaire la phrase 5 avec d'autres graines : ajouter `5 10`. Viser 22 s de voix au total.
+4. `~/zonos/v/bin/python prep.py /tmp/v /tmp/vf` (accélère un peu, fabrique les « blblbl » à partir de `flou.json`), puis `python3 temps.py /tmp/v` : `tl.json` donne les moments M, les plans se calent seuls.
+5. `scenes.js` : un plan par `if`. Contrôle : `node image.mjs episode planche.jpg 0 1.5 3 ...`.
+6. `node rendu.mjs episode image.mp4` en arrière-plan. UN seul processus : deux dépassent la mémoire. Interrompu, le relancer : il reprend. Si `scenes.js` change, effacer les images concernées dans `image.mp4.img/` (nom = numéro d'image, 30 par seconde).
+7. `mix.py` (bruitages), puis `PY=~/zonos/v/bin/python bash monter.sh episode /tmp/v image.mp4 sortie.mp4`. Ne pas transcrire pendant le rendu (mémoire).
+
+## Outils
+- `lib.js` : `Perso.creer(nom, animations)`, `jouer({anim:1}, t)`, `tete(hoche, tourne, penche)`, `mimique({bouche, sourire, triste, sourcils, inquiet, yeux, plisse, etire, regardX...})`, `surTete(objet)`, `studio`, `sousTitres`, `bulle`.
+- `decors.js` : place de village, voiture, arbre, banderole, confettis, casque, fusée, pas de tir, fumée, cabine. Le salon avec la télé (écran qui filme un vrai plateau) est dans `episodes/01-oui-oui/scenes.js`.
+- Animations assises : `m_sit_chair_breathe_01` regarde devant ; `m_sit_chair_idle_nervous_01` tourne la tête (visage caché dans un casque).
+- Sons Soundza : ne pas les ranger ici (dépôt public). Identifiants à retélécharger dans `~/snd/` : boing cmukcqufmgqzstdmr9lnzgltn, fusee cmx5l78d8gsyq4ibsk00flvgd, foule cmw7htd3t4hjcdt4j8nn8rytc, radio cmvcm7rgyfc9du6o9dmimrb3s, musique wztwavy5k7y08d7qbqhokswd, rue cmvdz83z0t47ukgfmzmq7kelc, wahwah cmve0hrb44397kpbzcdc4hilp, clang cmvclt9uda90eacy9sq2v7hxf, whoosh tg7029zfdhudv20rh83utwe2, scratch cmvcm5xsvhhg6quumjo2r8h7m, confetti cmxf2x345001707jno7vhvlj1, cockpit cmukepwe09zrb2ci4x0s435bz, bip cmvpwthrazcj2jgtqo22zm5hc ; pleurs : `generate_sound` « comedic exaggerated woman sobbing ».

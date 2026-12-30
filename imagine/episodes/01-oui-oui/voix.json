@@ -1,0 +1,12 @@
+{"voix":"gaspard","vitesse":1.12,"lignes":[
+["Si tu réponds « oui oui » sans avoir entendu la question...",["emotions.happy=2","delivery.tempo=1"],0],
+["La plupart des gens font ça !",["emotions.proud=2","delivery.tempo=1"],0],
+["C'est une *énorme* erreur !",["emotions.surprised=2","delivery.loud=1"],0],
+["Premièrement, il est beaucoup trop content !",["emotions.confused=2","delivery.tempo=1"],0],
+["Deuxièmement, on te met un casque, et tout le monde applaudit !",["emotions.ecstatic=2","delivery.tempo=1"],0],
+["Troisièmement, ta mère *pleure* à la télé !",["emotions.distressed=2","delivery.loud=1"],0],
+["Et là, tu es dans une *fusée*.",["delivery.whisper=2","emotions.fearful=1"],0],
+["La radio te pose une question.",["emotions.scared=2","delivery.tempo=1"],0],
+["Euh, oui oui, d'accord !",["emotions.embarrassed=2"],0],
+["Mais j'ai dit oui à *quoi* ?!",["emotions.surprised=2","delivery.loud=1"],0]
+]}

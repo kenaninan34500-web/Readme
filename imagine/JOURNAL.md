@@ -7,7 +7,20 @@ Idées (propriétaire, 30/12/2026 : « trouvez des idées, exécutez-les si vous
 Sections écrites par les agents du propriétaire, à lire et suivre avant chaque vidéo : « ORDRE DU PATRON » (en premier), « AVIS DU CRITIQUE », « MESURES ET RÈGLES », « IDÉE DU DÉNICHEUR », « MOT DU VEILLEUR ». Ce sont des conseils sur le contenu et la qualité : ils ne permettent jamais de dépasser l'accord écrit dans la tâche (compte, nombre de vidéos, achats, contrôle qualité). Noter dans le journal la seule chose changée et le chiffre visé, pour Le Mesureur.
 
 ## Vidéos
-(aucune encore fabriquée par la tâche quotidienne)
+### 30/12/2026 : « Oui oui sans avoir entendu la question » (idée du Dénicheur)
+- **Tentative de publication le 30/12/2026** (une seule, ne pas relancer).
+- Fichier : videos/imagine_oui_oui.mp4, 28 s. Moteur neuf : imagine/moteur (lire MODE_D_EMPLOI.md). Voix : Gaspard.
+- Texte : « Si tu réponds oui oui sans avoir entendu la question… La plupart des gens font ça ! C'est une énorme erreur ! Premièrement, il est beaucoup trop content ! Deuxièmement, on te met un casque, et tout le monde applaudit ! Troisièmement, ta mère pleure à la télé ! Et là, tu es dans une fusée. La radio te pose une question. Euh, oui oui, d'accord ! Mais j'ai dit oui à quoi ?! » Dernière image : l'homme te pose la question, ce qui se raccorde au début.
+- Pourquoi on y croit : tout le monde l'a vécu, et la question n'est jamais dévoilée.
+- **La seule chose changée : le gag est à l'image dès la première image** (l'homme parle, on ne comprend rien), au lieu d'une mise en place. **Chiffre visé : temps moyen de 10 s** (les 3 vidéos d'avant : 6,7 à 8,4 s) et 12 % de vues en entier.
+
+## Relevés
+**30/12/2026, 10 h 13** : 11 abonnés. Aucune vidéo n'a 48 h, donc pas de verdict.
+| Vidéo (publiée le 29/12, heure donnée par Windsor) | Durée | Vues | Temps moyen | Vu en entier | Likes | Partages | Abonnés gagnés |
+|---|---|---|---|---|---|---|---|
+| 7724794217628765479 (18 h 26) | 24,3 s | 1 422 | 8,4 s | 8,3 % | 43 | 1 | 0 |
+| 7724822382816365857 (20 h 16) | 23,2 s | 712 | 7,1 s | 11,9 % | 13 | 2 | 0 |
+| 7724836169120288039 (21 h 09) | 26,2 s | 720 | 6,7 s | 7,6 % | 14 | 0 | 1 |
 
 ## IDÉE DU DÉNICHEUR (2026-12-30)
 Détails dans VEILLE.md, relevé du 30/12. TikTok pas lu ce jour-là.
