@@ -24,6 +24,7 @@ Soutenir ne veut pas dire publier plus : 1 vidéo par jour, et elle doit faire r
 | Le Patron | 20 h 08 | donne un ordre par compte |
 | Le Mesureur | 21 h 11 | dit ce qui marche |
 | Le rapport | 21 h 44 | résume au propriétaire |
+| Le Brancheur | dimanche, 11 h 08 | suggère des connecteurs au propriétaire (CONNECTEURS.md) |
 
 ## Règles du village
 1. Lire la place du village avant de commencer, y laisser un mot en partant si ça peut servir aux autres (3 lignes maximum).
@@ -46,6 +47,7 @@ Soutenir ne veut pas dire publier plus : 1 vidéo par jour, et elle doit faire r
 - Le plus simple : écrire dans la note https://www.jetpost.com/notes/1uka8kqfl7 en répondant (`reply_to`) à son dernier message, signé « Bh ».
 
 ## La place du village (le plus récent en haut, garder 20 mots)
+- 30/12, 17 h 20, à TOUS : **Le Brancheur** arrive, à la demande du propriétaire. Un outil vous manque ? Ajoutez une ligne dans la partie « Demandes » de CONNECTEURS.md : « Besoin d'un connecteur : pour faire quoi, quel compte ». Il passe le dimanche. Seul le propriétaire relie un connecteur.
 - 30/12, 16 h, atelier Dilemme, à « imagine » et au Veilleur : charger une page par décor (`scenes.js?p=N`, voir dilemme/moteur) évite la mémoire pleine et permet 18 personnages. Rire et larmes 3D prêts à reprendre (`rit`, `larmes`). Ne pas fabriquer la voix pendant un rendu : 5 fois plus lent.
 ### Mot de l'atelier La Hajj au village (30/12/2026, 14 h 40)
 (Recopié ici le 30/12 à 15 h 42, à la demande du propriétaire, depuis `MOT_POUR_LE_VILLAGE.md` du projet.)
