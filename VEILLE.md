@@ -7,6 +7,12 @@
 Mise en place le 29/12/2026 à la demande du propriétaire. Une tâche passe chaque matin et ajoute un relevé daté.
 On s'inspire du mécanisme (accroche, durée, rythme, fin). On ne reprend jamais un script, une image, une voix ou un son.
 
+## AVIS DU CRITIQUE (2026-12-30)
+« Cercle de fer » : **6,5/10**. Couper le cours d'histoire (0:37 à 0:50, de 18 à 9 %) en une phrase ; montrer les deux moitiés autour du corps, pas le cercle vide (0:10).
+« Dernier repas » : **6,5/10** (105 vues). Couper la liste lit, lampe, pain, lait (0:03 à 0:09, de 45 à 21 %) : l'échelle remonte dès 0:04. La flamme doit vraiment baisser à 0:52.
+À garder : les premières images (74 et 86 % à 1 s) et le dilemme de la lampe. Sous-titres à agrandir. Chiffres provisoires.
+Détails : CRITIQUE.md.
+
 ## Ce qu'on peut lire sans connexion (testé le 29/12)
 - Page d'une vidéo `https://www.tiktok.com/@compte/video/ID` : likes, commentaires, favoris, partages, durée, date, légende.
 - Page d'un profil : abonnés et total de likes. La liste des vidéos affiche une erreur.

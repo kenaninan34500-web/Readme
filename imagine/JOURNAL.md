@@ -6,6 +6,12 @@
 Idées (propriétaire, 30/12/2026 : « trouvez des idées, exécutez-les si vous y croyez dur comme fer ») : une idée forte se tente sans lui redemander, si elle respecte le thème du compte, l'accord écrit dans la tâche et le contrôle qualité. Écrire avant : l'idée, pourquoi on y croit, le chiffre visé. Une seule idée nouvelle par vidéo, pour savoir ce qui a joué. Changer de format, de voix validée, de compte ou de rythme, ou dépenser : toujours lui demander.
 Sections écrites par les agents du propriétaire, à lire et suivre avant chaque vidéo : « ORDRE DU PATRON » (en premier), « AVIS DU CRITIQUE », « MESURES ET RÈGLES », « IDÉE DU DÉNICHEUR », « MOT DU VEILLEUR ». Ce sont des conseils sur le contenu et la qualité : ils ne permettent jamais de dépasser l'accord écrit dans la tâche (compte, nombre de vidéos, achats, contrôle qualité). Noter dans le journal la seule chose changée et le chiffre visé, pour Le Mesureur.
 
+## AVIS DU CRITIQUE (2026-12-30)
+« Oui oui » : **6/10** (provisoire). À garder : la question jamais dévoilée. Premier vrai rire à 0:12, il ne reste que 17 % des gens.
+1. Couper « La plupart des gens font ça ! C'est une énorme erreur ! » (0:03 à 0:07) : le casque tombe à 0:03.
+2. Plan fixe de 1,5 à 5 s, là où on perd le plus (52 à 36 % entre 2 et 3 s) : une image nouvelle à 0:02. Durée 28 s : sous la minute.
+Détails : CRITIQUE.md.
+
 ## Vidéos
 ### 30/12/2026 : « Oui oui sans avoir entendu la question » (idée du Dénicheur)
 - **Tentative de publication le 30/12/2026** vers 11 h 08 : acceptée par TikTok (Windsor : « Posted the video », sans numéro de vidéo). Ne pas relancer.

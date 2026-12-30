@@ -5,6 +5,12 @@
 ## Règle
 Idées (propriétaire, 30/12/2026 : « trouvez des idées, exécutez-les si vous y croyez dur comme fer ») : une idée forte se tente sans lui redemander, si elle respecte le thème du compte, l'accord écrit dans la tâche et le contrôle qualité. Écrire avant : l'idée, pourquoi on y croit, le chiffre visé. Une seule idée nouvelle par vidéo, pour savoir ce qui a joué. Changer de format, de voix validée, de compte ou de rythme, ou dépenser : toujours lui demander.
 
+## AVIS DU CRITIQUE (2026-12-30)
+« Rire ou pleurer » : **6/10** (provisoire). À garder : le piège à 0:44 et la fin « A ou B ? ».
+1. Le choix A dure 21 s et répète la blague (33 à 21 % entre 7 et 11 s) : commencer par « Tu es viré ! », une seule peine de prison, choix B dès 0:14.
+2. Les larmes en billes bleues partent sur les côtés (0:29, 0:40) : les faire couler vers le bas.
+Détails : CRITIQUE.md.
+
 ## Vidéos
 ### En réserve, NON publiée : « Ta tête gonfle à chaque mensonge, ou tu rétrécis à chaque vérité ? »
 Signalée le 30/12/2026 par le message de lancement de la tâche, lu après la publication du jour. Pas ouverte ni contrôlée ici. D'après ce message : 67,57 s, déjà fabriquée, en morceaux v00.mp4 à v10.mp4 et son.mp4 dans la page privée d98de185-86cc-4ea5-8323-8de5af571f6b (lecture : read_file de claude-artifacts). À vérifier avant de fabriquer une autre vidéo : 1 vidéo par jour au maximum, contrôle qualité complet.

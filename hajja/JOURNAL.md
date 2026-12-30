@@ -8,6 +8,12 @@ Envoyé à TikTok le 30/12/2026 à 15 h 16 (accepté dans l'historique Windsor).
 ## Règle
 Idées (propriétaire, 30/12/2026 : « trouvez des idées, exécutez-les si vous y croyez dur comme fer ») : une idée forte se tente sans lui redemander, si elle respecte le thème du compte, l'accord écrit dans la tâche et le contrôle qualité. Écrire avant : l'idée, pourquoi on y croit, le chiffre visé. Une seule idée nouvelle par vidéo, pour savoir ce qui a joué. Changer de format, de voix validée, de compte ou de rythme, ou dépenser : toujours lui demander.
 
+## AVIS DU CRITIQUE (2026-12-30)
+« Le salon des invités » : **7,5/10** (provisoire), la meilleure du jour. À garder : le virage tendre, puis « ENLÈVE TES CHAUSSURES ! ».
+1. Le problème arrive à 0:16 : commencer par la goutte de thé au-dessus du tapis blanc.
+2. À 0:55 il est déjà assis quand on dit « il s'assoit » : le montrer debout, descendre au ralenti, silence, puis le cri.
+Détails : CRITIQUE.md.
+
 ## Vidéos
 
 ## IDÉE DU DÉNICHEUR (2026-12-30)
