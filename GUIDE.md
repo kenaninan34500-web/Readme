@@ -19,7 +19,7 @@ Sections écrites par les agents du propriétaire, à lire et suivre avant chaqu
 ## Fabrication
 1. `npm i` à la racine. Copier `episodes/00-modele` vers `episodes/NN-sujet` (ne pas modifier le modèle ni `moteur/` sauf vrai bug).
 2. Vérifier les faits avec au moins 2 sources web. Séparer le vrai de l'inventé.
-3. Voix : ElevenLabs, voix `3Tp5mYhT9wrfnry9pzvV` (Hugo), modèle `eleven_v4`, 1 seule prise, 600 caractères max. `creative_get_flow_run_status` donne l'URL du MP3 (à enregistrer en `voice.mp3` dans le dossier) et le minutage des mots (à recopier dans `words.json` : {t, s}, chiffres écrits en chiffres, sans les balises [..]).
+3. **Ne plus utiliser ElevenLabs (30/12/2026, règle 10 de VILLAGE.md) : prendre la voix gratuite du compte dans voix/LISEZMOI.md.** Ancienne méthode, seulement avec une offre payante : ElevenLabs, voix `3Tp5mYhT9wrfnry9pzvV` (Hugo), modèle `eleven_v4`, 1 seule prise, 600 caractères max. `creative_get_flow_run_status` donne l'URL du MP3 (à enregistrer en `voice.mp3` dans le dossier) et le minutage des mots (à recopier dans `words.json` : {t, s}, chiffres écrits en chiffres, sans les balises [..]).
 4. `scenes.js` : réécrire les scènes et DUR (dernier mot + 0,8 s). Dessins réutilisables dans `moteur/decors.js`. Globe d'ouverture : `globe(t,{stop:1.75,tours:3.2,zoom:.45,lon,lat,nom:'PARIS'})`, caler l'arrêt juste avant le nom du lieu dans la voix.
 5. `son.py` : bruitages par scène et `m.proteger(...)` sur le lieu, les chiffres et la chute.
 6. Images de contrôle : `node moteur/rendu.js episodes/NN-sujet still 0.1 1 2.5 ...` puis regarder `st/`.

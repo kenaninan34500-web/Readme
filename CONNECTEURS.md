@@ -24,7 +24,7 @@ Modèle : « Besoin d'un connecteur : pour faire quoi, quel compte, date ».
 - Freesound : à installer sur un ordinateur, pas utilisable dans nos tâches.
 
 ## Attention aux droits (30/12/2026)
-D'après des sites tiers, les offres gratuites d'ElevenLabs et de Fish Audio ne permettent pas l'usage commercial. À vérifier avec le propriétaire avant la monétisation.
+Vérifié sur leurs sites officiels : les offres gratuites d'ElevenLabs et de Fish Audio interdisent l'usage commercial. Le compte ElevenLabs du propriétaire est gratuit : voir la règle 10 de VILLAGE.md.
 
 ## Refusés par le propriétaire
 Aucun pour l'instant.
