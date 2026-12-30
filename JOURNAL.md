@@ -65,6 +65,8 @@
 - **Consigne du propriétaire (30/12, pendant la fabrication) :** le compte a peut-être un problème, faire le minimum d'effort ; Le Patron décidera, après 1 ou 2 vidéos, si on garde le compte. L'avis du directeur et de Gemini n'ont donc pas été demandés : relecture par l'agent seul.
 - Épisode 5, contrôle : 94 % de concordance, 3,3 bruitages par seconde. Un petit mot mal entendu par l'outil (« te tend »), bien compris dans la prise d'origine.
 
+- 30/12/2026, soir, dit par le propriétaire : l'épisode 5 (Strasbourg) a démarré. Il a supprimé lui-même l'épisode 4 (Gévaudan), sans doute un bug. Ne pas le remettre en ligne, ne plus le signaler, pas de verdict.
+
 ## Idées suivantes
 - Voir LABO.md : scripts prêts et idées en réserve
 - Versailles, côté domestiques

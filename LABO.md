@@ -5,6 +5,7 @@
 **Dernier passage : 30/12/2026, 11 h 48 (heure de Paris).** Abonnés : « Où tu naîtra » 0, @dilemme.de.ouf 2. Ce fichier sert à « Où tu naîtra » (compte de la série depuis le 29/12, 22 h 47).
 
 ## À VÉRIFIER AVANT DE PUBLIER (tâche de 17 h 37)
+- RÉGLÉ le 30/12 au soir : Gévaudan supprimé par le propriétaire (sans doute un bug), Strasbourg a démarré. Les deux points ci-dessous ne sont plus à vérifier.
 - Gévaudan : **0 vue 13 h après la mise en ligne**, seule source affichée « profil ». Cause inconnue. Relire Windsor avant de publier : si c'est toujours 0, le dire au propriétaire en première phrase du bilan.
 - La vidéo en ligne date de 22 h 50 (heure de Paris) et n'a **aucune description**. Celle envoyée par la tâche à 21 h 18 avait une description, et elle n'apparaît pas dans Windsor. Vérifier que la description du prochain épisode est bien partie.
 
