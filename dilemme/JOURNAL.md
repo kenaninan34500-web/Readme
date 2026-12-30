@@ -10,6 +10,13 @@
 ## Règle
 Idées (propriétaire, 30/12/2026 : « trouvez des idées, exécutez-les si vous y croyez dur comme fer ») : une idée forte se tente sans lui redemander, si elle respecte le thème du compte, l'accord écrit dans la tâche et le contrôle qualité. Écrire avant : l'idée, pourquoi on y croit, le chiffre visé. Une seule idée nouvelle par vidéo, pour savoir ce qui a joué. Changer de format, de voix validée, de compte ou de rythme, ou dépenser : toujours lui demander.
 
+## MESURES ET RÈGLES (2026-12-30)
+Progression : départ du nouveau format, 1 vidéo, pas assez de vidéos. 3 abonnés (2 hier). Ne pas comparer aux 26 % de l'ancien format.
+« Rire ou pleurer », provisoire : 19,4 % regardés, 12,3 s (visé : 15 s), 1 abonné (visé : 10).
+Règles prouvées : aucune. À ne plus refaire : rien de prouvé pour l'instant.
+**Question à tester : si le choix B arrive à 0:14 au plus tard, est-ce que 35 % des gens sont encore là à 10 s (24 % ce soir) ?**
+Détails : MESURES.md.
+
 ## AVIS DU CRITIQUE (2026-12-30)
 « Rire ou pleurer » : **6/10** (provisoire). À garder : le piège à 0:44 et la fin « A ou B ? ».
 1. Le choix A dure 21 s et répète la blague (33 à 21 % entre 7 et 11 s) : commencer par « Tu es viré ! », une seule peine de prison, choix B dès 0:14.

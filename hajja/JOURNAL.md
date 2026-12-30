@@ -13,6 +13,13 @@ Envoyé à TikTok le 30/12/2026 à 15 h 16 (accepté dans l'historique Windsor).
 ## Règle
 Idées (propriétaire, 30/12/2026 : « trouvez des idées, exécutez-les si vous y croyez dur comme fer ») : une idée forte se tente sans lui redemander, si elle respecte le thème du compte, l'accord écrit dans la tâche et le contrôle qualité. Écrire avant : l'idée, pourquoi on y croit, le chiffre visé. Une seule idée nouvelle par vidéo, pour savoir ce qui a joué. Changer de format, de voix validée, de compte ou de rythme, ou dépenser : toujours lui demander.
 
+## MESURES ET RÈGLES (2026-12-30)
+Progression : pas assez de vidéos (0 de plus de 48 h). 38 abonnés (32 hier), le meilleur gain des 5 comptes.
+« Le salon des invités », provisoire : 30,3 % regardés, 43 % à 5 s. Aucun essai noté ici : écrire LA chose changée et le chiffre visé avant la prochaine sortie.
+Règles prouvées : aucune. À ne plus refaire : rien de prouvé pour l'instant.
+**Question à tester : si la catastrophe est à l'image dès la première seconde, est-ce que 55 % des gens sont encore là à 5 s ?**
+Détails : MESURES.md.
+
 ## AVIS DU CRITIQUE (2026-12-30)
 « Le salon des invités » : **7,5/10** (provisoire), la meilleure du jour. À garder : le virage tendre, puis « ENLÈVE TES CHAUSSURES ! ».
 1. Le problème arrive à 0:16 : commencer par la goutte de thé au-dessus du tapis blanc.

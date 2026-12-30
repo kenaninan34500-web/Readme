@@ -15,6 +15,13 @@ Consigne du propriétaire : peu d'énergie sur ce compte. Je dis s'il faut le ga
 - Gévaudan : **0 vue 13 h après la mise en ligne**, seule source affichée « profil ». Cause inconnue. Relire Windsor avant de publier : si c'est toujours 0, le dire au propriétaire en première phrase du bilan.
 - La vidéo en ligne date de 22 h 50 (heure de Paris) et n'a **aucune description**. Celle envoyée par la tâche à 21 h 18 avait une description, et elle n'apparaît pas dans Windsor. Vérifier que la description du prochain épisode est bien partie.
 
+## MESURES ET RÈGLES (2026-12-30)
+« Où tu naîtra » : pas assez de vidéos (1, moins de 48 h). 2 abonnés (0 hier).
+Strasbourg, provisoire : 24,3 % regardés, 37 % à 5 s (visé : 45 %), 503 vues (il en faut 600 pour juger).
+Règles prouvées : aucune. À ne plus refaire : rien de prouvé pour l'instant.
+**Question à tester : si la menace est écrite en très gros sur le globe dès 0:00, est-ce que 45 % des gens sont encore là à 5 s ?**
+Détails : MESURES.md.
+
 ## AVIS DU CRITIQUE (2026-12-30)
 « Strasbourg 1518 » : **5,5/10** (provisoire). À garder : la phrase dite pendant que le globe tourne. 38 % encore là à 5 s (visé : 45 %).
 1. « Réponds vite en commentaire » (0:22) est dit AVANT le dilemme (0:24) : inverser.

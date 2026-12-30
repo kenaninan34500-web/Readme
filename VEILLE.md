@@ -14,6 +14,13 @@ Un 5e échec de suite, et je demande au propriétaire de changer le format.
 Mise en place le 29/12/2026 à la demande du propriétaire. Une tâche passe chaque matin et ajoute un relevé daté.
 On s'inspire du mécanisme (accroche, durée, rythme, fin). On ne reprend jamais un script, une image, une voix ou un son.
 
+## MESURES ET RÈGLES (2026-12-30)
+« Et si » : 28,7 % regardés (médiane de 5 vidéos de plus de 48 h), pas encore 5 vidéos d'avant pour comparer. 13 abonnés (12 hier).
+Vidéos du jour, provisoire : « Cercle de fer » 25,0 %, « Dernier repas » 20,1 % (188 vues, pas assez). Aucun essai noté : écrire LA chose changée et le chiffre visé.
+Règles prouvées : aucune. À ne plus refaire : rien de prouvé pour l'instant.
+**Question à tester : une scène en direct, sans cours ni liste, garde-t-elle 45 % des gens à 10 s (33 % pour « Cercle de fer ») ?**
+Détails : MESURES.md.
+
 ## AVIS DU CRITIQUE (2026-12-30)
 « Cercle de fer » : **6,5/10**. Couper le cours d'histoire (0:37 à 0:50, de 18 à 9 %) en une phrase ; montrer les deux moitiés autour du corps, pas le cercle vide (0:10).
 « Dernier repas » : **6,5/10** (105 vues). Couper la liste lit, lampe, pain, lait (0:03 à 0:09, de 45 à 21 %) : l'échelle remonte dès 0:04. La flamme doit vraiment baisser à 0:52.
