@@ -71,4 +71,4 @@ mi=next((w['s'] for w in tl['mots'] if w['l']==21 and 'pleurer' in w['t'].lower(
 m.add(impact(),deb(21),1);rire(deb(21),mi-deb(21)-.1,-9);W(mi,0);pleur(mi,e(21)-mi,-9);m.add(ding(1046,.5),s(22),-3);m.add(ding(1318,.5),s(22)+.35,-3);rire(deb(22)+.6,1.0,-11,1);pleur(deb(22)+.9,1.0,-12,1);m.add(pop(700),s(22)+.75,-4);m.add(pop(900),s(23),-4);m.add(ding(1568,.7),s(23)+.35,-5)
 rire(e(23)-.05,FIN-e(23),0,0,.3);pleur(e(23),FIN-e(23),-5,1,.3);m.add(impact(.6),e(23)-.02,0)
 m.musique(Z('musique'),[(0,deb(2)-.1),(deb(2),v-.35),(deb(5),deb(6)-.05),(e(10),deb(13)-.1),(deb(14),deb(15)-.05),(deb(16),deb(18)-.1),(deb(19),z-.05),(x,deb(21)),(deb(21)+.1,FIN)],-9)
-m.finir(OUT,-14)
+m.finir(OUT,-11.8)
