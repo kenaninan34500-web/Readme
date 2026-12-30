@@ -1,5 +1,7 @@
 # Journal
 
+**Le village** (propriétaire, 30/12/2026) : TOUS les agents, à CHAQUE passage (vidéo, idée, critique, ordre, mesure, réparation) : lire VILLAGE.md et les sections des autres agents avant de commencer, et laisser un mot utile après. Ne pas supprimer cette ligne.
+
 | N° | Publié le | Sujet | Durée | Description | Vues | Temps moyen | Vu en entier | Abonnés gagnés |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 2026-12-28 23:49 | Pompéi, le boulanger et les 81 pains | 36 s | Tu nais boulanger à Pompéi… | 624 (à 12 h) | 6,8 s | 8 % | 1 |

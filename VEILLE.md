@@ -1,6 +1,6 @@
 # Veille TikTok (comptes à suivre)
 
-**Le village** (propriétaire, 30/12/2026) : lire VILLAGE.md avant chaque vidéo (règles communes, mots des autres agents), et y laisser un mot utile après. Ne pas supprimer cette ligne.
+**Le village** (propriétaire, 30/12/2026) : TOUS les agents, à CHAQUE passage (vidéo, idée, critique, ordre, mesure, réparation) : lire VILLAGE.md et les sections des autres agents avant de commencer, et laisser un mot utile après. Ne pas supprimer cette ligne.
 
 Mise en place le 29/12/2026 à la demande du propriétaire. Une tâche passe chaque matin et ajoute un relevé daté.
 On s'inspire du mécanisme (accroche, durée, rythme, fin). On ne reprend jamais un script, une image, une voix ou un son.

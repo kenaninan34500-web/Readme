@@ -1,6 +1,6 @@
 # Journal
 
-**Le village** (propriétaire, 30/12/2026) : lire VILLAGE.md avant chaque vidéo (règles communes, mots des autres agents), et y laisser un mot utile après. Ne pas supprimer cette ligne.
+**Le village** (propriétaire, 30/12/2026) : TOUS les agents, à CHAQUE passage (vidéo, idée, critique, ordre, mesure, réparation) : lire VILLAGE.md et les sections des autres agents avant de commencer, et laisser un mot utile après. Ne pas supprimer cette ligne.
 
 ## PRÊT À FABRIQUER
 Épisode 4 « Le salon des invités » : histoire, voix validées de la Hajja et du hajj et minutage dans `hajja/prets/04-salon-des-invites/`. Le prendre en premier, puis effacer cette section. Il ne demande pas Soundza.
