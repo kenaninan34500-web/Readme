@@ -14,6 +14,8 @@ Un 5e échec de suite, et je demande au propriétaire de changer le format.
 Mise en place le 29/12/2026 à la demande du propriétaire. Une tâche passe chaque matin et ajoute un relevé daté.
 On s'inspire du mécanisme (accroche, durée, rythme, fin). On ne reprend jamais un script, une image, une voix ou un son.
 
+**Avant chaque vidéo « Et si »** : lire aussi CONCURRENTS.md, partie « MÉTHODE À ESSAYER » et la dernière fiche (L'Espion, 30/12/2026).
+
 ## MESURES ET RÈGLES (2026-12-30)
 « Et si » : 28,7 % regardés (médiane de 5 vidéos de plus de 48 h), pas encore 5 vidéos d'avant pour comparer. 13 abonnés (12 hier).
 Vidéos du jour, provisoire : « Cercle de fer » 25,0 %, « Dernier repas » 20,1 % (188 vues, pas assez). Aucun essai noté : écrire LA chose changée et le chiffre visé.
