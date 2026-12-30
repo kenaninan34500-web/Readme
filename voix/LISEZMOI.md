@@ -13,13 +13,13 @@
 | Compte | Voix |
 |---|---|
 | imagine | **Gaspard**, jeu naturel, validé par le propriétaire le 29/12/2026 (dossier `gaspard/`) |
-| La Hajj | narrateur `homme_A`, `hajja` et `hajj`, français sans accent |
+| La Hajj | **la Hajja et le hajj : voix Gemini avec accent maghrébin, validées par le propriétaire le 30/12/2026** (dossier `lahajj/`) ; narrateur `homme_A` |
 | Dilemme de Ouf | `homme_B`, validé par le propriétaire le 30/12/2026 |
 | Où tu naîtra | Chatterbox, référence Pierre (GUIDE.md) |
 | Et si | conteur sombre |
 | YouTube | voix 3, conteur de radio |
 
-Accents : essais Qwen (maghrébin, marseillais) REFUSÉS par le propriétaire le 29/12/2026. Ne pas en fabriquer ni en publier sans son accord. Piste suivante : Fish Audio, s'il relie le connecteur.
+Accents : les essais QWEN (maghrébin, marseillais) sont REFUSÉS par le propriétaire le 29/12/2026. Ne pas en fabriquer ni en publier sans son accord. Piste suivante : Fish Audio, s'il relie le connecteur.
 
 ## Gaspard (ZONOS3-Mini, Apache 2.0, usage commercial permis)
 - Installer : `bash voix/gaspard/installer.sh` EN ARRIÈRE-PLAN dès le début (9 min mesurées, le délai normal d'une commande est de 10 min), et attendre la ligne « pret ». Interrompue, la relancer : elle reprend où elle en était. Puis `~/zonos/v/bin/python voix/gaspard/jouer.py lignes.json sortie` écrit `sortie.mp3` et `sortie.wav`, garde la meilleure de 6 prises et affiche la transcription.
@@ -40,3 +40,9 @@ Pour TOUS les comptes, avant de fabriquer la voix, écrire une ligne de jeu par 
 6. **Vérifier phrase par phrase** : transcription juste, et ton qui change vraiment (comparer la hauteur et le volume des phrases entre elles). Phrase plate : la refaire, 3 prises au maximum. Personne ici n'entend comme un humain : écrire « estimation », et tenir compte des remarques du propriétaire sur le son.
 
 Avec Gaspard : mettre le mot appuyé entre étoiles dans le texte, « Mais c'est une *énorme* erreur ! ». Test du 30/12 : effet net sur « énorme » (la voix monte de 146 à 213 Hz), pas d'effet net sur « toutes » ; si l'appui ne s'entend pas dans les mesures, changer de mot ou le placer en fin de phrase. Avec les autres voix : isoler le mot fort dans une phrase courte, avec point d'exclamation, et jouer sur les pauses et le volume au montage.
+
+## La Hajja et le hajj (connecteur Soundza, outil generate_speech, language "fr", modèle gemini)
+Sons attendus : `lahajj/hajja_validee.mp3` et `lahajj/hajj_validee.mp3`. Garder ces descriptions mot pour mot, et changer seulement la dernière phrase (le jeu de la réplique) :
+- Hajja : "Elderly Algerian grandmother, about 72, speaking French with a natural authentic Maghrebi accent and rolled r. Warm, raspy, mischievous. Slow and menacing at first, shouts the three, bursts out laughing, then very tender."
+- Hajj : "Elderly Algerian grandfather, about 72, speaking French with a natural authentic Maghrebi accent and rolled r. Deep, slightly broken voice. Tender, then panicked and guilty, then sighing in despair. Funny but real."
+Quota : 5 000 caractères par semaine pour tout le compte, donc La Hajj seulement, 700 caractères par épisode au maximum. Regrouper les répliques d'un personnage dans un seul appel, pour que la voix reste la même, puis couper aux silences. Comparer avec l'exemple validé (hauteur moyenne : Hajja vers 260 Hz, hajj vers 120 Hz) ; trop différent : refaire une fois. Télécharger le lien tout de suite avec curl -L. Si l'outil manque ou si le quota est vide : ne pas publier avec une autre voix, reporter et le dire.
