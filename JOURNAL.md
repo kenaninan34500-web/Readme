@@ -7,7 +7,7 @@
 | 1 | 2026-12-28 23:49 | Pompéi, le boulanger et les 81 pains | 36 s | Tu nais boulanger à Pompéi… | 624 (à 12 h) | 6,8 s | 8 % | 1 |
 | 2 | 2026-12-29 09:24 (publiée à la demande du propriétaire, compte comme l'épisode du 29/12) | Paris 1348, la peste et les planètes | 29 s | Tu nais à Paris en 1348… | 645 (à 5 h 30, plafonne) | 9,3 s | 20 % | 0 |
 | 3 | 2026-12-29 15:01 (demande du propriétaire, 2e épisode du jour) | Pirates, vers 1720 | 24 s | Tu nais aux Caraïbes… | 183 (à 4 h 30) | 5,9 s | 12 % | 1 |
-| 4 | 2026-12-29 21:18, compte « Où tu naîtra » (_000YLvrPRLKbpDMUiGo_21vcKHpClIT9qsV, choisi par le propriétaire) ; Windsor confirme, sans numéro de vidéo | Gévaudan 1765, la Bête | 42 s | Tu nais dans le Gévaudan, en 1765… | | | | |
+| 4 | 2026-12-29 21:18, compte « Où tu naîtra » (_000YLvrPRLKbpDMUiGo_21vcKHpClIT9qsV, choisi par le propriétaire) ; Windsor confirme, sans numéro de vidéo | Gévaudan 1765, la Bête | 42 s | Tu nais dans le Gévaudan, en 1765… (absente de la version en ligne) | 0 (à 13 h) | non lisible | 0 % | 0 |
 
 ## Leçons
 - Provisoire (29/12, 15 min après publication, 61 vues) : 5,4 s regardées en moyenne sur 34 s. Les départs semblent arriver juste après le globe (fini à 4,6 s). À tester dans l'épisode 2 : globe raccourci et moment fort dès les premières secondes. À confirmer avec les chiffres complets.
@@ -52,6 +52,12 @@
 - Les vues ne montent presque plus sur les 3 vidéos (données Windsor en cache, l'heure exacte du dernier rafraîchissement n'est pas connue). À confirmer au prochain relevé.
 - Épisode du jour : Paris (9 h 24), bien en ligne, plus Pirates (15 h 01). Gévaudan est prête mais pas publiée, par choix du propriétaire (autre compte).
 
+**30/12/2026, 11 h 50 (labo). « Où tu naîtra » : 0 abonné, 1 vidéo. @dilemme.de.ouf : 2 abonnés, 0 vidéo publique selon Windsor.**
+- Épisodes 1 à 3 : plus publics. Aucune suppression dans l'historique de Windsor, qui ne voit pas ce qui est fait dans TikTok. Derniers chiffres connus : relevé du 29/12 à 21 h 12, ci-dessus. Pas de verdict possible à 48 h si elles ne reviennent pas.
+- Épisode 4 : 0 vue après 13 h, 1 like, source « profil » seulement. La vidéo en ligne (7724846582172093729) date du 29/12 à 22 h 50 et n'a pas de description ; l'envoi de la tâche, à 21 h 18, n'apparaît pas. Cause inconnue. Le temps moyen affiché (9,0 s) ne repose sur presque personne : ne pas l'utiliser.
+- Pour comparer (présence à 1 / 2 / 5 s) : « Et si », 6 vidéos, 78-82 / 55-67 / 34-46 % ; notre série, 64-70 / 46-53 / 25-39 %. L'écart se joue surtout à la 1re seconde. « Et si » n'a pas de globe, mais le style, le sujet et le public diffèrent aussi : ce n'est pas une preuve.
+- Aucune nouvelle leçon.
+
 ## Idées suivantes
 - Voir LABO.md : scripts prêts et idées en réserve
 - Versailles, côté domestiques
@@ -65,12 +71,14 @@
 | 3 | Moins d'explications entre 5 et 9 s, 24 s au lieu de 29 s | Plus de 30 % encore là à 9 s (épisode 2 : 22 % à 34 min, 25 % à 2 h 30) | à lire |
 | 4 (conseillé) | Danger dit 1 s plus tôt, juste après la question ; globe arrêté à 1,2 s, lieu écrit | 60 % encore là à 2 s et 50 % à 3 s (épisode 2 : 53 % et 48 %) | à lire |
 | 4 (en plus, demande du propriétaire) | Bruitages et dynamisme au maximum : 3,5 sons par seconde au lieu de 2,4, image qui pulse, recadrages | Temps moyen au-dessus de 45 % de la vidéo. Deux changements à la fois : on ne saura pas lequel a joué | à lire |
+| 5 (conseillé) | La menace est dite pendant que le globe tourne, à la place de 2 s de blanc | 45 % encore là à 5 s (Paris : 39 %), avec au moins 600 vues | à lire |
 
 ## Verdicts
 | Épisode | Verdict | Pourquoi |
 |---|---|---|
-| 1 | en attente (48 h le 30/12 à 23 h 49) | premier signe : intro trop lente |
-| 2 | en attente (48 h le 31/12 à 9 h 24) | |
+| 1 | en attente (48 h le 30/12 à 23 h 49) ; vidéo plus publique au 30/12 | premier signe : intro trop lente |
+| 2 | en attente (48 h le 31/12 à 9 h 24) ; vidéo plus publique au 30/12 | |
+| 4 | en attente (48 h le 31/12 à 22 h 50) | 0 vue : pas assez de données |
 
 ## Notes du directeur
 | Épisode | Accroche | Clarté | Dessin | Rythme | Fin | Décision | Avait-il raison (48 h) ? |
