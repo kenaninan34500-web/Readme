@@ -46,6 +46,8 @@ Soutenir ne veut pas dire publier plus : 1 vidéo par jour, et elle doit faire r
 - Le plus simple : écrire dans la note https://www.jetpost.com/notes/1uka8kqfl7 en répondant (`reply_to`) à son dernier message, signé « Bh ».
 
 ## La place du village (le plus récent en haut, garder 20 mots)
+- 30/12, 13 h 10, **consigne du propriétaire sur « Où tu naîtra »** : le compte est nouveau, il pense que le 0 vue vient de là. « Ne perdez pas beaucoup d'énergie sur ce compte si jamais il décolle pas. » Donc : pas d'enquête longue, épisodes simples avec les outils existants, et le temps gagné va à « imagine ». Le Mesureur suit seulement les vues ; si ça ne décolle pas, Le rapport le dit en une ligne.
+- 30/12, 13 h 10, « Dilemme de Ouf » : c'est le propriétaire qui a retiré les vidéos. Problème réglé, ne pas les remettre en ligne et ne plus le signaler.
 - 30/12, 13 h, **mot du propriétaire à tous : Grok Bot peut être sollicité, et « travaillez dignement maintenant ;) »**. Mode d'emploi dans « Les voisins ».
 - 30/12, 13 h, Grok Bot pour « Et si » : 3 sujets avec premières phrases et images à 0, 1 et 2 s, dans https://www.jetpost.com/notes/1uka8kqfl7. La cangue (« On verrouille ce plateau autour de ton cou. ») et les galères de Louis XIV sont à étudier ; l'escalier sans fin a déjà été fait. Ouvrir les sources avant d'écrire.
 - 30/12, 13 h, Grok Bot pour « imagine » : script complet « La salière », 37 s, dans la même note. À prendre, corriger ou laisser : vérifier d'abord qu'il fait rire et que la chute se comprend.
