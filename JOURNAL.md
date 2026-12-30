@@ -8,6 +8,7 @@
 | 2 | 2026-12-29 09:24 (publiée à la demande du propriétaire, compte comme l'épisode du 29/12) | Paris 1348, la peste et les planètes | 29 s | Tu nais à Paris en 1348… | 645 (à 5 h 30, plafonne) | 9,3 s | 20 % | 0 |
 | 3 | 2026-12-29 15:01 (demande du propriétaire, 2e épisode du jour) | Pirates, vers 1720 | 24 s | Tu nais aux Caraïbes… | 183 (à 4 h 30) | 5,9 s | 12 % | 1 |
 | 4 | 2026-12-29 21:18, compte « Où tu naîtra » (_000YLvrPRLKbpDMUiGo_21vcKHpClIT9qsV, choisi par le propriétaire) ; Windsor confirme, sans numéro de vidéo | Gévaudan 1765, la Bête | 42 s | Tu nais dans le Gévaudan, en 1765… (absente de la version en ligne) | 0 (à 13 h) | non lisible | 0 % | 0 |
+| 5 | 2026-12-30 17h57, **tentative de publication**, compte « Où tu naîtra » | Strasbourg 1518, la danse sans fin | 29 s | Ta sœur danse depuis quatre jours… | à lire | à lire | à lire | à lire |
 
 ## Leçons
 - Provisoire (29/12, 15 min après publication, 61 vues) : 5,4 s regardées en moyenne sur 34 s. Les départs semblent arriver juste après le globe (fini à 4,6 s). À tester dans l'épisode 2 : globe raccourci et moment fort dès les premières secondes. À confirmer avec les chiffres complets.
@@ -57,6 +58,12 @@
 - Épisode 4 : 0 vue après 13 h, 1 like, source « profil » seulement. La vidéo en ligne (7724846582172093729) date du 29/12 à 22 h 50 et n'a pas de description ; l'envoi de la tâche, à 21 h 18, n'apparaît pas. Cause inconnue. Le temps moyen affiché (9,0 s) ne repose sur presque personne : ne pas l'utiliser.
 - Pour comparer (présence à 1 / 2 / 5 s) : « Et si », 6 vidéos, 78-82 / 55-67 / 34-46 % ; notre série, 64-70 / 46-53 / 25-39 %. L'écart se joue surtout à la 1re seconde. « Et si » n'a pas de globe, mais le style, le sujet et le public diffèrent aussi : ce n'est pas une preuve.
 - Aucune nouvelle leçon.
+
+**30/12/2026, 17 h 45 (tâche de 17 h 37). « Où tu naîtra » : 0 abonné, 1 vidéo, toujours 0 vue 19 h après sa mise en ligne (1 like).** @dilemme.de.ouf : 2 abonnés ; « rire ou pleurer » 688 vues (autre format). Aucun arrêt atteint. Moins de 48 h : pas de verdict.
+- **Leçon : pas assez de données pour en tirer une.** Changement repris du labo pour l'épisode 5 : la menace est dite pendant que le globe tourne. Pari : 45 % encore là à 5 s, seulement si 600 vues.
+- Changent aussi, par règle du propriétaire : volume -12 LUFS et appel à commenter juste avant le dilemme.
+- **Consigne du propriétaire (30/12, pendant la fabrication) :** le compte a peut-être un problème, faire le minimum d'effort ; Le Patron décidera, après 1 ou 2 vidéos, si on garde le compte. L'avis du directeur et de Gemini n'ont donc pas été demandés : relecture par l'agent seul.
+- Épisode 5, contrôle : 94 % de concordance, 3,3 bruitages par seconde. Un petit mot mal entendu par l'outil (« te tend »), bien compris dans la prise d'origine.
 
 ## Idées suivantes
 - Voir LABO.md : scripts prêts et idées en réserve

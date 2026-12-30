@@ -9,7 +9,7 @@
 - La vidéo en ligne date de 22 h 50 (heure de Paris) et n'a **aucune description**. Celle envoyée par la tâche à 21 h 18 avait une description, et elle n'apparaît pas dans Windsor. Vérifier que la description du prochain épisode est bien partie.
 
 ## PROCHAIN ÉPISODE CONSEILLÉ : Strasbourg 1518, la danse sans fin (épisode 5)
-Statut : PAS ENCORE UTILISÉ.
+Statut : UTILISÉ le 30/12/2026 (épisode 5). La scène construite par la ville est confirmée : page de Public Domain Review ouverte et lue, plus History.
 
 > Où vas-tu naître, cette fois ? Ta sœur danse depuis quatre jours ! À Strasbourg, en plein été ! Elle pleure, mais ses pieds continuent. Dans la rue, ils sont bientôt des centaines ! La ville a une idée folle : les faire danser encore plus ! Elle leur construit même une scène. Et là, ton pied bouge tout seul. Ta sœur te tend la main. Si tu la tiens, tu danses aussi. Si tu la lâches, elle tombe. Tu la tiens… ou tu t'enfuis ?
 
