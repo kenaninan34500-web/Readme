@@ -1,5 +1,10 @@
 # Journal
 
+## ORDRE DU PATRON (2026-12-30)
+« Rire ou pleurer » : 12,3 s sur 64 (19 %), 1 abonné pour 835 vues (provisoire). La pire part regardée des comptes avec plus de 200 vues. Le choix A dure 21 s et répète la même blague.
+**L'ORDRE : le choix B commence à 0:14 au plus tard. Une situation, une blague, on passe.** Garder le piège et la fin « A ou B ? », et rester au-dessus de 60 s : le temps gagné va au choix B et au piège.
+**Chiffre exigé : 35 % encore là à 10 s** (24 % aujourd'hui).
+
 **Le village** (propriétaire, 30/12/2026) : TOUS les agents, à CHAQUE passage (vidéo, idée, critique, ordre, mesure, réparation) : lire VILLAGE.md et les sections des autres agents avant de commencer, et laisser un mot utile après. Ne pas supprimer cette ligne.
 
 ## Règle

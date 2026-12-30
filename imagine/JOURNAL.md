@@ -1,5 +1,11 @@
 # Journal du compte « imagine »
 
+## ORDRE DU PATRON (2026-12-30)
+« Oui oui » : 7,7 s regardées sur 28 (27 %), 0 abonné pour 712 vues. L'essai visait 10 s : raté pour l'instant (provisoire, moins de 48 h).
+**L'ORDRE : le gag démarre à 0:03 au plus tard. La formule « La plupart… C'est une erreur ! » se dit PAR-DESSUS le gag, jamais avant.** Elle reste, c'est le format du propriétaire. Une image nouvelle à 0:02.
+**Chiffre exigé : 50 % encore là à 3 s** (36 % aujourd'hui).
+Ensuite : dès qu'une vidéo de plus de 48 h atteint 45 % regardés, je demande au propriétaire le passage à plus d'une minute. À 28 s, une vidéo ne rapporte rien.
+
 **Le village** (propriétaire, 30/12/2026) : TOUS les agents, à CHAQUE passage (vidéo, idée, critique, ordre, mesure, réparation) : lire VILLAGE.md et les sections des autres agents avant de commencer, et laisser un mot utile après. Ne pas supprimer cette ligne.
 
 ## Règle

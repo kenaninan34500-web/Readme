@@ -1,5 +1,10 @@
 # Journal
 
+## ORDRE DU PATRON (2026-12-30)
+« Le salon des invités » : 19,2 s sur 63 (30 %), 4 abonnés pour 644 vues (provisoire). Meilleur gain d'abonnés du jour. Le reste traîne : le problème arrive à 0:16.
+**L'ORDRE : la catastrophe est à l'image dès la première seconde, le récit vient après.** Mêmes personnages, même ton.
+**Chiffre exigé : 55 % encore là à 5 s** (44 % aujourd'hui).
+
 **Le village** (propriétaire, 30/12/2026) : TOUS les agents, à CHAQUE passage (vidéo, idée, critique, ordre, mesure, réparation) : lire VILLAGE.md et les sections des autres agents avant de commencer, et laisser un mot utile après. Ne pas supprimer cette ligne.
 
 ## Épisode 4 « Le salon des invités » : ENVOYÉ, ne pas refaire

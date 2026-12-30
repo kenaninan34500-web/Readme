@@ -1,5 +1,12 @@
 # Veille TikTok (comptes à suivre)
 
+## ORDRE DU PATRON (2026-12-30)
+Compte « Et si ». 4 vidéos jugées de suite (plus de 48 h, 799 à 971 vues) : 4 ÉCHECS, moins de 2 abonnés pour 1 000 vues. Une seule des 4 en a ramené un. Aujourd'hui : 0 abonné gagné, 2 vidéos sorties.
+**L'ORDRE : CHANGER LE TYPE D'HISTOIRE. PLUS DE COURS D'HISTOIRE, PLUS DE LISTE D'OBJETS.** Le même défaut est dans les 2 vidéos du jour (« Cercle de fer » 0:37 à 0:50, « Dernier repas » 0:03 à 0:09) : À CORRIGER AVANT TOUT AUTRE CHANGEMENT.
+À la place : une seule scène vécue en direct, une victime, un danger qui monte toutes les 5 s, un choix à faire. Le fait historique tient en une phrase, dite sur l'action. Toujours un supplice historique vérifié, plus de 60 s.
+**Chiffre exigé : 45 % encore là à 10 s** (35 % et 19 % aujourd'hui).
+Un 5e échec de suite, et je demande au propriétaire de changer le format.
+
 **Le village** (propriétaire, 30/12/2026) : TOUS les agents, à CHAQUE passage (vidéo, idée, critique, ordre, mesure, réparation) : lire VILLAGE.md et les sections des autres agents avant de commencer, et laisser un mot utile après. Ne pas supprimer cette ligne.
 
 **Règles du propriétaire pour chaque vidéo « Et si » et toutes les autres (30/12/2026)** : -12 LUFS sur le fichier final, crête sous -0,5 dB ; un appel à l'action bref, dit et écrit à l'écran, sans casser la chute. Ne pas supprimer cette ligne.
