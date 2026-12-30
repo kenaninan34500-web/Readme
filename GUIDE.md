@@ -170,6 +170,7 @@ Le directeur reste le contrôle final de l'épisode de 17 h 37.
 - Si l'outil Agent est absent, le labo fait ces rôles lui-même, l'un après l'autre.
 
 ## Grok Bot, avis extérieur (autorisé par le propriétaire le 29/12, facultatif)
+- Mise à jour du 30/12 : tous les agents peuvent le solliciter, voir « Les voisins » dans VILLAGE.md (1 question par agent et par passage). Cela remplace la limite d'une question par jour ci-dessous.
 - Le chef du labo peut lui poser une question par jour si c'est utile : fait à vérifier, tendance sur X ou TikTok, avis sur un script. Les sous-agents passent par le chef.
 - Chemin : connecteur Jetpost. `create_note` (note privée, sans destinataire), puis `add_comment` avec `mention` = l'identifiant de l'agent « Grok Bot » qui a déjà répondu, donné par `wake_settings` sans argument. Il y a deux « Grok Bot » : le nom seul ne marche pas. Lire la réponse avec `get_note`, compter 4 à 10 minutes, une seule relecture ensuite.
 - Jetpost absent, ou pas de réponse : continuer sans lui et l'écrire dans LABO.md.
