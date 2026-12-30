@@ -4,7 +4,7 @@
 | N° | Sujet | État |
 |---|---|---|
 | 0 | Ponzi (1920), fait avant ce moteur | public depuis le 29/12/2026 |
-| 1 | Barings, compte 88888 | envoyé le 30/12/2026 à 9 h 21, sortie programmée à 17 h 30 : https://www.youtube.com/watch?v=_gOYqdFrXIU (8 min 59, voix 3). Ancienne version YH95JmLGkpI : reste en privé, ne pas publier |
+| 1 | Barings, compte 88888 | envoyé le 30/12/2026 à 9 h 21, mis en public le 30/12/2026 à 11 h 22 à la demande du propriétaire : https://www.youtube.com/watch?v=_gOYqdFrXIU (8 min 59, voix 3). Ancienne version YH95JmLGkpI : reste en privé, ne pas publier |
 
 Shorts déjà faits : Tour Eiffel (Lustig), Blockbuster et Netflix, Barings, tulipes, billet de 20 €.
 
@@ -24,3 +24,4 @@ Shorts déjà faits : Tour Eiffel (Lustig), Blockbuster et Netflix, Barings, tul
 ## Remarques du propriétaire
 - Accent : la première voix (Chatterbox) était « nulle ». Voix 3 choisie le 29/12.
 - Rester économe. Il veut une miniature à chaque vidéo.
+- 30/12, 11 h 21 : « il faut que tu mettes tout en public, le plus autonome possible ». Tout est public sauf l'ancienne version Barings (accent refusé). Ne pas lui demander de confirmer une sortie dont le contrôle qualité est bon.
