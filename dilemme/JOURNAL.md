@@ -7,7 +7,7 @@ Idées (propriétaire, 30/12/2026 : « trouvez des idées, exécutez-les si vous
 
 ## Vidéos
 ### 30/12/2026 : « Rire du pire ou pleurer du meilleur » (1re vidéo « Tu préfères »)
-- **Tentative de publication le 30/12/2026 à 16 h 01** (heure de Paris). Ne pas relancer.
+- **Tentative de publication le 30/12/2026 à 16 h 01** (heure de Paris). Acceptée par TikTok à 16 h 07 (Windsor : « Posted the video », sans numéro). Ne pas relancer.
 - Fichier : videos/dilemme_rire_ou_pleurer.mp4, 63,6 s, -12 LUFS. Voix : homme_B. Sources : dilemme/episodes/01-rire-pleurer, méthode : dilemme/moteur/LISEZMOI.md.
 - Dilemme : « Tu préfères éclater de rire à chaque mauvaise nouvelle, ou fondre en larmes à chaque bonne nouvelle ? » A : collègue quittée, viré, tribunal (10, 20, 30 ans). B : anniversaire, mariage, un million. Piège : le jour où tu ris pour de vrai, tout le monde s'enfuit ; le jour où tu es triste, on te fait la fête.
 - Pourquoi on y croit : ça se comprend sans le son (visage qui rit à un enterrement), et le piège rend les deux choix mauvais. L'idée des deux portes du Dénicheur reste disponible.

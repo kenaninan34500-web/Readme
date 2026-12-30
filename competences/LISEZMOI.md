@@ -8,6 +8,7 @@ Une compétence = une méthode déjà testée, écrite une fois, pour que person
 | Je dois… | Fiche |
 |---|---|
 | Faire une vidéo 3D avec des humains réalistes | `video-3d.md`, puis `../imagine/moteur/MODE_D_EMPLOI.md` |
+| Vidéo 3D longue, beaucoup de personnages, rire et larmes | `../dilemme/moteur/LISEZMOI.md` |
 | Trouver et télécharger des bruitages | `sons-soundza.md` |
 | Publier sur TikTok sans erreur | `publier-tiktok.md` |
 | Fabriquer une voix, choisir le ton | `../voix/LISEZMOI.md` |
