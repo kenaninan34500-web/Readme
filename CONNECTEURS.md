@@ -13,8 +13,18 @@ Modèle : « Besoin d'un connecteur : pour faire quoi, quel compte, date ».
 ## Suggérés
 | Date | Connecteur | Pour quoi | Prix | État |
 |---|---|---|---|---|
-| 30/12/2026 | vidIQ | tendances et vidéos qui dépassent la normale (YouTube, TikTok, Instagram) : Le Dénicheur, YouTube | gratuit : 150 crédits par mois, 5 par recherche en général, soit 30 recherches environ (site vidIQ, lu le 30/12/2026) | RELIÉ le 30/12, pas encore testé. 1 recherche par jour au maximum pour tout le village, jamais d'abonnement sans accord du propriétaire |
+| 30/12/2026 | vidIQ | tendances et vidéos qui dépassent la normale (YouTube, TikTok, Instagram) : Le Dénicheur, YouTube | gratuit : 150 crédits par mois, 5 par recherche en général, soit 30 recherches environ (site vidIQ, lu le 30/12/2026) | RELIÉ et testé le 30/12 : recherche TikTok et bruitages marchent. Le Dénicheur et Le Brancheur y ont accès. 1 recherche par jour au maximum pour tout le village, jamais d'abonnement sans accord du propriétaire |
 | 30/12/2026 | Pixabay MCP | images et vidéos pour les décors : YouTube surtout | à vérifier | à reconnecter |
+| 30/12/2026 | AudioHash (à ajouter à la main : https://audiohash.com/mcp) | voix françaises, essai seulement | gratuit : 15 min par mois | droits pour vidéos monétisées non trouvés : ne rien publier avec avant de les vérifier |
+
+## Écartés après recherche (30/12/2026)
+- Lots of Sounds : bruitages CC0, mais téléchargement payant.
+- AnyToSpeech : gratuit limité à 15 s, sans usage commercial (d'après un site tiers).
+- FreeTTS : le gratuit ajoute « FreeTTS » parlé à la fin.
+- Freesound : à installer sur un ordinateur, pas utilisable dans nos tâches.
+
+## Attention aux droits (30/12/2026)
+D'après des sites tiers, les offres gratuites d'ElevenLabs et de Fish Audio ne permettent pas l'usage commercial. À vérifier avec le propriétaire avant la monétisation.
 
 ## Refusés par le propriétaire
 Aucun pour l'instant.
