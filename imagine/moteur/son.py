@@ -24,8 +24,8 @@ class Mix:
         x=x[:s.n]/rms(x[:s.n])*.2*10**(db/20)
         for a,b in seg:
             i,j=int(a*SR),min(s.n,int(b*SR));s.mu[i:j]+=fondu(x[i:j],.05,.08)
-    def finir(s,f,lufs=-13):
+    def finir(s,f,lufs=-11.8):
         k=int(.05*SR);e=np.convolve((s.voix**2).mean(1),np.ones(k)/k,'same')**.5;g=np.clip(e/.05,0,1);k=int(.08*SR);g=np.convolve(g,np.ones(k)/k,'same')[:,None]
         x=s.voix*1.12+s.fx*(1-.6*g)+s.mu*(1-.6*g);x=np.tanh(x*1.1)/1.1
-        subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','2','-i','-','-af',f'acompressor=threshold=0.2:ratio=2:attack=8:release=120,loudnorm=I={lufs}:TP=-1.5:LRA=9','-ar',str(SR),f],input=x.astype('f4').tobytes(),check=True)
+        subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','2','-i','-','-af',f'acompressor=threshold=0.2:ratio=2:attack=8:release=120,loudnorm=I={lufs}:TP=-2:LRA=9','-ar',str(SR),f],input=x.astype('f4').tobytes(),check=True)
         ev=sorted(s.ev);print(len(ev),'bruitages, trous > 1,2 s :',[(round(a,1),round(b,1)) for a,b in zip([0]+ev,ev+[s.n/SR]) if b-a>1.2])

@@ -9,7 +9,7 @@ if len(j['streams'])<2: E.append('image ou son absent')
 if abs(d-build()[3])>1.5: E.append('image et son de longueurs differentes')
 r=run('ffmpeg','-hide_banner','-i','video.mp4','-af','loudnorm=I=-14:TP=-1.5:print_format=json','-vf','fps=2,blackdetect=d=1.5:pix_th=.05','-f','null','-').stderr
 v=float(re.findall(r'"input_i" : "(-?[\d.]+)"',r)[-1]); 
-if not -16<=v<=-12.5: E.append(f'volume {v} LUFS')
+if not -13<=v<=-11: E.append(f'volume {v} LUFS')
 if 'black_start' in r: E.append('ecran noir prolonge')
 nt=json.load(open('vo/notes.json')) if os.path.exists('vo/notes.json') else {}
 bas=[k for k,x in nt.items() if x<.93]; 

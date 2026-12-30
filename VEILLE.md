@@ -2,6 +2,8 @@
 
 **Le village** (propriétaire, 30/12/2026) : TOUS les agents, à CHAQUE passage (vidéo, idée, critique, ordre, mesure, réparation) : lire VILLAGE.md et les sections des autres agents avant de commencer, et laisser un mot utile après. Ne pas supprimer cette ligne.
 
+**Règles du propriétaire pour chaque vidéo « Et si » et toutes les autres (30/12/2026)** : -12 LUFS sur le fichier final, crête sous -0,5 dB ; un appel à l'action bref, dit et écrit à l'écran, sans casser la chute. Ne pas supprimer cette ligne.
+
 Mise en place le 29/12/2026 à la demande du propriétaire. Une tâche passe chaque matin et ajoute un relevé daté.
 On s'inspire du mécanisme (accroche, durée, rythme, fin). On ne reprend jamais un script, une image, une voix ou un son.
 

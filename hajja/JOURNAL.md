@@ -2,8 +2,8 @@
 
 **Le village** (propriétaire, 30/12/2026) : TOUS les agents, à CHAQUE passage (vidéo, idée, critique, ordre, mesure, réparation) : lire VILLAGE.md et les sections des autres agents avant de commencer, et laisser un mot utile après. Ne pas supprimer cette ligne.
 
-## PRÊT À FABRIQUER
-Épisode 4 « Le salon des invités » : histoire, voix validées de la Hajja et du hajj et minutage dans `hajja/prets/04-salon-des-invites/`. Le prendre en premier, puis effacer cette section. Il ne demande pas Soundza.
+## Épisode 4 « Le salon des invités » : ENVOYÉ, ne pas refaire
+Envoyé à TikTok le 30/12/2026 à 15 h 16 (accepté dans l'historique Windsor). Ne pas le fabriquer ni le publier une deuxième fois.
 
 ## Règle
 Idées (propriétaire, 30/12/2026 : « trouvez des idées, exécutez-les si vous y croyez dur comme fer ») : une idée forte se tente sans lui redemander, si elle respecte le thème du compte, l'accord écrit dans la tâche et le contrôle qualité. Écrire avant : l'idée, pourquoi on y croit, le chiffre visé. Une seule idée nouvelle par vidéo, pour savoir ce qui a joué. Changer de format, de voix validée, de compte ou de rythme, ou dépenser : toujours lui demander.
