@@ -111,3 +111,9 @@ Anciens épisodes : personne ne peut encore être jugé, aucune vidéo n'a 48 h.
 ## Blocages au 29/12, 11 h 50
 - **Voix, urgent :** connecteur « ElevenLabs » 1 437 crédits (retour le 28/01/2027), « Elevenlabs_MCP » 23 crédits (retour le 24/01/2027). Il y avait 2 369 crédits au relevé précédent, donc 932 utilisés depuis. Avec l'arrêt prévu sous 700 : **1 ou 2 épisodes encore possibles**.
 - Windsor : accessible.
+
+## IDÉE DU DÉNICHEUR (2026-12-30), pour « Où tu naîtra »
+Détails dans VEILLE.md. Faits NON vérifiés, 2 sources à lire avant le script.
+**Idée du jour : « Où vas-tu naître cette fois ? » puis « Ta petite sœur a faim, et il reste un seul sac. »** France, janvier 1709, le Grand Hiver : le blé gèle, le dernier sac contient les graines du printemps. En dernier : « Tu manges les graines… ou tu les sèmes ? » La sœur et le sac sont inventés.
+
+En réserve : rien de nouveau, Strasbourg 1518 et Tromelin 1761 sont déjà écrits plus haut.

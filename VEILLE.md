@@ -24,6 +24,7 @@ On s'inspire du mécanisme (accroche, durée, rythme, fin). On ne reprend jamais
 | @star.rec | français, 19 000 abonnés | 7335159924982320416 (taureau grec) | à lire | à lire | à lire | à lire |
 | @truemyst1 | images IA sombres | 7563246827043065118 | à lire | à lire | à lire | à lire |
 | @darkhistorian67 | tableaux anciens | 7717774139725139239 | à lire | à lire | à lire | à lire |
+| @mind_myst | « Imagine being… », une phrase qui te met dans la scène | 7465492332155014431 (le rat) | pas lisible | pas lisible | pas lisible | pas lisible |
 
 Hashtags utiles : medievaltorture, torturemedievale, darkhistory. Peu utiles : torture (films), supplice (hors sujet).
 
@@ -33,6 +34,58 @@ Hashtags utiles : medievaltorture, torturemedievale, darkhistory. Peu utiles : t
 | @povmasterxz | « tu es dans la scène », histoire | 32 200 abonnés, 622 800 likes le 29/12 (13 700 abonnés le 05/09 selon faceless.so) |
 | @halastory08 | mini-séries | voir INSPIRATIONS.md |
 | @sectorbeta | dessin animé, un personnage avec un prénom | voir plus haut |
+
+## Relevé du 2026-12-30
+**TikTok n'a PAS pu être lu ce jour-là** : le navigateur cloud manquait dans la session. Remplacé par 3 recherches web, sans ouvrir de page. Aucun nouveau chiffre sur les autres comptes.
+
+Constats (hypothèses, nos vidéos ont moins de 4 jours ; chiffres Windsor lus vers 6 h 45) :
+1. « Et si » : le cercueil (7724689458758536487) fait 1 953 vues, les 7 autres entre 316 et 971. Peut-être grâce à une peur que tout le monde comprend sans explication, l'enfermement. Le temps moyen (16,0 s sur 63 s) n'est pas meilleur que les autres.
+2. « imagine » : la vidéo 7724794217628765479 fait 1 170 vues et 8,7 s sur 24 s, contre 712 et 556 vues pour les deux suivantes. Elle est aussi plus vieille de 2 à 3 h. Son sujet n'est écrit ni dans la légende ni dans le journal : impossible de proposer une vraie suite. À noter par l'atelier.
+3. Commentaires : un seul lisible sur tous les comptes (des rires, La Hajj). Aucune idée à en tirer.
+
+Repéré par recherche web : @mind_myst, [« Imagine being strapped to a desk… »](https://www.tiktok.com/@mind_myst/video/7465492332155014431), vers janvier 2025 (date déduite du numéro). Chiffres : pas lisible. Mécanisme : la première phrase met le spectateur dans la scène.
+
+Idées (faits de mémoire, NON vérifiés : 2 sources à lire AVANT le script). Les sujets des anciennes vidéos sans légende ne sont pas connus : vérifier qu'il n'y a pas de doublon.
+
+**« imagine » (priorité du village)**
+- Première phrase : **« Si tu réponds oui sans avoir entendu la question… C'est une erreur ! »**
+- Sujet : tu fais répéter deux fois, tu n'oses pas une troisième, tu dis « oui oui ». Tu viens d'accepter quelque chose. Chaque « oui » suivant aggrave tout : costume, casque, fusée.
+- Chute : dans la fusée, la radio grésille une question incompréhensible. Silence. « … Oui ? » Et la fusée part.
+- Mécanisme : « Si tu… C'est une erreur ! », notre format, avec une escalade. Pas de vidéo extérieure.
+- À vérifier : on doit rire avant 5 s ; ne jamais dévoiler la question.
+
+**« Et si »**
+1. **« Et si on t'enfermait sous terre… avec un repas servi ? »** MEILLEURE IDÉE.
+   - Sujet : la vestale romaine condamnée pour avoir rompu son vœu. Une petite chambre souterraine, un lit, une lampe, un peu de nourriture. On retire l'échelle et on rebouche.
+   - Chute : le repas n'est pas de la pitié. Rome ne voulait pas être accusée de l'avoir laissée mourir de faim. Dernière image : la lampe baisse. « Tu manges tout de suite, ou tu gardes ? »
+   - Mécanisme : suite de notre vidéo du cercueil (enfermement), mais vrai supplice historique.
+   - À vérifier : Plutarque, Vie de Numa, chapitre 10 (chambre, lit, lampe, pain, eau, lait, huile, échelle). La raison du repas y est donnée. Montrer une adulte.
+2. **« Et si ta punition était un escalier qui ne finit jamais ? »**
+   - Sujet : la roue de discipline des prisons anglaises du 19e siècle. Le squelette monte des heures sans avancer d'un mètre.
+   - Chute : aujourd'hui, des gens paient pour monter sur un tapis de course.
+   - Mécanisme : question finale « combien de temps tiendrais-tu ? », vue chez @recline.history (7720045919755914526).
+   - À vérifier : durée par jour, nombre de marches, date de fin, dans [Smithsonian](https://www.smithsonianmag.com/smart-news/19th-century-you-wouldnt-be-put-treadmill-180964716/) et [JSTOR Daily](https://daily.jstor.org/treadmills-were-meant-to-be-atonement-machines) (trouvés, pas encore lus). Ne pas dire que le tapis de sport en descend directement sans preuve.
+
+**La Hajja**
+- Première phrase : **« La Hajja a dit : on y va. C'était il y a trois heures. »**
+- Sujet : les au revoir sans fin sur le pas de la porte. Renardo attend en manteau, le hajj a déjà démarré la voiture, elle raconte encore « une dernière chose ».
+- Chute : tout le monde est enfin dans la voiture. Le hajj cherche ses lunettes… restées sur la table. La porte se rouvre : « Entrez, le thé est prêt ! »
+- Mécanisme : idée originale, situation de famille reconnaissable comme nos épisodes précédents.
+- À vérifier : l'humour vient de l'attente, jamais de l'origine ni de la religion. Après l'épisode 4, déjà prêt.
+
+**« Dilemme de Ouf »**
+- Première phrase : **« Ce matin, il y a deux portes dans ta chambre. Hier, il n'y en avait qu'une. »**
+- Sujet : la première fait revivre une journée de ta vie, mais tu oublieras l'avoir revécue. La seconde en efface une, mais aussi les gens rencontrés ce jour-là.
+- Chute, en dernier : **« Tu préfères revivre une journée… ou en effacer une ? »**
+- Mécanisme : « tu es dans la scène », vu chez @povmasterxz.
+- À vérifier : les deux prix à payer doivent se comprendre sans relire.
+
+**« Où tu naîtra »**
+- Première phrase : **« Où vas-tu naître cette fois ? »** puis « Ta petite sœur a faim, et il reste un seul sac. »
+- Sujet : France, janvier 1709, le Grand Hiver. Le blé gèle dans les champs. Le dernier sac contient les graines à semer.
+- Chute, en dernier : **« Tu manges les graines… ou tu les sèmes ? »**
+- Mécanisme : un proche en danger, piste notée dans JOURNAL.md après Paris 1348 (non prouvée).
+- À vérifier : date du gel, blé perdu, prix du pain, famine. La sœur et le sac sont inventés.
 
 ## Relevé du 2026-12-29
 Constats (hypothèses, 7 vidéos seulement) :
