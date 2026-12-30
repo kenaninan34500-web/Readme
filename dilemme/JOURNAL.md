@@ -6,6 +6,9 @@
 Idées (propriétaire, 30/12/2026 : « trouvez des idées, exécutez-les si vous y croyez dur comme fer ») : une idée forte se tente sans lui redemander, si elle respecte le thème du compte, l'accord écrit dans la tâche et le contrôle qualité. Écrire avant : l'idée, pourquoi on y croit, le chiffre visé. Une seule idée nouvelle par vidéo, pour savoir ce qui a joué. Changer de format, de voix validée, de compte ou de rythme, ou dépenser : toujours lui demander.
 
 ## Vidéos
+### En réserve, NON publiée : « Ta tête gonfle à chaque mensonge, ou tu rétrécis à chaque vérité ? »
+Signalée le 30/12/2026 par le message de lancement de la tâche, lu après la publication du jour. Pas ouverte ni contrôlée ici. D'après ce message : 67,57 s, déjà fabriquée, en morceaux v00.mp4 à v10.mp4 et son.mp4 dans la page privée d98de185-86cc-4ea5-8323-8de5af571f6b (lecture : read_file de claude-artifacts). À vérifier avant de fabriquer une autre vidéo : 1 vidéo par jour au maximum, contrôle qualité complet.
+
 ### 30/12/2026 : « Rire du pire ou pleurer du meilleur » (1re vidéo « Tu préfères »)
 - **Tentative de publication le 30/12/2026 à 16 h 01** (heure de Paris). Acceptée par TikTok à 16 h 07 (Windsor : « Posted the video », sans numéro). Ne pas relancer.
 - Fichier : videos/dilemme_rire_ou_pleurer.mp4, 63,6 s, -12 LUFS. Voix : homme_B. Sources : dilemme/episodes/01-rire-pleurer, méthode : dilemme/moteur/LISEZMOI.md.
