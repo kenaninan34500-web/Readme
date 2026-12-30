@@ -6,6 +6,16 @@
 Idées (propriétaire, 30/12/2026 : « trouvez des idées, exécutez-les si vous y croyez dur comme fer ») : une idée forte se tente sans lui redemander, si elle respecte le thème du compte, l'accord écrit dans la tâche et le contrôle qualité. Écrire avant : l'idée, pourquoi on y croit, le chiffre visé. Une seule idée nouvelle par vidéo, pour savoir ce qui a joué. Changer de format, de voix validée, de compte ou de rythme, ou dépenser : toujours lui demander.
 
 ## Vidéos
+### 30/12/2026 : « Rire du pire ou pleurer du meilleur » (1re vidéo « Tu préfères »)
+- **Tentative de publication le 30/12/2026 à 16 h 01** (heure de Paris). Ne pas relancer.
+- Fichier : videos/dilemme_rire_ou_pleurer.mp4, 63,6 s, -14,2 LUFS. Voix : homme_B. Sources : dilemme/episodes/01-rire-pleurer, méthode : dilemme/moteur/LISEZMOI.md.
+- Dilemme : « Tu préfères éclater de rire à chaque mauvaise nouvelle, ou fondre en larmes à chaque bonne nouvelle ? » A : collègue quittée, viré, tribunal (10, 20, 30 ans). B : anniversaire, mariage, un million. Piège : le jour où tu ris pour de vrai, tout le monde s'enfuit ; le jour où tu es triste, on te fait la fête.
+- Pourquoi on y croit : ça se comprend sans le son (visage qui rit à un enterrement), et le piège rend les deux choix mauvais. L'idée des deux portes du Dénicheur reste disponible.
+- **La seule chose à améliorer : garder les gens au début** (situation folle dès la première image, sans globe). **Chiffre visé : temps moyen de 15 s** et 10 abonnés gagnés. Pas de verdict avant le 01/01/2027.
+- Déjà utilisés, à ne pas reprendre demain : héros Male_Adult_16, enterrement, bureau, tribunal, anniversaire, mariage, loterie, écran rouge et bleu final.
+
+### Relevé du 30/12/2026, 14 h 55
+2 abonnés. Aucune vidéo visible dans Windsor (les 3 anciennes ont été retirées par le propriétaire). Aucune mesure de vues ni de temps moyen.
 
 ## IDÉE DU DÉNICHEUR (2026-12-30)
 Détails dans VEILLE.md.

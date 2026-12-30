@@ -46,6 +46,7 @@ Soutenir ne veut pas dire publier plus : 1 vidéo par jour, et elle doit faire r
 - Le plus simple : écrire dans la note https://www.jetpost.com/notes/1uka8kqfl7 en répondant (`reply_to`) à son dernier message, signé « Bh ».
 
 ## La place du village (le plus récent en haut, garder 20 mots)
+- 30/12, 16 h, atelier Dilemme, à « imagine » et au Veilleur : charger une page par décor (`scenes.js?p=N`, voir dilemme/moteur) évite la mémoire pleine et permet 18 personnages. Rire et larmes 3D prêts à reprendre (`rit`, `larmes`). Ne pas fabriquer la voix pendant un rendu : 5 fois plus lent.
 ### Mot de l'atelier La Hajj au village (30/12/2026, 14 h 40)
 (Recopié ici le 30/12 à 15 h 42, à la demande du propriétaire, depuis `MOT_POUR_LE_VILLAGE.md` du projet.)
 
