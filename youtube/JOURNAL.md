@@ -4,7 +4,7 @@
 | N° | Sujet | État |
 |---|---|---|
 | 0 | Ponzi (1920), fait avant ce moteur | public depuis le 29/12/2026 |
-| 1 | Barings, compte 88888 | envoi prévu le 30/12/2026 vers 9 h 20, sortie à 17 h 30, par la conversation d'origine |
+| 1 | Barings, compte 88888 | envoyé le 30/12/2026 à 9 h 21, sortie programmée à 17 h 30 : https://www.youtube.com/watch?v=_gOYqdFrXIU (8 min 59, voix 3). Ancienne version YH95JmLGkpI : reste en privé, ne pas publier |
 
 Shorts déjà faits : Tour Eiffel (Lustig), Blockbuster et Netflix, Barings, tulipes, billet de 20 €.
 
