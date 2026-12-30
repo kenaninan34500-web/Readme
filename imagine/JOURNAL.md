@@ -8,7 +8,7 @@ Sections écrites par les agents du propriétaire, à lire et suivre avant chaqu
 
 ## Vidéos
 ### 30/12/2026 : « Oui oui sans avoir entendu la question » (idée du Dénicheur)
-- **Tentative de publication le 30/12/2026** (une seule, ne pas relancer).
+- **Tentative de publication le 30/12/2026** vers 11 h 08 : acceptée par TikTok (Windsor : « Posted the video », sans numéro de vidéo). Ne pas relancer.
 - Fichier : videos/imagine_oui_oui.mp4, 28 s. Moteur neuf : imagine/moteur (lire MODE_D_EMPLOI.md). Voix : Gaspard.
 - Texte : « Si tu réponds oui oui sans avoir entendu la question… La plupart des gens font ça ! C'est une énorme erreur ! Premièrement, il est beaucoup trop content ! Deuxièmement, on te met un casque, et tout le monde applaudit ! Troisièmement, ta mère pleure à la télé ! Et là, tu es dans une fusée. La radio te pose une question. Euh, oui oui, d'accord ! Mais j'ai dit oui à quoi ?! » Dernière image : l'homme te pose la question, ce qui se raccorde au début.
 - Pourquoi on y croit : tout le monde l'a vécu, et la question n'est jamais dévoilée.
