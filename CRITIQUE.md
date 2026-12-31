@@ -5,6 +5,12 @@ Notes sur 10. Images et transcription regardées seconde par seconde ; rétentio
 ## Vidéos déjà jugées
 | Date de l'avis | Compte | Vidéo | Note |
 |---|---|---|---|
+| 31/12/2026 | imagine | 7725404789391002913, « La bise » | 6,5 |
+| 31/12/2026 | La Hajj | 7725471511754214689, « Allez, on y va ! » | 6 |
+| 31/12/2026 | Dilemme de Ouf | 7725451655730285863, « Mensonge ou vérité » | 6,5 |
+| 31/12/2026 | Où tu naîtra | 7725470840736779559, « Londres 1952 » | 6,5 |
+| 31/12/2026 | Et si | 7725418600592444711, « La pierre du silence » | 6,5 |
+| 31/12/2026 | Et si | 7725523502316408097, « Le rat sous le chaudron » | 7,5 |
 | 30/12/2026 | imagine | 7725036668876557601, « Oui oui » | 6 |
 | 30/12/2026 | La Hajj | 7725100771192163617, « Le salon des invités » | 7,5 |
 | 30/12/2026 | Dilemme de Ouf | 7725113914538609953, « Rire ou pleurer » | 6 |
@@ -16,6 +22,126 @@ Notes sur 10. Images et transcription regardées seconde par seconde ; rétentio
 - YouTube : Barings _gOYqdFrXIU (fichier : yt/barings3.mp4, commit 9fae84d), Ponzi OSM82--RlLk, Shorts FU-aX4RgDr8, k0z5EKOXXMQ, LngKOEojKYg, lLyYqkiBIns, YTUlVtEQ-qA (fichiers pas encore cherchés).
 - Et si : 7724782707359714593 (Supplice_de_la_cale.mp4), 7724689458758536487 (Enterre_vivant.mp4).
 - Fichier pas trouvé dans l'historique, pas pu les regarder : imagine 7724794217628765479, 7724822382816365857, 7724836169120288039 ; La Hajj 7724470713700158759, 7724630608156118311, 7724732677315693863 ; Et si 7724255477843889447, 7724362805909966119, 7724438330577833255, 7724475698513055009.
+
+## Passage du 31/12/2026 (19 h 14, heure de Paris)
+Toutes ces vidéos ont moins de 10 h : **chiffres provisoires**. « Le rat » n'a que 54 vues : ses pourcentages peuvent encore beaucoup bouger. Aucune nouvelle vidéo sur YouTube.
+
+| Encore là à… | 1 s | 2 s | 3 s | 5 s | 10 s | Temps moyen | Vues | Abonnés gagnés |
+|---|---|---|---|---|---|---|---|---|
+| imagine, la bise | 74 % | 62 % | 50 % | 40 % | 26 % | 7,7 s / 27 s | 706 | 0 |
+| La Hajj, on y va | 74 % | 47 % | 36 % | 24 % | 16 % | 8,8 s / 63 s | 583 | 1 |
+| Dilemme, mensonge | 71 % | 50 % | 43 % | 37 % | 29 % | 12,4 s / 65 s | 220 | 0 |
+| Londres 1952 | 70 % | 55 % | 49 % | 41 % | 23 % | 8,6 s / 26 s | 471 | 4 |
+| Pierre du silence | 81 % | 63 % | 54 % | 44 % | 31 % | 15,9 s / 62 s | 273 | 0 |
+| Rat sous le chaudron | 80 % | 60 % | 58 % | 54 % | 48 % | 22,5 s / 62 s | 54 | 0 |
+
+### 1. imagine, « La bise » : 6,5/10 (« Oui oui » : 6)
+| Critère | Note | Moment |
+|---|---|---|
+| Accroche | 8 | 0:00, une bise tout de suite ; 0:01,5, la file de gens en chapeau |
+| Compréhension | 9 | tout le monde connaît ; le compteur « BISE N° » aide |
+| Image | 7 | barbe et joues réussies ; à 0:03 on voit les mêmes personnes copiées dans la foule |
+| Rythme | 6 | de 0:05 à 0:07, retour au visage seul, rien de neuf |
+| Voix et bruitages (estimation) | 7 | -12,0 LUFS, crête -0,7 dB, juste sous la limite |
+| Sous-titres | 9 | gros, lisibles |
+| Fin | 7 | 0:22, le panneau « 31 DÉCEMBRE », puis la boucle ; mais « abonne-toi » arrive avant |
+
+- **Est-ce drôle ?** Oui, et plus tôt : premier sourire à 0:01,5 (la file), contre 0:12 hier. Le vrai rire est le panneau à 0:22, mais il ne reste que 8 % des gens.
+- **À garder :** le gag dès 0:00. L'objectif de 50 % à 3 s est atteint pour l'instant (36 % hier). Mais le temps moyen ne bouge pas : 7,7 s.
+- **Défaut 1 : « Abonne-toi, ou je te fais la bise ! » (0:16) coupe l'histoire avant la chute.** On passe de 18 % à 8 % entre 16 et 20 s. Correction : aller droit de « ils sont toujours là ! » au panneau, puis finir sur la bise plein écran : « Bonne année ! Abonne-toi, ou je recommence ! »
+- **Défaut 2 : de 0:05 à 0:07, « C'est une énorme erreur ! » sur le visage seul**, compteur bloqué sur 2 (40 à 31 % entre 5 et 7 s). Correction : dire la phrase pendant que les bises pleuvent et que le compteur s'emballe : 2, 15, 43.
+- Phrase la plus faible (texte) : « Et là, c'est enfin terminé. »
+- Monétisation : 27 s, donc **sous la minute**. Rien de choquant, rien de protégé vu.
+
+### 2. La Hajj, « Allez, on y va ! » : 6/10 (« Le salon » : 7,5)
+| Critère | Note | Moment |
+|---|---|---|
+| Accroche | 5 | 0:00, belle image, mais un renard à barbe blanche dans une toile : on ne sait pas pourquoi |
+| Compréhension | 6 | il faut attendre 0:05 pour voir la Hajja et comprendre |
+| Image | 9 | très soignée, neige sur le hajj, tour de boîtes |
+| Rythme | 5 | quatre étapes annoncées, de 0:07 à 0:32 |
+| Voix et bruitages (estimation) | 7 | -12,0 LUFS, crête -1,5 dB |
+| Sous-titres | 9 | une couleur par personnage |
+| Fin | 9 | 0:54, les lunettes sont sur son nez, puis « trois sucres, s'il te plaît ! » |
+
+- **À garder :** la chute des lunettes et du thé. Le problème, c'est que 5 % des gens la voient.
+- **Défaut 1 : la première image montre le résultat, pas le problème, puis on rembobine à 0:03.** On perd 27 points entre 1 et 2 s. 24 % à 5 s, contre 55 % visés et 44 % pour « Le salon ». La catastrophe d'abord était aussi mon conseil : ici, elle ne suffit pas. Correction : la Hajja à l'image dès 0:00, main sur la poignée, Renardo déjà en toiles à côté : « Attends… une dernière chose ! » Puis « Ça fait trois heures ! ». Pas de rembobinage.
+- **Défaut 2 : « Étape un, deux, trois, quatre » annonce une liste** (22 % à 6 s, 11 % à 18 s). Correction : garder le couloir et les boîtes, couper l'étape un et tous les numéros. La place gagnée va à la chute.
+- Phrase la plus faible (texte) : « Et tout ça, parce que la Hajja a dit… »
+- Monétisation : 63 s, bon. Rien de protégé vu.
+
+### 3. Dilemme de Ouf, « Mensonge ou vérité » : 6,5/10 (« Rire ou pleurer » : 6)
+| Critère | Note | Moment |
+|---|---|---|
+| Accroche | 7 | 0:00, la tête gonfle déjà ; mais 50 % sont partis à 2 s |
+| Compréhension | 8 | pastilles A et B toujours visibles |
+| Image | 7 | tête coincée dans la porte à 0:37 : très bon ; les visages restent raides |
+| Rythme | 6 | bon va-et-vient, mais 0:05 à 0:11 est lent |
+| Voix et bruitages (estimation) | 6 | -12,0 LUFS, crête -2,1 dB |
+| Sous-titres | 8 | gros, lisibles |
+| Fin | 8 | 0:48, « Est-ce que tu m'aimes ? », vrai piège |
+
+- **À garder :** le va-et-vient A puis B. Le choix B arrive bien à 0:14. Le défaut d'hier (la blague répétée) est corrigé : 29 % à 10 s contre 24 %. Objectif de 35 % pas atteint.
+- **Défaut 1 : la première scène est la plus banale (0:05 à 0:14).** « Ta collègue te demande si ça va » : la tête gonfle seulement à 0:10. On passe de 37 à 23 %. Correction : commencer par l'entretien d'embauche : « Tu jures que tu parles anglais… » et la tête touche le plafond dès 0:08.
+- **Défaut 2 : la question dure 5 s**, et on perd 21 points entre 1 et 2 s. Correction : plus court : « Ta tête gonfle quand tu mens… ou tu rétrécis quand tu dis vrai ? Tu préfères quoi ? » (garder « Tu préfères… » écrit en haut).
+- Phrase la plus faible (texte) : « Tout ça pour un tout petit mensonge. »
+- Monétisation : 65 s, bon. Rien de choquant ni de protégé vu.
+
+### 4. Où tu naîtra, « Londres 1952 » : 6,5/10 (« Strasbourg » : 5,5)
+| Critère | Note | Moment |
+|---|---|---|
+| Accroche | 7 | 0:00, « TU NE VOIS PLUS TES PIEDS » en très gros sur le globe |
+| Compréhension | 8 | les deux mains qui se lâchent à 0:06 : clair sans le son |
+| Image | 7 | brouillard et phares réussis ; les deux mains sont presque pareilles, on ne voit pas un enfant |
+| Rythme | 7 | une image toutes les 1 à 2 s |
+| Voix et bruitages (estimation) | 6 | -12,0 LUFS, crête -1,3 dB ; volume très égal du début à la fin |
+| Sous-titres | 5 | toujours petits, police fine |
+| Fin | 8 | 0:21, « Cours vers moi, ou ne bouge plus ? » : le dilemme est bien le dernier mot |
+
+- **À garder :** la menace en très gros sur le globe. 70 % à 1 s : objectif atteint pour l'instant. 41 % à 5 s : mieux que Strasbourg (38 % au même âge), sous les 45 % visés. 4 abonnés et 1 commentaire pour 471 vues : le meilleur gain du jour.
+- **Défaut 1 : le frère arrive trop tard (0:05).** « À Londres, dans un brouillard de fumée » décrit ce qu'on voit, et on passe de 46 à 34 % entre 4 et 6 s. Correction : garder le globe, puis dire tout de suite : « Ton petit frère te lâche la main ! » « LONDRES, 1952 » reste écrit, pas dit.
+- **Défaut 2, déjà signalé hier : les sous-titres.** Correction : la même grosse police que « TU NE VOIS PLUS TES PIEDS », environ deux fois plus grande.
+- Phrase la plus faible (texte) : « Tu tends le bras, mais il n'y a personne. »
+- Monétisation : 26 s, donc **sous la minute**. Un enfant en danger, mais rien de montré.
+
+### 5. Et si, « La pierre du silence » : 6,5/10
+| Critère | Note | Moment |
+|---|---|---|
+| Accroche | 7 | 0:00, le crâne sous la pierre : 81 % à 1 s, le meilleur du jour ; 1 s sans un mot |
+| Compréhension | 8 | la jauge « Ton souffle » se comprend tout de suite |
+| Image | 7 | corps lumineux superbe ; à 0:25, la famille ressemble à deux statues sous un drap |
+| Rythme | 6 | le juge parle de 0:05 à 0:09, la pierre suivante attend |
+| Voix et bruitages (estimation) | 7 | -11,8 LUFS, crête -1,4 dB, de vrais écarts de volume |
+| Sous-titres | 8 | plus gros : remarque d'hier corrigée |
+| Fin | 8 | 0:53, « Un mot, et on enlève tout » : vrai choix |
+
+- **À garder :** une seule scène vécue en direct, et la jauge. Plus de cours d'histoire, plus de noir à la fin.
+- **Défaut 1 : après la question, on attend la pierre.** De 0:04 à 0:10 : « Tu es attaché », le juge, « coupable ou non coupable ». On passe de 47 à 31 % ; l'objectif était 45 % à 10 s. Correction : « 40 kilos ! » et le choc à 0:04, puis le juge se penche sur le corps déjà écrasé : « Coupable… ou non coupable ? »
+- **Défaut 2 : la famille en statues (0:25).** C'est la raison de tenir, et on n'y croit pas. Correction : une mère et un enfant avec un visage, qui te regardent par la porte.
+- Phrase la plus faible (texte) : « Il repose la question. »
+- Monétisation : 62 s, bon. Pas de sang, mais scène de torture : risque faible à moyen.
+
+### 6. Et si, « Le rat sous le chaudron » : 7,5/10 (54 vues)
+| Critère | Note | Moment |
+|---|---|---|
+| Accroche | 9 | 0:00, le rat aux yeux rouges sur le ventre, puis le cri |
+| Compréhension | 9 | 0:04, le chaudron vu du dessus : tout est clair |
+| Image | 7 | le rat et le fer rouge sont très forts ; à 0:27 et 0:30, la cape du bourreau est coupée net, comme un bloc |
+| Rythme | 8 | un plan toutes les 1 à 2 s ; ralentit de 0:29 à 0:35 |
+| Voix et bruitages (estimation) | 8 | -11,8 LUFS, crête -1,5 dB ; vrai silence à 0:43, très bon |
+| Sous-titres | 8 | lisibles ; « 16e siècle » plus petit à 0:34 |
+| Fin | 8 | 0:54, donner un nom ou tenir ; un innocent paierait |
+
+- **À garder :** « Et soudain… plus rien » (0:40 à 0:49), puis le petit museau froid. Personne ou presque ne part à ce moment-là (20 % tout du long).
+- **Défaut 1 : le bourreau attend, puis l'historien parle (0:29 à 0:35).** On passe de 35 à 23 % entre 29 et 36 s. Correction : couper « Il a tout son temps » et « Un historien le raconte ». Dire seulement, sur les griffes : « Ça se racontait en Hollande, au 16e siècle. » Le mot « racontait » garde la prudence.
+- **Défaut 2 : la cape du bourreau** (0:27, 0:30). Correction : la rallonger jusqu'aux genoux, ou le cadrer au visage seulement.
+- Phrase la plus faible (texte) : « Il a tout son temps. »
+- Monétisation : 62 s, bon. Aucune blessure montrée, et il faut que ça reste ainsi. Torture avec un animal : risque moyen.
+
+### Bilan du jour
+- **Meilleure du jour :** Et si, « Le rat sous le chaudron » (à confirmer, 54 vues). Celle qui gagne le plus d'abonnés : « Londres 1952 ».
+- **Défaut qui revient : une phrase d'explication juste après l'accroche** (5 vidéos sur 6, déjà signalé hier). La première image est meilleure partout, mais on perd les gens entre 3 et 10 s : la bise 0:05, la Hajja 0:03, Dilemme 0:05, Londres 0:04, la pierre 0:04. « Le rat » enchaîne sans s'arrêter, et c'est lui qui tient le mieux.
+- **Règle proposée :** après l'accroche, la phrase suivante doit aggraver le problème. Jamais « voici où on est ».
 
 ## Passage du 30/12/2026 (19 h 14, heure de Paris)
 Toutes ces vidéos ont moins de 10 h : **chiffres provisoires**, surtout « Dernier repas » (105 vues).

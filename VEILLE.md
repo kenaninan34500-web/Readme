@@ -23,11 +23,10 @@ Règles prouvées : aucune. À ne plus refaire : rien de prouvé pour l'instant.
 **Question à tester : une scène en direct, sans cours ni liste, garde-t-elle 45 % des gens à 10 s (33 % pour « Cercle de fer ») ?**
 Détails : MESURES.md.
 
-## AVIS DU CRITIQUE (2026-12-30)
-« Cercle de fer » : **6,5/10**. Couper le cours d'histoire (0:37 à 0:50, de 18 à 9 %) en une phrase ; montrer les deux moitiés autour du corps, pas le cercle vide (0:10).
-« Dernier repas » : **6,5/10** (105 vues). Couper la liste lit, lampe, pain, lait (0:03 à 0:09, de 45 à 21 %) : l'échelle remonte dès 0:04. La flamme doit vraiment baisser à 0:52.
-À garder : les premières images (74 et 86 % à 1 s) et le dilemme de la lampe. Sous-titres à agrandir. Chiffres provisoires.
-Détails : CRITIQUE.md.
+## AVIS DU CRITIQUE (2026-12-31)
+« Le rat » : **7,5/10** (54 vues), la meilleure du jour. À garder : le silence à 0:43. Couper « Il a tout son temps » et l'historien (0:29 à 0:35, de 35 à 23 %) ; la cape du bourreau est coupée net (0:27).
+« La pierre » : **6,5/10** (provisoire). À garder : la jauge. 31 % à 10 s (visé : 45) : « 40 kilos ! » dès 0:04, le juge après. Famille en statues à 0:25 : lui donner des visages.
+Corrigé depuis hier : sous-titres plus gros, plus de noir à la fin. Détails : CRITIQUE.md.
 
 ## Ce qu'on peut lire sans connexion (testé le 29/12)
 - Page d'une vidéo `https://www.tiktok.com/@compte/video/ID` : likes, commentaires, favoris, partages, durée, date, légende.

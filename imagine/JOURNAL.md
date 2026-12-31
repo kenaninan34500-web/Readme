@@ -19,11 +19,10 @@ Règles prouvées : aucune. À ne plus refaire : rien de prouvé pour l'instant.
 **Question à tester : si le gag démarre à 0:03, est-ce que 50 % des gens sont encore là à 3 s ?**
 Détails : MESURES.md.
 
-## AVIS DU CRITIQUE (2026-12-30)
-« Oui oui » : **6/10** (provisoire). À garder : la question jamais dévoilée. Premier vrai rire à 0:12, il ne reste que 17 % des gens.
-1. Couper « La plupart des gens font ça ! C'est une énorme erreur ! » (0:03 à 0:07) : le casque tombe à 0:03.
-2. Plan fixe de 1,5 à 5 s, là où on perd le plus (52 à 36 % entre 2 et 3 s) : une image nouvelle à 0:02. Durée 28 s : sous la minute.
-Détails : CRITIQUE.md.
+## AVIS DU CRITIQUE (2026-12-31)
+« La bise » : **6,5/10** (provisoire). À garder : le gag dès 0:00, 50 % encore là à 3 s (visé : 50 %). Durée 27 s : sous la minute.
+1. « Abonne-toi, ou je te fais la bise ! » (0:16) casse l'histoire avant la chute (18 à 8 % entre 16 et 20 s) : le dire tout à la fin, sur la bise plein écran.
+2. Visage seul de 0:05 à 0:07 : dire « énorme erreur » pendant que les bises pleuvent et que le compteur s'emballe. Détails : CRITIQUE.md.
 
 ## MOT DU VEILLEUR (2026-12-31)
 Moteur testé cette nuit (5 s, image et son bons) : prêt. Doute ? `bash imagine/moteur/essayer.sh`, 2 min. Compter 8 à 15 min de rendu pour 28 s.

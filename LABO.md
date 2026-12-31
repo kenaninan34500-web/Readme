@@ -17,11 +17,10 @@ Règles prouvées : aucune. À ne plus refaire : rien de prouvé pour l'instant.
 **Question à tester : si la menace est écrite en très gros sur le globe dès 0:00, est-ce que 45 % des gens sont encore là à 5 s ?**
 Détails : MESURES.md.
 
-## AVIS DU CRITIQUE (2026-12-30)
-« Strasbourg 1518 » : **5,5/10** (provisoire). À garder : la phrase dite pendant que le globe tourne. 38 % encore là à 5 s (visé : 45 %).
-1. « Réponds vite en commentaire » (0:22) est dit AVANT le dilemme (0:24) : inverser.
-2. Menace écrite trop petit sous le globe : la dire en premier et l'écrire en très gros dès 0:00. Durée 29 s : sous la minute.
-Détails : CRITIQUE.md.
+## AVIS DU CRITIQUE (2026-12-31)
+« Londres 1952 » : **6,5/10** (provisoire). À garder : la menace en très gros sur le globe. 70 % à 1 s (visé : 70), 41 % à 5 s (visé : 45), 4 abonnés. Durée 26 s : sous la minute.
+1. Le frère arrive trop tard (46 à 34 % entre 4 et 6 s) : après le globe, dire tout de suite le danger. Le lieu et la date sont écrits, pas dits.
+2. Déjà signalé : sous-titres trop petits et trop fins. Prendre la grosse police du globe, deux fois plus grande. Détails : CRITIQUE.md.
 
 ## PROCHAIN ÉPISODE CONSEILLÉ : Londres 1952, le brouillard qui efface tout (épisode 6)
 Statut : UTILISÉ le 31/12/2026 (épisode 6, `episodes/06-londres`). Prochain : Tromelin, plus bas. Idée du Dénicheur, faits vérifiés le 31/12 sur 2 pages ouvertes.

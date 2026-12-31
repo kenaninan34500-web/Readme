@@ -28,11 +28,10 @@ Règles prouvées : aucune. À ne plus refaire : rien de prouvé pour l'instant.
 **Question à tester : si la catastrophe est à l'image dès la première seconde, est-ce que 55 % des gens sont encore là à 5 s ?**
 Détails : MESURES.md.
 
-## AVIS DU CRITIQUE (2026-12-30)
-« Le salon des invités » : **7,5/10** (provisoire), la meilleure du jour. À garder : le virage tendre, puis « ENLÈVE TES CHAUSSURES ! ».
-1. Le problème arrive à 0:16 : commencer par la goutte de thé au-dessus du tapis blanc.
-2. À 0:55 il est déjà assis quand on dit « il s'assoit » : le montrer debout, descendre au ralenti, silence, puis le cri.
-Détails : CRITIQUE.md.
+## AVIS DU CRITIQUE (2026-12-31)
+« Allez, on y va ! » : **6/10** (provisoire). À garder : les lunettes sur son nez et « trois sucres ». 24 % encore là à 5 s (visé : 55 %).
+1. La première image montre le résultat sans la cause, puis on rembobine (0:03) : mettre la Hajja à l'image dès 0:00, « Attends… une dernière chose ! », sans retour en arrière.
+2. « Étape un, deux, trois, quatre » fait liste (0:07 à 0:32) : garder le couloir et les boîtes, couper les numéros. Détails : CRITIQUE.md.
 
 ## Vidéos
 

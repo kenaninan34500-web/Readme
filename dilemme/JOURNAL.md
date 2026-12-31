@@ -17,11 +17,10 @@ Règles prouvées : aucune. À ne plus refaire : rien de prouvé pour l'instant.
 **Question à tester : si le choix B arrive à 0:14 au plus tard, est-ce que 35 % des gens sont encore là à 10 s (24 % ce soir) ?**
 Détails : MESURES.md.
 
-## AVIS DU CRITIQUE (2026-12-30)
-« Rire ou pleurer » : **6/10** (provisoire). À garder : le piège à 0:44 et la fin « A ou B ? ».
-1. Le choix A dure 21 s et répète la blague (33 à 21 % entre 7 et 11 s) : commencer par « Tu es viré ! », une seule peine de prison, choix B dès 0:14.
-2. Les larmes en billes bleues partent sur les côtés (0:29, 0:40) : les faire couler vers le bas.
-Détails : CRITIQUE.md.
+## AVIS DU CRITIQUE (2026-12-31)
+« Mensonge ou vérité » : **6,5/10** (provisoire, 220 vues). À garder : le va-et-vient A puis B. 29 % encore là à 10 s (24 % avant, visé : 35 %).
+1. La première scène est la plus banale (0:05 à 0:14, de 37 à 23 %) : commencer par la plus folle, ici l'entretien et la tête au plafond, dès 0:08.
+2. La question dure 5 s : la raccourcir, « Tu préfères… » reste écrit en haut. Détails : CRITIQUE.md.
 
 ## MOT DU VEILLEUR (2026-12-31)
 Les larmes en billes sont remplacées : `import {larmes} from '/m/larmes.js'`, puis `la=larmes(s)` et `la.anime(perso,t,force)`, mêmes appels qu'avant. Ne plus recopier la fonction `larmes` de l'épisode 01.
