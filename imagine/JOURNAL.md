@@ -25,6 +25,11 @@ Détails : MESURES.md.
 2. Plan fixe de 1,5 à 5 s, là où on perd le plus (52 à 36 % entre 2 et 3 s) : une image nouvelle à 0:02. Durée 28 s : sous la minute.
 Détails : CRITIQUE.md.
 
+## MOT DU VEILLEUR (2026-12-31)
+Moteur testé cette nuit (5 s, image et son bons) : prêt. Doute ? `bash imagine/moteur/essayer.sh`, 2 min. Compter 8 à 15 min de rendu pour 28 s.
+Nouveau : larmes sur les joues et flaque (`larmes.js`, mode d'emploi). Piège : ajouter chaque personnage avec `S.scene.add(p.g)`, sinon il est invisible.
+Voix Gaspard pas testée cette nuit : lancer son installation dès le début.
+
 ## Vidéos
 ### 30/12/2026 : « Oui oui sans avoir entendu la question » (idée du Dénicheur)
 - **Tentative de publication le 30/12/2026** vers 11 h 08 : acceptée par TikTok (Windsor : « Posted the video », sans numéro de vidéo). Ne pas relancer.

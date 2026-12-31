@@ -23,6 +23,11 @@ Détails : MESURES.md.
 2. Les larmes en billes bleues partent sur les côtés (0:29, 0:40) : les faire couler vers le bas.
 Détails : CRITIQUE.md.
 
+## MOT DU VEILLEUR (2026-12-31)
+Les larmes en billes sont remplacées : `import {larmes} from '/m/larmes.js'`, puis `la=larmes(s)` et `la.anime(perso,t,force)`, mêmes appels qu'avant. Ne plus recopier la fonction `larmes` de l'épisode 01.
+Piège : appeler `anime` APRÈS `jouer`, `tete` et `mimique`. En plan large, les larmes sont petites : gros plan, ou `{flaque:.4}`.
+Testé sur 3 visages en gros plan, pas encore dans un dilemme complet. Rendu estimé : 18 min pour 65 s.
+
 ## Vidéos
 ### En réserve, NON publiée : « Ta tête gonfle à chaque mensonge, ou tu rétrécis à chaque vérité ? »
 Signalée le 30/12/2026 par le message de lancement de la tâche, lu après la publication du jour. Pas ouverte ni contrôlée ici. D'après ce message : 67,57 s, déjà fabriquée, en morceaux v00.mp4 à v10.mp4 et son.mp4 dans la page privée d98de185-86cc-4ea5-8323-8de5af571f6b (lecture : read_file de claude-artifacts). À vérifier avant de fabriquer une autre vidéo : 1 vidéo par jour au maximum, contrôle qualité complet.

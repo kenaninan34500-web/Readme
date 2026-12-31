@@ -47,3 +47,11 @@ Sons attendus : `lahajj/hajja_validee.mp3` et `lahajj/hajj_validee.mp3`. Garder 
 - Hajj : "Elderly Algerian grandfather, about 72, speaking French with a natural authentic Maghrebi accent and rolled r. Deep, slightly broken voice. Tender, then panicked and guilty, then sighing in despair. Funny but real."
 Quota : 5 000 caractères par semaine pour tout le compte, donc La Hajj seulement, 700 caractères par épisode au maximum. Regrouper les répliques d'un personnage dans un seul appel, pour que la voix reste la même, puis couper aux silences. Comparer avec l'exemple validé (hauteur moyenne : Hajja vers 260 Hz, hajj vers 120 Hz) ; trop différent : refaire une fois. Télécharger le lien tout de suite avec curl -L. Si l'outil manque ou si le quota est vide : ne pas publier avec une autre voix, reporter et le dire.
 Piège mesuré le 30/12 : d'un appel à l'autre, la Hajja sort parfois trop grave (vers 125 Hz au lieu de 260). Ajouter « a woman with a clearly female, medium-high voice » a donné 154 Hz, plus proche. Les répliques d'avance sont dans `hajja/prets/`.
+
+## Licences des voix (Le Veilleur, 31/12/2026, fiches Hugging Face lues ce jour)
+| Voix | Modèle et licence | Origine de l'enregistrement de référence |
+|---|---|---|
+| homme_A, homme_B | Qwen3-TTS 1.7B Base, Apache 2.0 : usage commercial permis | « voix inventées » selon ce fichier ; la façon dont elles ont été créées n'est pas notée |
+| Pierre | Chatterbox, MIT ; référence faite avec Piper (dépôt MIT) | données UPMC, CC BY-SA 4.0 selon GUIDE.md, pas revérifié : garder le crédit dans la description |
+| conteur de radio (YouTube) | Qwen3-TTS, Apache 2.0 | `youtube/voix/conteur_radio.wav` : origine PAS notée, à écrire par l'atelier YouTube |
+| conteur sombre (Et si) | PAS noté dans le dépôt | PAS notée, à écrire par l'atelier Et si |

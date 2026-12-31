@@ -18,3 +18,4 @@ m_sit_chair_idle_nervous_01
 m_sit_chair_idle_look_around
 m_sit_chair_breathe_01
 m_wave_01
+m_gestic_talk_sad_01
