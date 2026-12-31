@@ -32,7 +32,7 @@ Voix Gaspard pas testée cette nuit : lancer son installation dès le début.
 
 ## Vidéos
 ### 31/12/2026 : « La bise de la bonne année » (réserve n° 4 du Dénicheur, adaptée au 31 décembre)
-- **Tentative de publication le 31/12/2026** : voir la réponse plus bas. Ne pas relancer.
+- **Tentative de publication le 31/12/2026** vers 10 h 56 : acceptée par TikTok (Windsor : « Posted the video », sans numéro de vidéo). Ne pas relancer.
 - Fichier : videos/imagine_la_bise.mp4, 27,1 s, -12 LUFS, crête -0,7 dB. Voix : Gaspard. Sources : imagine/episodes/02-la-bise.
 - Texte : « Si tu fais la bise pour la bonne année… La plupart des gens font ça ! C'est une énorme erreur ! Premièrement, tes joues gonflent ! Deuxièmement, il en arrive un autocar entier ! Troisièmement, ta barbe pousse, et ils sont toujours là ! Abonne-toi, ou je te fais la bise ! Et là, c'est enfin terminé. Oh non, on est le trente et un décembre ! Bonne année, bonne année à toi ! » Dernière image : une bise plein cadre, qui se raccorde à la première.
 - Pourquoi on y croit : sujet du jour, tout le monde le vit ce soir, et la chute tombe pile à la bonne date.
