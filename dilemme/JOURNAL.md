@@ -30,7 +30,7 @@ Testé sur 3 visages en gros plan, pas encore dans un dilemme complet. Rendu est
 
 ## Vidéos
 ### 31/12/2026 : « Ta tête gonfle à chaque mensonge, ou tu rétrécis à chaque vérité ? » (2e vidéo « Tu préfères »)
-- **Tentative de publication le 31/12/2026 à 13 h 57** (heure de Paris). Ne pas relancer.
+- **Tentative de publication le 31/12/2026 à 13 h 57** (heure de Paris). Acceptée par TikTok à 13 h 58 (Windsor : « Posted the video », sans numéro). Ne pas relancer. Règle des 6 h : la suivante au plus tôt 6 h après.
 - Fichier : videos/dilemme_mensonge_ou_verite.mp4, 64,9 s, -12 LUFS, crête -2,1 dB. C'est la vidéo de réserve (page d98de185), contrôlée puis remontée : dilemme/episodes/02-mensonge-verite/remonter.py. Voix : la même que « Rire ou pleurer » (ressemblance mesurée 0,97), 186 Hz.
 - **Amélioration : le choix B arrive à 0:13,6** (0:28 dans la réserve, 0:25 dans la vidéo précédente ; ordre du Patron : 0:14). Montage en ping-pong : mensonge au bureau, vérité au pote, mensonge à l'entretien, vérité au patron, mensonge puis vérité à belle-maman. Phrase d'explication « ça ne revient jamais en arrière » coupée. Grosse pastille A ou B et tintement à chaque changement. **Chiffre visé : 35 % encore là à 10 s** (24 % avant), 15 s de temps moyen. Pas de verdict avant le 02/01/2027.
 - Limite connue : « Dis-le en commentaire » est encore dit tel quel. Varier les mots dans la prochaine.
