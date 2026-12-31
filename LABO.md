@@ -24,7 +24,7 @@ Détails : MESURES.md.
 Détails : CRITIQUE.md.
 
 ## PROCHAIN ÉPISODE CONSEILLÉ : Londres 1952, le brouillard qui efface tout (épisode 6)
-Statut : PRÊT, jamais utilisé. Idée du Dénicheur, faits vérifiés le 31/12 sur 2 pages ouvertes.
+Statut : UTILISÉ le 31/12/2026 (épisode 6, `episodes/06-londres`). Prochain : Tromelin, plus bas. Idée du Dénicheur, faits vérifiés le 31/12 sur 2 pages ouvertes.
 
 **Écrit en très gros sur le globe dès 0:00 : TU NE VOIS PLUS TES PIEDS**
 

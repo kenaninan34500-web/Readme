@@ -9,6 +9,7 @@
 | 3 | 2026-12-29 15:01 (demande du propriétaire, 2e épisode du jour) | Pirates, vers 1720 | 24 s | Tu nais aux Caraïbes… | 183 (à 4 h 30) | 5,9 s | 12 % | 1 |
 | 4 | 2026-12-29 21:18, compte « Où tu naîtra » (_000YLvrPRLKbpDMUiGo_21vcKHpClIT9qsV, choisi par le propriétaire) ; Windsor confirme, sans numéro de vidéo | Gévaudan 1765, la Bête | 42 s | Tu nais dans le Gévaudan, en 1765… (absente de la version en ligne) | 0 (à 13 h) | non lisible | 0 % | 0 |
 | 5 | 2026-12-30 17h58, compte « Où tu naîtra » ; Windsor confirme, sans numéro de vidéo | Strasbourg 1518, la danse sans fin | 29 s | Ta sœur danse depuis quatre jours… | 506 (à 18 h) | 7,0 s | 4 % | 2 |
+| 6 | 2026-12-31, tentative de publication à 15h11, compte « Où tu naîtra » | Londres 1952, le smog et le petit frère | 26 s | Londres, décembre 1952. Tu ne vois plus tes pieds… | à lire | à lire | à lire | à lire |
 
 ## Leçons
 - Provisoire (29/12, 15 min après publication, 61 vues) : 5,4 s regardées en moyenne sur 34 s. Les départs semblent arriver juste après le globe (fini à 4,6 s). À tester dans l'épisode 2 : globe raccourci et moment fort dès les premières secondes. À confirmer avec les chiffres complets.
@@ -73,6 +74,13 @@
 - Les vues n'avancent presque plus. Ce n'est un plafond qu'après 48 h : à relire le 01/01 à 17 h 58.
 - **Aucune nouvelle leçon.** Une seule vidéo, moins de 48 h. Le début perd le plus de monde, c'est mesuré ; la cause ne l'est pas.
 
+**31/12/2026, 14 h 40 (passage de 14 h 37). « Où tu naîtra » : 2 abonnés. @dilemme.de.ouf : 3 abonnés.**
+- Strasbourg (21 h 30 après sa sortie, chiffres incomplets) : 506 vues, 6,9 s, vu en entier 4 %, 43 likes, 1 partage, 2 abonnés. Rien de neuf depuis midi, pas de verdict. Aucun arrêt atteint.
+- **Amélioration (épisode 6) : la menace « TU NE VOIS PLUS TES PIEDS » est écrite en très gros SUR le globe, de la 1re image à l'arrêt.** Pourquoi : ordre du Patron et avis du Critique, à Strasbourg elle n'était qu'en petit sous le globe et 52 % des gens partaient avant 2 s. **Chiffre visé : 45 % encore là à 5 s (Strasbourg : 36 %) et 70 % à 1 s (63 %), avec au moins 600 vues.**
+- Corrections, pas des paris : appel à commenter dans la question, donc le dilemme finit la vidéo ; le panneau « vrai / inventé » ne cache plus un visage.
+- Texte retouché par rapport au labo, car l'outil d'écoute comprenait mal : « Tu l'entends crier au milieu de la rue », « une voiture arrive tout près ».
+- Contrôle : 95 % de concordance, -12,0 LUFS, crête -1,3 dB, 3,4 bruitages par seconde, aucun trou. Relu par l'agent seul, sans directeur ni Gemini (consigne d'économie du 30/12).
+
 ## Idées suivantes
 - Voir LABO.md : scripts prêts et idées en réserve
 - Versailles, côté domestiques
@@ -87,7 +95,7 @@
 | 4 (conseillé) | Danger dit 1 s plus tôt, juste après la question ; globe arrêté à 1,2 s, lieu écrit | 60 % encore là à 2 s et 50 % à 3 s (épisode 2 : 53 % et 48 %) | à lire |
 | 4 (en plus, demande du propriétaire) | Bruitages et dynamisme au maximum : 3,5 sons par seconde au lieu de 2,4, image qui pulse, recadrages | Temps moyen au-dessus de 45 % de la vidéo. Deux changements à la fois : on ne saura pas lequel a joué | à lire |
 | 5 (conseillé) | La menace est dite pendant que le globe tourne, à la place de 2 s de blanc | 45 % encore là à 5 s (Paris : 39 %), avec au moins 600 vues | à lire |
-| 6 (conseillé, Londres 1952) | La menace est écrite en très gros sur le globe dès 0:00 (ordre du Patron) | 45 % encore là à 5 s (Strasbourg : 36 %) et 70 % à 1 s (63 %), avec au moins 600 vues | à lire |
+| 6 (Londres 1952, fait) | La menace est écrite en très gros sur le globe dès 0:00 (ordre du Patron) | 45 % encore là à 5 s (Strasbourg : 36 %) et 70 % à 1 s (63 %), avec au moins 600 vues | à lire |
 
 ## Verdicts
 | Épisode | Verdict | Pourquoi |
