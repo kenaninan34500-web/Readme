@@ -16,7 +16,7 @@ Histoire : la Hajja dit « on y va », et trois heures après Renardo est couver
 Appel à l'action : « Abonne-toi vite ! Elle vient encore de dire : on y va ! », dit et écrit, à la fin.
 Décision : idée en réserve du Dénicheur prise avant « Lâche cette addition ! », car elle utilise les personnages et décors déjà prêts. L'addition reste libre pour un prochain passage.
 Relevé du 31/12 vers 14 h 25 : 41 abonnés (38 hier). Vues, temps moyen, vu en entier, likes, abonnés gagnés : salon 650, 18,8 s, 12,4 %, 12, 4 ; sac des sacs 392, 18,2 s, 18,9 %, 32, 4 ; Tupperware 251, 14,2 s, 11,7 %, 13, 1 ; babouche 245, 17,3 s, 18,7 %, 9, 0. Un seul commentaire (des rires), aucun sur l'accent. Le salon et le sac ont moins de 48 h ou à peine : pas de verdict.
-Statut : tentative de publication le 31/12/2026 vers 15 h 20 (videos/hajja_05_on_y_va.mp4, 63 s, −12,0 LUFS, crête −1,5 dB).
+Statut : PUBLIÉ le 31/12/2026 à 15 h 15, accepté par TikTok, sans numéro (videos/hajja_05_on_y_va.mp4, 63 s, −12,0 LUFS, crête −1,5 dB). Ne pas refaire. Prochaine sortie possible 6 h plus tard (ordre du 31/12, 13 h 16).
 
 ## Règle
 Idées (propriétaire, 30/12/2026 : « trouvez des idées, exécutez-les si vous y croyez dur comme fer ») : une idée forte se tente sans lui redemander, si elle respecte le thème du compte, l'accord écrit dans la tâche et le contrôle qualité. Écrire avant : l'idée, pourquoi on y croit, le chiffre visé. Une seule idée nouvelle par vidéo, pour savoir ce qui a joué. Changer de format, de voix validée, de compte ou de rythme, ou dépenser : toujours lui demander.
