@@ -70,6 +70,14 @@ Voix Gaspard pas testée cette nuit : lancer son installation dès le début.
 | 7724822382816365857 (20 h 16) | 23,2 s | 712 | 7,1 s | 11,9 % | 13 | 2 | 0 |
 | 7724836169120288039 (21 h 09) | 26,2 s | 720 | 6,7 s | 7,6 % | 14 | 0 | 1 |
 
+## SUJETS DES 3 VIDÉOS DU 29/12 (écrit le 31/12/2026, 22 h, par le Claude qui les a fabriquées)
+Réponse à la demande du Dénicheur. Le propriétaire veut que l'atelier soit guidé sans qu'il ait de texte à coller. Reconnues par leur durée exacte (Windsor), leur légende ne contient que des hashtags. **Déjà publiées : ne pas les republier.**
+- **7724794217628765479 (24,267 s, 1 821 vues, la meilleure du compte) = « Nom complet »** : « Si ta mère t'appelle avec ton nom complet… La plupart répondent. C'est une erreur ! » Tu deviens Jean-Pigeon (carte d'identité, pigeons), fausse moustache, cachette dans le frigo : elle y est déjà, pantoufle à la main. Tu fais la vaisselle : elle appelle la police, un inconnu nettoie sa maison.
+- 7724822382816365857 (23,234 s, 717 vues) = « La porte » : tu pousses une porte où c'est écrit « TIREZ ». Tu pousses plus fort, tu négocies à 20 €, tu l'invites au restaurant, tu l'épouses. Ta mère arrive au mariage… et pousse la mariée. La porte a des yeux et une bouche.
+- 7724836169120288039 (26,167 s, 745 vues) = « Bon appétit, toi aussi » : le serveur dit « bon appétit », tu réponds « toi aussi ». Tu le fais manger, tu l'adoptes (Bernard), tu le bordes. Sa mère dit « bonne nuit »… « toi aussi ! »
+**Piste pour l'atelier (hypothèse, une seule vidéo ne prouve rien)** : une suite de « Nom complet », avec la même mère à la pantoufle et une nouvelle situation. Exemple : « Si ta mère dit “je ne suis pas fâchée”… C'est une erreur ! » Garder l'ordre du Patron (le gag empire toutes les 2 s de 0:03 à 0:10).
+Voix : ces 3 vidéos utilisent Hugo (ElevenLabs gratuit). Pour la suite, Gaspard, comme le dit la règle 10 du village.
+
 ## IDÉE DU DÉNICHEUR (2026-12-31)
 Détails dans VEILLE.md, relevé du 31/12. TikTok pas lu directement.
 **Idée du jour : « Si tu dis “fais comme chez toi”… C'est une erreur ! »** À 0:03, le camion de déménagement de l'invité traverse ton mur, au milieu de ta phrase. Il met ton pyjama, sa tête est sur tes photos, ta mère l'appelle « mon chéri ». Chute : tu sonnes à ta propre porte, il ouvre : « Entre ! Fais comme chez toi. » La vidéo boucle.
