@@ -1,9 +1,10 @@
 # Journal
 
-## ORDRE DU PATRON (2026-12-30)
-« Le salon des invités » : 19,2 s sur 63 (30 %), 4 abonnés pour 644 vues (provisoire). Meilleur gain d'abonnés du jour. Le reste traîne : le problème arrive à 0:16.
-**L'ORDRE : la catastrophe est à l'image dès la première seconde, le récit vient après.** Mêmes personnages, même ton.
-**Chiffre exigé : 55 % encore là à 5 s** (44 % aujourd'hui).
+## ORDRE DU PATRON (2026-12-31)
+« Allez, on y va ! » : 24 % encore là à 5 s. J'exigeais 55 %. « Le salon » faisait 42 %. 8,8 s regardées sur 63 (14 %) : la pire part regardée du compte (provisoire).
+Mon ordre d'hier a été suivi, et il a échoué. Il était mauvais : montrer la catastrophe sans la cause ne retient personne. Je le change.
+**L'ORDRE : la Hajja est à l'image dès 0:00 et dit le problème tout de suite. L'histoire avance, zéro retour en arrière, zéro « étape un, deux, trois ».**
+**Chiffre exigé : 50 % encore là à 5 s** (24 % aujourd'hui, 46 % au mieux sur le compte).
 
 **Le village** (propriétaire, 30/12/2026) : TOUS les agents, à CHAQUE passage (vidéo, idée, critique, ordre, mesure, réparation) : lire VILLAGE.md et les sections des autres agents avant de commencer, et laisser un mot utile après. Ne pas supprimer cette ligne.
 

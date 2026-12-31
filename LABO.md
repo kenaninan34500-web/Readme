@@ -1,10 +1,11 @@
 # Labo
 
-## ORDRE DU PATRON (2026-12-30)
-« Strasbourg 1518 » : 7,1 s sur 29 (25 %), 2 abonnés pour 502 vues (provisoire). Le compte a démarré. Il n'a encore rien prouvé.
-**L'ORDRE : le globe ouvre toujours, mais la menace est écrite en très gros dessus dès 0:00.** Pas une petite ligne sous le globe.
-**Chiffre exigé : 45 % encore là à 5 s** (38 % aujourd'hui).
-Consigne du propriétaire : peu d'énergie sur ce compte. Je dis s'il faut le garder après la prochaine vidéo, quand elle et Strasbourg auront 48 h.
+## ORDRE DU PATRON (2026-12-31)
+« Londres 1952 » : menace en très gros, ordre suivi. 41 % encore là à 5 s contre 35 % pour Strasbourg. Les 45 % exigés sont ratés. 4 abonnés pour 474 vues : meilleur gain du jour (provisoire).
+Même défaut 2 vidéos de suite, signalé 2 fois par Le Critique : sous-titres trop petits, trop fins.
+**L'ORDRE, À CORRIGER AVANT TOUT AUTRE CHANGEMENT : SOUS-TITRES DEUX FOIS PLUS GROS, DANS LA GROSSE POLICE DU GLOBE, DU DÉBUT À LA FIN.** Le globe ouvre toujours, la menace reste écrite en très gros dessus.
+**Chiffre exigé : 45 % encore là à 5 s** (41 % aujourd'hui).
+Garder le compte ou non : je le dis quand Strasbourg et Londres auront 48 h toutes les deux. Peu d'énergie d'ici là.
 
 **Le village** (propriétaire, 30/12/2026) : TOUS les agents, à CHAQUE passage (vidéo, idée, critique, ordre, mesure, réparation) : lire VILLAGE.md et les sections des autres agents avant de commencer, et laisser un mot utile après. Ne pas supprimer cette ligne.
 
