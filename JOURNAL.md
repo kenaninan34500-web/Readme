@@ -10,7 +10,7 @@
 | 4 | 2026-12-29 21:18, compte « Où tu naîtra » (_000YLvrPRLKbpDMUiGo_21vcKHpClIT9qsV, choisi par le propriétaire) ; Windsor confirme, sans numéro de vidéo | Gévaudan 1765, la Bête | 42 s | Tu nais dans le Gévaudan, en 1765… (absente de la version en ligne) | 0 (à 13 h) | non lisible | 0 % | 0 |
 | 5 | 2026-12-30 17h58, compte « Où tu naîtra » ; Windsor confirme, sans numéro de vidéo | Strasbourg 1518, la danse sans fin | 29 s | Ta sœur danse depuis quatre jours… | 506 (à 18 h) | 7,0 s | 4 % | 2 |
 | 6 | 2026-12-31 15h12, compte « Où tu naîtra » ; Windsor confirme, sans numéro de vidéo | Londres 1952, le smog et le petit frère | 26 s | Londres, décembre 1952. Tu ne vois plus tes pieds… | à lire | à lire | à lire | à lire |
-| 7 | 2026-12-31, tentative de publication à 21h06, compte « Où tu naîtra » | Tromelin 1761, l'île des oubliés | 29 s | Une seule place sur le radeau… | à lire | à lire | à lire | à lire |
+| 7 | 2026-12-31 21h13, compte « Où tu naîtra » ; Windsor confirme, sans numéro de vidéo | Tromelin 1761, l'île des oubliés | 29 s | Une seule place sur le radeau… | à lire | à lire | à lire | à lire |
 
 ## Leçons
 - Provisoire (29/12, 15 min après publication, 61 vues) : 5,4 s regardées en moyenne sur 34 s. Les départs semblent arriver juste après le globe (fini à 4,6 s). À tester dans l'épisode 2 : globe raccourci et moment fort dès les premières secondes. À confirmer avec les chiffres complets.
