@@ -30,6 +30,14 @@ Nouveau : larmes sur les joues et flaque (`larmes.js`, mode d'emploi). Piège : 
 Voix Gaspard pas testée cette nuit : lancer son installation dès le début.
 
 ## Vidéos
+### 31/12/2026, 2e vidéo : « J'arrive dans cinq minutes » (réserve n° 3 du Dénicheur, histoire réécrite)
+- **Tentative de publication le 31/12/2026** vers 19 h 50. Ne pas relancer.
+- Fichier : videos/imagine_cinq_minutes.mp4, 26,9 s, -11,9 LUFS, crête -1,5 dB. Voix : Gaspard. Sources : imagine/episodes/03-cinq-minutes.
+- Texte : « Si tu dis, j'arrive dans cinq minutes… La plupart des gens font ça ! C'est une énorme erreur ! Premièrement, tes amis prennent racine ! Deuxièmement, les touristes les prennent en photo ! Troisièmement, les voitures volent ! Et là, mille ans plus tard, tu arrives. Désolé, il y avait des bouchons ! Attends, il manque Kévin ! J'arrive dans cinq minutes ! Envoie ça à ton Kévin ! » Dernière image : Kévin dans son bain, même cadre que la première, donc la vidéo boucle.
+- Pourquoi on y croit : tout le monde a un ami en retard, et le soir du réveillon encore plus. « Prendre racine » est montré pour de vrai.
+- **Amélioration : l'appel à l'action est DANS la chute.** Dans « La bise », le plan « Abonne-toi » (0:18) a fait partir la moitié des gens encore là : 17 % à 17 s, 8 % à 20 s. Ici, aucun plan d'appel : « Envoie ça à ton Kévin ! » est la dernière blague. **Chiffre visé : 14 % encore là à 20 s** (8 % pour « La bise »), et au moins 5 partages (0 pour « La bise »).
+- Gardé : le gag tôt (la neige tombe à 0:02,7), qui a donné 50 % à 3 s.
+- Décors neufs : salle de bain, parc, ville du futur. Pas encore vérifié : aucune oreille humaine sur le son.
 ### 31/12/2026 : « La bise de la bonne année » (réserve n° 4 du Dénicheur, adaptée au 31 décembre)
 - **Tentative de publication le 31/12/2026** vers 10 h 56 : acceptée par TikTok (Windsor : « Posted the video », sans numéro de vidéo). Ne pas relancer.
 - Fichier : videos/imagine_la_bise.mp4, 27,1 s, -12 LUFS, crête -0,7 dB. Voix : Gaspard. Sources : imagine/episodes/02-la-bise.
@@ -46,6 +54,7 @@ Voix Gaspard pas testée cette nuit : lancer son installation dès le début.
 - **La seule chose changée : le gag est à l'image dès la première image** (l'homme parle, on ne comprend rien), au lieu d'une mise en place. **Chiffre visé : temps moyen de 10 s** (les 3 vidéos d'avant : 6,7 à 8,4 s) et 12 % de vues en entier.
 
 ## Relevés
+**31/12/2026, 19 h 15** : 14 abonnés. « La bise » : 706 vues, 7,7 s de moyenne (27,1 s), 9,1 % en entier, 15 likes, 0 partage, 0 abonné gagné. **50 % encore là à 3 s : chiffre du Patron atteint** (provisoire, 9 h après la sortie). Courbe : 74 % à 1 s, 62 % à 2 s, 50 % à 3 s, 40 % à 5 s, 26 % à 10 s, 17 % à 17 s, 8 % à 20 s. Les 4 autres n'ont presque pas bougé : 1 821, 717, 744 et 715 vues.
 **31/12/2026, 10 h 14** : 13 abonnés. Aucune vidéo n'a 48 h, donc pas de verdict.
 | Vidéo | Durée | Vues | Temps moyen | Vu en entier | Likes | Partages | Abonnés gagnés |
 |---|---|---|---|---|---|---|---|

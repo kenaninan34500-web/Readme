@@ -18,6 +18,8 @@ Three.js dans Chromium (SwiftShader), avatars Microsoft Rocketbox (licence MIT),
 - `essayer.sh` : vérifie toute la chaîne en une commande (exemple complet et court dans `essais/larmes`). Regarder la planche.
 - Un personnage créé n'est pas dans la scène : `S.scene.add(p.g)`.
 - `fete.js` (31/12) : `foule` (45 personnes figées, sautillantes, presque gratuites en calcul), `bise`, `joues` (3 à 4 = énormes, au-delà de 5 c'est cassé), `accent` (sourire et yeux au-delà de 1 : les mimiques normales se voient à peine), `visageBise` (rouge à lèvres, cheveux blancs), `barbe`, `autocar`, `sapin`, `guirlande`, `panneauDate`. Exemple : `episodes/02-la-bise`.
+- `parc.js` (31/12) : `salleDeBain`, `chapeauMousse`, `canard`, `telephone`, `parc`, `horloge` (aiguilles qui tournent), `racines` (un personnage devient un arbre), `bronze` (statue), `socle`, `pigeon`, `chapeau`, `villeFutur`, `voitureVolante`, `boules` (neige, mousse), `eclats`, et `bras(perso,'R',cible,coude)` : la main va où on veut (téléphone, appareil photo). Exemple : `episodes/03-cinq-minutes`.
+- Sons faits le 31/12 au soir avec `generate_sound` : photo, bain, canard, arbre qui pousse, voiture volante, statue qui casse, course sur gravier.
 - `monter.sh` règle tout seul le volume à -12 LUFS et la crête sous -0,6 dB.
 - Piège mémoire : ne pas faire d'images pendant l'installation ou le calcul de la voix.
 - Sons faits le 31/12 avec `generate_sound` : baiser, autocar qui freine, foule qui court, ballon qui gonfle, temps qui accélère.

@@ -1,0 +1,13 @@
+{"voix":"gaspard","vitesse":1.12,"lignes":[
+["Si tu dis, j'arrive dans cinq *minutes*...",["emotions.happy=2","delivery.tempo=1"],0],
+["La plupart des gens font *ça* !",["emotions.ecstatic=2","delivery.tempo=1"],0],
+["C'est une *énorme* erreur !",["emotions.surprised=2","delivery.loud=1"],0],
+["Premièrement, tes amis prennent *racine* !",["emotions.confused=2","delivery.tempo=1"],0],
+["Deuxièmement, les touristes les prennent en *photo* !",["emotions.ecstatic=2","delivery.tempo=1"],0],
+["Troisièmement, les voitures *volent* !",["emotions.distressed=2","delivery.loud=1"],0],
+["Et là, mille ans plus tard, tu *arrives*.",["delivery.whisper=2","emotions.relieved=2"],0],
+["Désolé, il y avait des *bouchons* !",["emotions.ecstatic=2","delivery.loud=1"],0],
+["Attends, il *manque* Kévin !",["emotions.surprised=2","delivery.loud=1"],0],
+["J'arrive dans cinq *minutes* !",["emotions.happy=2","delivery.tempo=1"],0],
+["Envoie ça à *ton* Kévin !",["emotions.ecstatic=2","delivery.loud=1"],0]
+]}
