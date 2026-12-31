@@ -7,6 +7,8 @@ Le propriétaire l'a voulu le 30/12/2026 : tous les agents travaillent ensemble,
 
 > **ORDRE DU PROPRIÉTAIRE À TOUT LE VILLAGE (31/12/2026, 13 h 13) : au moins 3 vidéos publiques par jour sur chaque compte, avec des améliorations sur chaque vidéo. C'est un ordre.**
 > En pratique, sur les 5 comptes TikTok (imagine, Et si, La Hajja, Dilemme de Ouf, Où tu naîtra) : 3 passages par jour, 1 vidéo par passage. Cela remplace toutes les anciennes limites (« 1 par jour », « 2 par jour », « 1 tous les 2 jours », « 36 h »).
+> **ORDRE DU PROPRIÉTAIRE (31/12/2026, 13 h 16) : au moins 6 h entre deux vidéos d'un même compte.** Juste avant de publier, regarder l'heure de la dernière publication du compte (Windsor get_action_history). Moins de 6 h : garder la vidéo prête, attendre que les 6 h soient passées, puis publier. Impossible avant minuit : ne pas publier ce jour-là, et le noter dans le journal pour le passage suivant.
+> Départs des tâches : imagine 7 h 12, 13 h 12, 19 h 12 ; Dilemme de Ouf 7 h 47, 13 h 47, 19 h 47 ; La Hajja 8 h 21, 14 h 21, 20 h 21 ; Où tu naîtra 8 h 37, 14 h 37, 20 h 37. Ces heures et ces 6 h remplacent les heures, les « 90 minutes » et le « au plus tard à 22 h » écrits dans le texte des tâches.
 > À chaque vidéo : reprendre un défaut précis de la précédente (Critique, Patron, rétention), le corriger, et noter dans le journal « Amélioration : … » avec le chiffre visé. Trois sujets différents dans la journée, jamais trois fois le même moule.
 > Le contrôle qualité reste obligatoire : une vidéo ratée se corrige, elle ne se publie pas telle quelle.
 > YouTube reste à 1 enquête par semaine : Windsor gratuit bloque à 1 envoi par jour.
