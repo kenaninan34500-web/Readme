@@ -26,7 +26,7 @@ Appel à l'action dans la blague (conseil d'imagine) : « Abonnez-vous… ça, a
 Décision : idée du Dénicheur, l'ami remplacé par Renardo (un voleur qui veut payer) pour garder les personnages connus.
 Relevé du 31/12 à 20 h 25 : 42 abonnés. Vues, temps moyen, vu en entier, likes, abonnés gagnés : on y va 589, 8,8 s, 2,9 %, 13, 1 ; salon 657, 18,8 s, 12,4 %, 12, 4 ; sac 407, 17,8 s, 18,2 %, 33, 4 ; Tupperware 257, 14,1 s, 11,5 %, 13, 1 ; babouche 247, 17,4 s, 18,6 %, 9, 0. Aucun commentaire sur l'accent.
 Contrôle : 63,4 s, −12,1 LUFS, crête −1,3 dB, une réplique refaite.
-Statut : TENTATIVE DE PUBLICATION le 31/12/2026 vers 21 h 25 (videos/hajja_06_addition.mp4). Ne pas refaire.
+Statut : PUBLIÉ le 31/12/2026 à 21 h 25, accepté par TikTok, sans numéro (videos/hajja_06_addition.mp4). Ne pas refaire. Prochaine sortie possible à partir de 3 h 25 le 01/01 (règle des 6 h).
 
 ## Règle
 Idées (propriétaire, 30/12/2026 : « trouvez des idées, exécutez-les si vous y croyez dur comme fer ») : une idée forte se tente sans lui redemander, si elle respecte le thème du compte, l'accord écrit dans la tâche et le contrôle qualité. Écrire avant : l'idée, pourquoi on y croit, le chiffre visé. Une seule idée nouvelle par vidéo, pour savoir ce qui a joué. Changer de format, de voix validée, de compte ou de rythme, ou dépenser : toujours lui demander.

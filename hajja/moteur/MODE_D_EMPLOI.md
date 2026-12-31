@@ -25,6 +25,7 @@ Dans `episodes/`, chaque dossier contient : `tl.py` (texte, sous-titres, minutag
 - `02-babouche` : Renardo et la babouche, 63 s
 - `03-sac-des-sacs` : le hajj et la Hajja, 59 s
 - `05-on-y-va` : les au revoir sans fin, 63 s. **Le plus complet, à copier pour un nouvel épisode** : décor de l'entrée avec porte qui s'ouvre (`En`), voiture du hajj, neige, toiles d'araignée, confettis, tour de boîtes, bulles « BLA BLA », badge « ÉTAPE », bouton « S'ABONNER ». Le minutage vient de `mots.json` (mêmes noms de fichiers que dans `tl.py`)
+- `06-addition` : la bagarre pour payer, 63 s. Décor du restaurant (`decor.js` : table, caisse, toilettes, lanternes), ticket qui se déchire, billets, portefeuilles. Écrire les plans dans `plans.js`, puis `python3 gen.py` fabrique `scenes.js` à partir de l'épisode 5. `rch()` pose une main sur un point du décor, `fx.notab` laisse la table dans le flou
 
 ## Installer (une fois)
 
@@ -33,7 +34,7 @@ Il faut Node, Python et ffmpeg.
 ```
 cd hajja/moteur
 npm install
-npx playwright install chromium      # inutile si Playwright est déjà installé
+npx playwright install chromium      # inutile si Playwright est déjà installé ; dans ce cas, effacer node_modules/playwright* (mauvaise version sinon)
 pip install -r requirements.txt
 ```
 
