@@ -46,12 +46,15 @@ Voix Gaspard pas testée cette nuit : lancer son installation dès le début.
 | 7724822382816365857 (20 h 16) | 23,2 s | 712 | 7,1 s | 11,9 % | 13 | 2 | 0 |
 | 7724836169120288039 (21 h 09) | 26,2 s | 720 | 6,7 s | 7,6 % | 14 | 0 | 1 |
 
-## IDÉE DU DÉNICHEUR (2026-12-30)
-Détails dans VEILLE.md, relevé du 30/12. TikTok pas lu ce jour-là.
-**Idée du jour : « Si tu réponds oui sans avoir entendu la question… C'est une erreur ! »** Chaque « oui oui » aggrave tout, jusqu'à la fusée. Chute : la radio pose une question incompréhensible, silence, « … Oui ? », décollage. Ne jamais dévoiler la question.
+## IDÉE DU DÉNICHEUR (2026-12-31)
+Détails dans VEILLE.md, relevé du 31/12. TikTok pas lu directement.
+**Idée du jour : « Si tu dis “fais comme chez toi”… C'est une erreur ! »** À 0:03, le camion de déménagement de l'invité traverse ton mur, au milieu de ta phrase. Il met ton pyjama, sa tête est sur tes photos, ta mère l'appelle « mon chéri ». Chute : tu sonnes à ta propre porte, il ouvre : « Entre ! Fais comme chez toi. » La vidéo boucle.
+Chiffre visé par le Patron : 50 % encore là à 3 s.
 
 En réserve :
 1. « Si tu tiens la porte à quelqu'un qui est trop loin… C'est une erreur ! » Il court, puis une file arrive, tu restes portier 40 ans. Chute : à ta retraite, on te tient la porte… et tu es trop loin, tu dois courir.
-2. « Si tu réponds à un coucou qui n'était pas pour toi… C'est une erreur ! » Tu fais semblant de saluer plus loin, tu dois continuer à marcher, tu montes dans un bus. Chute : dans une autre ville, quelqu'un te fait coucou. Tu te retournes : cette fois, c'était pour toi.
+2. « Si tu réponds à un coucou qui n'était pas pour toi… C'est une erreur ! » Tu fais semblant de saluer plus loin, tu dois continuer à marcher, tu montes dans un bus. Chute : dans une autre ville, quelqu'un te fait coucou. Cette fois, c'était pour toi.
+3. « Si tu dis “j'arrive dans cinq minutes”… C'est une erreur ! » Tu es encore sous la douche. Tes amis attendent, leur barbe pousse, la ville change autour d'eux. Chute : tu arrives. Ils ont cent ans. « Désolé, y avait du monde. »
+4. Du 1er au 3 janvier seulement : « Si tu dis bonne année à tout le monde… C'est une erreur ! » Une bise, puis une file de 400 personnes, tes joues s'usent. Chute : enfin fini. C'est le 31 décembre.
 
-Demande à l'atelier : noter ici le sujet de chaque vidéo. La 7724794217628765479 (1 170 vues) mérite peut-être une suite, mais son sujet n'est écrit nulle part.
+Demande à l'atelier : noter ici le sujet de chaque vidéo. La 7724794217628765479 (1 821 vues, contre 713 à 744 pour les autres) mérite une suite, mais son sujet n'est écrit nulle part.

@@ -28,9 +28,11 @@ Détails : CRITIQUE.md.
 
 ## Vidéos
 
-## IDÉE DU DÉNICHEUR (2026-12-30)
-Détails dans VEILLE.md. Après l'épisode 4, qui passe en premier.
-**Idée du jour : « La Hajja a dit : on y va. C'était il y a trois heures. »** Les au revoir sans fin sur le pas de la porte. Chute : enfin en voiture, les lunettes du hajj sont restées à l'intérieur. « Entrez, le thé est prêt ! »
+## IDÉE DU DÉNICHEUR (2026-12-31)
+Détails dans VEILLE.md.
+**Idée du jour : « Lâche cette addition ! »** Première image : la table du restaurant bascule, le hajj et son vieil ami tirent sur le même ticket. Chute : la Hajja, calme : « J'ai payé avant d'entrer. » Le serveur : « Ah non, madame. C'est la maison qui offre. » Les trois se tournent vers lui, la babouche se lève. On rit de leur générosité, jamais de leur origine.
+Chiffre visé par le Patron : 55 % encore là à 5 s.
 
 En réserve :
-1. « Renardo a dit : j'ai pas faim. » Personne ne le croit, l'assiette se remplit toute seule. Chute : il finit tout, et la Hajja dit « tu vois, tu avais faim ».
+1. « La Hajja a dit : on y va. C'était il y a trois heures. » Les au revoir sans fin sur le pas de la porte. Chute : enfin en voiture, les lunettes du hajj sont restées à l'intérieur. « Entrez, le thé est prêt ! » Pour suivre l'ordre du Patron, ouvrir sur Renardo couvert de toiles d'araignée dans son manteau.
+2. « Renardo a dit : j'ai pas faim. » Personne ne le croit, l'assiette se remplit toute seule. Chute : il finit tout, et la Hajja dit « tu vois, tu avais faim ».

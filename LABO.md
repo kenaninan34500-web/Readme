@@ -149,8 +149,9 @@ Mots forts : quatre, Strasbourg, centaines, folle, pied, tombe, enfuis. « Tu »
 - **Gévaudan : 0 vue** (voir en haut).
 - Windsor : accessible.
 
-## IDÉE DU DÉNICHEUR (2026-12-30), pour « Où tu naîtra »
+## IDÉE DU DÉNICHEUR (2026-12-31), pour « Où tu naîtra »
 Détails dans VEILLE.md. Faits NON vérifiés, 2 sources à lire avant le script.
-**Idée du jour : « Où vas-tu naître cette fois ? » puis « Ta petite sœur a faim, et il reste un seul sac. »** France, janvier 1709, le Grand Hiver : le blé gèle, le dernier sac contient les graines du printemps. En dernier : « Tu manges les graines… ou tu les sèmes ? » La sœur et le sac sont inventés.
+**Idée du jour : « Où vas-tu naître cette fois ? », avec « TU NE VOIS PLUS TES PIEDS » en très gros sur le globe dès 0:00.** Londres, décembre 1952, le Grand Smog. Ton petit frère t'appelle au milieu de la rue, un bus approche. En dernier : « Tu lâches le mur… ou tu lui cries de ne plus bouger ? » Le frère est inventé.
+**À savoir :** @zilostory (français) ouvre aussi sur un globe et « Tu vas renaître… mais où ? » : 96 700 vues, 111 fois son habitude, 71 s (vidIQ, 31/12). Le format peut décoller, ce n'est pas une preuve. Ne pas reprendre son sujet, Pont-Saint-Esprit 1951.
 
-En réserve : rien de nouveau, Strasbourg 1518 et Tromelin 1761 sont déjà écrits plus haut.
+En réserve : Halifax 1917, Courrières 1906, Tromelin 1761 et France 1709 sont déjà écrits plus haut.
