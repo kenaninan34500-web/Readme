@@ -62,7 +62,7 @@ Verdict retenu : le plus mauvais des deux critères. De la plus ancienne à la p
 | Compte | Ordre | Avant | Exigé |
 |---|---|---|---|
 | imagine | de 0:03 à 0:10, le gag empire toutes les 2 s, jamais le visage seul | 26 % à 10 s | 35 % |
-| Et si | de 0:03 à 0:10, le danger monte toutes les 2 s, aucune phrase d'explication | 31 % à 10 s | 45 %, avec 200 vues |
+| Et si | FEUILLETON (choix du propriétaire) : même prisonnier, un supplice par épisode, fin coupée au pire moment | 0 à 1,2 abonné pour 1 000 vues | plus de 8, avec 200 vues |
 | La Hajja | la Hajja à l'image dès 0:00, elle dit le problème, pas de retour en arrière ni d'étapes | 24 % à 5 s | 50 % |
 | Dilemme de Ouf | PREMIÈRE SCÈNE = LA PLUS FOLLE, à 0:08 au plus tard (défaut répété) | 29 % à 10 s | 35 % |
 | Où tu naîtra | SOUS-TITRES DEUX FOIS PLUS GROS (défaut répété) | 41 % à 5 s | 45 % |
@@ -74,7 +74,7 @@ Rétention lue dans Windsor le 31/12 à 20 h 10, données vieilles d'environ 1 h
 Les gens regardent, personne ne s'abonne. Deux options, supplices historiques dans les deux cas :
 - **A. Le défi en direct** : une seule scène, une jauge, « tu tiens ou tu cèdes ? ». C'est la forme de « La pierre » et du « Rat ». Déjà lancée, résultat pas encore prouvé.
 - **B. Le feuilleton** : le même prisonnier d'une vidéo à l'autre, un supplice par épisode, fin coupée au pire moment. Hypothèse : il faut s'abonner pour voir la suite. Jamais testé chez nous.
-Mon choix : B, parce que le chiffre qui échoue est celui des abonnés. En attente de sa réponse. Ne rien changer avant.
+**RÉPONSE DU PROPRIÉTAIRE, 31/12/2026 à 22 h 11 : B, le feuilleton.** Ordre écrit dans VEILLE.md. Compter les échecs à partir de zéro sur le nouveau format.
 
 ## YouTube, ORDRE DU PATRON (2026-12-31)
 Barings : toujours 0 vue affichée, 33 h après sa mise en public. 8 vidéos, 52 vues. 0 abonné gagné aujourd'hui.
