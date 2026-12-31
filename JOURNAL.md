@@ -10,6 +10,7 @@
 | 4 | 2026-12-29 21:18, compte « Où tu naîtra » (_000YLvrPRLKbpDMUiGo_21vcKHpClIT9qsV, choisi par le propriétaire) ; Windsor confirme, sans numéro de vidéo | Gévaudan 1765, la Bête | 42 s | Tu nais dans le Gévaudan, en 1765… (absente de la version en ligne) | 0 (à 13 h) | non lisible | 0 % | 0 |
 | 5 | 2026-12-30 17h58, compte « Où tu naîtra » ; Windsor confirme, sans numéro de vidéo | Strasbourg 1518, la danse sans fin | 29 s | Ta sœur danse depuis quatre jours… | 506 (à 18 h) | 7,0 s | 4 % | 2 |
 | 6 | 2026-12-31 15h12, compte « Où tu naîtra » ; Windsor confirme, sans numéro de vidéo | Londres 1952, le smog et le petit frère | 26 s | Londres, décembre 1952. Tu ne vois plus tes pieds… | à lire | à lire | à lire | à lire |
+| 7 | 2026-12-31, tentative de publication à 21h06, compte « Où tu naîtra » | Tromelin 1761, l'île des oubliés | 29 s | Une seule place sur le radeau… | à lire | à lire | à lire | à lire |
 
 ## Leçons
 - Provisoire (29/12, 15 min après publication, 61 vues) : 5,4 s regardées en moyenne sur 34 s. Les départs semblent arriver juste après le globe (fini à 4,6 s). À tester dans l'épisode 2 : globe raccourci et moment fort dès les premières secondes. À confirmer avec les chiffres complets.
@@ -82,6 +83,15 @@
 - Contrôle : 95 % de concordance, -12,0 LUFS, crête -1,3 dB, 3,4 bruitages par seconde, aucun trou. Relu par l'agent seul, sans directeur ni Gemini (consigne d'économie du 30/12).
 - Règle des 6 h du propriétaire : pas de nouvelle sortie sur ce compte avant 21 h 13 le 31/12. Le passage de 17 h 37 peut préparer Tromelin, celui de 20 h 37 le publie après 21 h 13.
 
+**31/12/2026, 21h06 (passage de 20 h 37). « Où tu naîtra » : 5 abonnés. @dilemme.de.ouf : 3 abonnés.** Aucun arrêt atteint.
+- Provisoire, moins de 48 h : Londres 474 vues, 8,6 s, vu en entier 10 %, 21 likes, 1 commentaire, 4 abonnés ; Strasbourg 510 vues, 6,9 s, vu en entier 4 %, 44 likes, 2 abonnés. Pas de verdict, pas de nouvelle leçon.
+- **Amélioration (épisode 7) : sous-titres presque deux fois plus gros (corps 150 au lieu de 80, un peu moins sur les mots longs), dans la grosse police du globe, avec contour épais, du lieu jusqu'à la fin.** Pourquoi : ordre du Patron, défaut signalé 2 fois par Le Critique. **Chiffre visé : 45 % encore là à 5 s (Londres : 41 %), avec au moins 600 vues.** Le sujet change aussi : un bon chiffre sera un signe, pas une preuve.
+- Pendant le globe, pas de sous-titres : la menace « LE BATEAU PART SANS TOI » est déjà écrite en très gros.
+- Texte retouché : « Là, tes amis poussent un radeau » (mieux compris à l'écoute), appel « Donne ton choix en commentaire ! » avant le dilemme, qui finit la vidéo.
+- Faits relus le 31/12 dans les 2 dossiers Inrap et TAAF : 80 personnes laissées, promesse de retour, 500 km de toute autre terre, 18 partis en radeau vers 1763, aucun arbre. Le sort du radeau n'est pas montré.
+- Contrôle : 96 % de concordance (nombres comparés en chiffres), -11,8 LUFS, crête -1,2 dB, 3,5 bruitages par seconde, aucun trou. Relu par l'agent seul (consigne d'économie du 30/12).
+- Règle des 6 h respectée : Londres est sortie à 15 h 12. Avec elle, 2 vidéos seulement aujourd'hui sur ce compte, pas 3.
+
 ## Idées suivantes
 - Voir LABO.md : scripts prêts et idées en réserve
 - Versailles, côté domestiques
@@ -96,6 +106,7 @@
 | 4 (conseillé) | Danger dit 1 s plus tôt, juste après la question ; globe arrêté à 1,2 s, lieu écrit | 60 % encore là à 2 s et 50 % à 3 s (épisode 2 : 53 % et 48 %) | à lire |
 | 4 (en plus, demande du propriétaire) | Bruitages et dynamisme au maximum : 3,5 sons par seconde au lieu de 2,4, image qui pulse, recadrages | Temps moyen au-dessus de 45 % de la vidéo. Deux changements à la fois : on ne saura pas lequel a joué | à lire |
 | 5 (conseillé) | La menace est dite pendant que le globe tourne, à la place de 2 s de blanc | 45 % encore là à 5 s (Paris : 39 %), avec au moins 600 vues | à lire |
+| 7 (Tromelin 1761, fait) | Sous-titres presque deux fois plus gros, police du globe (ordre du Patron) | 45 % encore là à 5 s (Londres : 41 %), avec au moins 600 vues | à lire |
 | 6 (Londres 1952, fait) | La menace est écrite en très gros sur le globe dès 0:00 (ordre du Patron) | 45 % encore là à 5 s (Strasbourg : 36 %) et 70 % à 1 s (63 %), avec au moins 600 vues | à lire |
 
 ## Verdicts

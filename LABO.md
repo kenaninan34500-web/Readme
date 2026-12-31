@@ -64,6 +64,7 @@ Mots forts : pieds, Londres, lâche, personne, crie, roues, bouge. « Tu » est 
 ## 3 SCRIPTS D'AVANCE (réécrits le 31/12 après l'avis du spectateur, pas renotés)
 
 ### 1. Tromelin, 1761 : l'île des oubliés (jamais traité, ton digne)
+Statut : UTILISÉ le 31/12/2026 (épisode 7, `episodes/07-tromelin`). Prochain : Courrières, plus bas.
 Sur le globe : **LE BATEAU PART SANS TOI**
 > Où vas-tu naître, cette fois ? Le bateau part sans toi ! Sur un îlot, en plein océan Indien ! Vous êtes quatre-vingts, arrachés à Madagascar pour être vendus. Les marins ont promis de revenir. Mais l'horizon reste vide, jour après jour. Tes amis poussent un radeau vers les vagues ! La terre est à cinq cents kilomètres. Il reste une seule place, et ils partent maintenant. Réponds en commentaire : tu montes… ou tu attends le bateau promis ?
 
