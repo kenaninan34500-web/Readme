@@ -8,7 +8,7 @@
 | 2 | 2026-12-29 09:24 (publiée à la demande du propriétaire, compte comme l'épisode du 29/12) | Paris 1348, la peste et les planètes | 29 s | Tu nais à Paris en 1348… | 645 (à 5 h 30, plafonne) | 9,3 s | 20 % | 0 |
 | 3 | 2026-12-29 15:01 (demande du propriétaire, 2e épisode du jour) | Pirates, vers 1720 | 24 s | Tu nais aux Caraïbes… | 183 (à 4 h 30) | 5,9 s | 12 % | 1 |
 | 4 | 2026-12-29 21:18, compte « Où tu naîtra » (_000YLvrPRLKbpDMUiGo_21vcKHpClIT9qsV, choisi par le propriétaire) ; Windsor confirme, sans numéro de vidéo | Gévaudan 1765, la Bête | 42 s | Tu nais dans le Gévaudan, en 1765… (absente de la version en ligne) | 0 (à 13 h) | non lisible | 0 % | 0 |
-| 5 | 2026-12-30 17h58, compte « Où tu naîtra » ; Windsor confirme, sans numéro de vidéo | Strasbourg 1518, la danse sans fin | 29 s | Ta sœur danse depuis quatre jours… | à lire | à lire | à lire | à lire |
+| 5 | 2026-12-30 17h58, compte « Où tu naîtra » ; Windsor confirme, sans numéro de vidéo | Strasbourg 1518, la danse sans fin | 29 s | Ta sœur danse depuis quatre jours… | 506 (à 18 h) | 7,0 s | 4 % | 2 |
 
 ## Leçons
 - Provisoire (29/12, 15 min après publication, 61 vues) : 5,4 s regardées en moyenne sur 34 s. Les départs semblent arriver juste après le globe (fini à 4,6 s). À tester dans l'épisode 2 : globe raccourci et moment fort dès les premières secondes. À confirmer avec les chiffres complets.
@@ -67,6 +67,12 @@
 
 - 30/12/2026, soir, dit par le propriétaire : l'épisode 5 (Strasbourg) a démarré. Il a supprimé lui-même l'épisode 4 (Gévaudan), sans doute un bug. Ne pas le remettre en ligne, ne plus le signaler, pas de verdict.
 
+**31/12/2026, 11 h 50 (labo). « Où tu naîtra » : 2 abonnés, 1 vidéo. @dilemme.de.ouf : 3 abonnés.**
+- Épisode 5, provisoire (18 h) : 506 vues, 3 de plus que la veille à 21 h 15 ; 7,0 s regardées (24 %), vu en entier 4 %, 43 likes, 1 partage, 0 commentaire, 2 abonnés ; 91 % « Pour toi », 9 % profil.
+- Encore là à 1 / 2 / 3 / 5 / 9 / 15 s / fin : 63 / 48 / 44 / 36 / 22 / 13 / 3 %. Pari de 45 % à 5 s mal parti. À 5 s, à peu près comme Paris (39 %), mieux que Pompéi (27 %) et Pirates (25 %). La fin est la moins vue des quatre.
+- Les vues n'avancent presque plus. Ce n'est un plafond qu'après 48 h : à relire le 01/01 à 17 h 58.
+- **Aucune nouvelle leçon.** Une seule vidéo, moins de 48 h. Le début perd le plus de monde, c'est mesuré ; la cause ne l'est pas.
+
 ## Idées suivantes
 - Voir LABO.md : scripts prêts et idées en réserve
 - Versailles, côté domestiques
@@ -81,13 +87,15 @@
 | 4 (conseillé) | Danger dit 1 s plus tôt, juste après la question ; globe arrêté à 1,2 s, lieu écrit | 60 % encore là à 2 s et 50 % à 3 s (épisode 2 : 53 % et 48 %) | à lire |
 | 4 (en plus, demande du propriétaire) | Bruitages et dynamisme au maximum : 3,5 sons par seconde au lieu de 2,4, image qui pulse, recadrages | Temps moyen au-dessus de 45 % de la vidéo. Deux changements à la fois : on ne saura pas lequel a joué | à lire |
 | 5 (conseillé) | La menace est dite pendant que le globe tourne, à la place de 2 s de blanc | 45 % encore là à 5 s (Paris : 39 %), avec au moins 600 vues | à lire |
+| 6 (conseillé, Londres 1952) | La menace est écrite en très gros sur le globe dès 0:00 (ordre du Patron) | 45 % encore là à 5 s (Strasbourg : 36 %) et 70 % à 1 s (63 %), avec au moins 600 vues | à lire |
 
 ## Verdicts
 | Épisode | Verdict | Pourquoi |
 |---|---|---|
-| 1 | en attente (48 h le 30/12 à 23 h 49) ; vidéo plus publique au 30/12 | premier signe : intro trop lente |
-| 2 | en attente (48 h le 31/12 à 9 h 24) ; vidéo plus publique au 30/12 | |
-| 4 | en attente (48 h le 31/12 à 22 h 50) | 0 vue : pas assez de données |
+| 1 | pas de verdict possible | vidéo retirée avant 48 h par le propriétaire |
+| 2 | pas de verdict possible | vidéo retirée avant 48 h par le propriétaire |
+| 4 | pas de verdict | supprimée par le propriétaire |
+| 5 | en attente (48 h le 01/01 à 17 h 58) | premier signe : 24 % regardés, faible |
 
 ## Notes du directeur
 | Épisode | Accroche | Clarté | Dessin | Rythme | Fin | Décision | Avait-il raison (48 h) ? |
