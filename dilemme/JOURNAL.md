@@ -29,8 +29,16 @@ Piège : appeler `anime` APRÈS `jouer`, `tete` et `mimique`. En plan large, les
 Testé sur 3 visages en gros plan, pas encore dans un dilemme complet. Rendu estimé : 18 min pour 65 s.
 
 ## Vidéos
-### En réserve, NON publiée : « Ta tête gonfle à chaque mensonge, ou tu rétrécis à chaque vérité ? »
-Signalée le 30/12/2026 par le message de lancement de la tâche, lu après la publication du jour. Pas ouverte ni contrôlée ici. D'après ce message : 67,57 s, déjà fabriquée, en morceaux v00.mp4 à v10.mp4 et son.mp4 dans la page privée d98de185-86cc-4ea5-8323-8de5af571f6b (lecture : read_file de claude-artifacts). À vérifier avant de fabriquer une autre vidéo : 1 vidéo par jour au maximum, contrôle qualité complet.
+### 31/12/2026 : « Ta tête gonfle à chaque mensonge, ou tu rétrécis à chaque vérité ? » (2e vidéo « Tu préfères »)
+- **Tentative de publication le 31/12/2026 à 13 h 57** (heure de Paris). Ne pas relancer.
+- Fichier : videos/dilemme_mensonge_ou_verite.mp4, 64,9 s, -12 LUFS, crête -2,1 dB. C'est la vidéo de réserve (page d98de185), contrôlée puis remontée : dilemme/episodes/02-mensonge-verite/remonter.py. Voix : la même que « Rire ou pleurer » (ressemblance mesurée 0,97), 186 Hz.
+- **Amélioration : le choix B arrive à 0:13,6** (0:28 dans la réserve, 0:25 dans la vidéo précédente ; ordre du Patron : 0:14). Montage en ping-pong : mensonge au bureau, vérité au pote, mensonge à l'entretien, vérité au patron, mensonge puis vérité à belle-maman. Phrase d'explication « ça ne revient jamais en arrière » coupée. Grosse pastille A ou B et tintement à chaque changement. **Chiffre visé : 35 % encore là à 10 s** (24 % avant), 15 s de temps moyen. Pas de verdict avant le 02/01/2027.
+- Limite connue : « Dis-le en commentaire » est encore dit tel quel. Varier les mots dans la prochaine.
+- Déjà utilisés : héros au pull rouge, collègue au bureau, entretien d'embauche, patron, gratin de belle-maman, coupe rose, terrasse la nuit, écran coupé A/B.
+- **Réserve vide maintenant.** Prochaine : « Ton téléphone sonne. C'est toi, dans dix ans. » (idée du Dénicheur), à fabriquer en entier.
+
+### Relevé du 31/12/2026, 13 h 52
+3 abonnés. « Rire ou pleurer » : 837 vues, 12,13 s de temps moyen, 1,9 % vue en entier, 1 abonné gagné, 62 j'aime, 1 commentaire. Moins de 48 h : pas de verdict.
 
 ### 30/12/2026 : « Rire du pire ou pleurer du meilleur » (1re vidéo « Tu préfères »)
 - **Tentative de publication le 30/12/2026 à 16 h 01** (heure de Paris). Acceptée par TikTok à 16 h 07 (Windsor : « Posted the video », sans numéro). Ne pas relancer.
