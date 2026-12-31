@@ -31,7 +31,7 @@ Testé sur 3 visages en gros plan, pas encore dans un dilemme complet. Rendu est
 
 ## Vidéos
 ### 31/12/2026, soir : « Tu préfères décrocher ou laisser sonner ? » (3e vidéo « Tu préfères »)
-- **Tentative de publication le 31/12/2026 à 21 h 21** (heure de Paris). Ne pas relancer.
+- **Tentative de publication le 31/12/2026 à 21 h 21** (heure de Paris). Acceptée par TikTok vers 21 h 22 (Windsor : « Posted the video », sans numéro). Ne pas relancer. Suivante au plus tôt 6 h après.
 - Fichier : videos/dilemme_decrocher_ou_sonner.mp4, 62,5 s, -11,9 LUFS, crête -2 dB. Voix homme_B. Sources : dilemme/episodes/03-decrocher-sonner.
 - Idée du Dénicheur : ton toi de 2036 t'appelle, coincé dans un téléphone géant, avec une coupe affreuse. A : il annonce le pire jour de ta vie (le 12 mars), puis ça coupe ; tu te barricades. B : tu laisses sonner, tu finis avec la même coupe. Piège : le 12 mars, l'amour de ta vie frappait à la porte.
 - **Amélioration : la question dure 2,1 s (5 s avant) et la première scène est la plus folle** (avis du Critique, défauts 1 et 2). Option B à 0:13,1. **Chiffre visé : 35 % encore là à 10 s** (29 % avant) et 60 % à 2 s (50 % avant). Pas de verdict avant le 02/01/2027.
