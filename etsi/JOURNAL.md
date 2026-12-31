@@ -1,0 +1,5 @@
+# Journal « Et si »
+
+**Ordre du propriétaire (31/12/2026, 13 h 22) :** 3 vidéos par jour, au moins 6 h entre deux publications, une amélioration à chaque vidéo. Le 31/12 : 18 h 35. À partir du 1er janvier : vers 7 h, 13 h 15 et 19 h 30.
+
+- 31/12, 11 h 49, « La pierre du silence », publiée. Amélioration : une seule scène vécue en direct au lieu d'un cours d'histoire, jauge « Ton souffle », sous-titres 37 % plus gros. Chiffre visé : 45 % encore là à 10 s.
