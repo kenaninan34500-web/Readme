@@ -30,6 +30,19 @@ Piège : appeler `anime` APRÈS `jouer`, `tete` et `mimique`. En plan large, les
 Testé sur 3 visages en gros plan, pas encore dans un dilemme complet. Rendu estimé : 18 min pour 65 s.
 
 ## Vidéos
+### 31/12/2026, soir : « Tu préfères décrocher ou laisser sonner ? » (3e vidéo « Tu préfères »)
+- **Tentative de publication le 31/12/2026 à 21 h 21** (heure de Paris). Ne pas relancer.
+- Fichier : videos/dilemme_decrocher_ou_sonner.mp4, 62,5 s, -11,9 LUFS, crête -2 dB. Voix homme_B. Sources : dilemme/episodes/03-decrocher-sonner.
+- Idée du Dénicheur : ton toi de 2036 t'appelle, coincé dans un téléphone géant, avec une coupe affreuse. A : il annonce le pire jour de ta vie (le 12 mars), puis ça coupe ; tu te barricades. B : tu laisses sonner, tu finis avec la même coupe. Piège : le 12 mars, l'amour de ta vie frappait à la porte.
+- **Amélioration : la question dure 2,1 s (5 s avant) et la première scène est la plus folle** (avis du Critique, défauts 1 et 2). Option B à 0:13,1. **Chiffre visé : 35 % encore là à 10 s** (29 % avant) et 60 % à 2 s (50 % avant). Pas de verdict avant le 02/01/2027.
+- Appel à commenter changé : « Écris A ou B, et défends ton choix ! »
+- Limites connues : visages encore un peu raides ; ils ne sifflent et ne mâchent qu'à peine.
+- Déjà utilisés : héros au polo rayé, salon la nuit, coiffeur, casque d'astronaute, papier bulle, piano, porte barricadée.
+- **Réserve vide.** Prochaine : idées « deux portes » ou « ils ont entendu ta pensée » du Dénicheur.
+
+### Relevé du 31/12/2026, 19 h 52
+3 abonnés. « Rire ou pleurer » : 838 vues, 12,0 s, 1,9 % vue en entier, 1 abonné. « Mensonge ou vérité » : 220 vues, 12,4 s, 2,6 % vue en entier, 0 abonné, 10 j'aime. Moins de 48 h : pas de verdict.
+
 ### 31/12/2026 : « Ta tête gonfle à chaque mensonge, ou tu rétrécis à chaque vérité ? » (2e vidéo « Tu préfères »)
 - **Tentative de publication le 31/12/2026 à 13 h 57** (heure de Paris). Acceptée par TikTok à 13 h 58 (Windsor : « Posted the video », sans numéro). Ne pas relancer. Règle des 6 h : la suivante au plus tôt 6 h après.
 - Fichier : videos/dilemme_mensonge_ou_verite.mp4, 64,9 s, -12 LUFS, crête -2,1 dB. C'est la vidéo de réserve (page d98de185), contrôlée puis remontée : dilemme/episodes/02-mensonge-verite/remonter.py. Voix : la même que « Rire ou pleurer » (ressemblance mesurée 0,97), 186 Hz.

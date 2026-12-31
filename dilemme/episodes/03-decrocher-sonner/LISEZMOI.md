@@ -1,0 +1,6 @@
+# « Décrocher ou laisser sonner » (31/12/2026)
+- Avatars : Male_Adult_01 (héros et son double de 2036), Male_Adult_13 (coiffeur), 14, 07, Female_Adult_05 (l'amour), 02, 07, Business_Male_03, Business_Female_04. Animations en plus : f_knock_door, m_walk_cool_01, m_walk_neutral_01, f_walk_neutral_01, f_run_fast_01 (dossier motextr_xy).
+- Rendu en 2 processus sur des décors différents : `node rendu.mjs 0` et `node rendu.mjs 5,4,1,2,3`. Un seul rendu n'utilise qu'un cœur sur deux : presque 2 fois plus rapide, mémoire 3,5 Go.
+- Piège : les marches et courses avancent toutes seules puis sautent en arrière à chaque boucle. Le correctif (`_sp`) est au début de scenes.js.
+- Réutilisable : téléphone géant (`ui`), perruque frisée (`coupe`), papier bulle (`emb`), piano qui tombe, porte vue des deux côtés, spaghettis sur la visière.
+- Sons Soundza : musique, whoosh, choc, boing, wahwah, scratch (voir dilemme/moteur), vibre cmukd1dpk53mqqfsannznslze. Faits avec leur IA, liens https://soundza.com/g/ + piano cmybx85tu000g02s88vbpjp5k, ring cmybx8sv5001702s8cjsayn8o, tondeuse cmybx90nw001l02s808nel17k, bulles cmybx93gd001z02s8jqibbjt2, siffle cmybx969v002902s83zo35jzu, marteau cmybx98ww002m02s8xfibhl2r, cri cmybx9bfz003202s812xx6wf1, toc cmybx9e1q003g02s81drd08bo.

@@ -1,0 +1,6 @@
+// node planche.mjs sortie.jpg i|t... : « 3 » = 4 images de la phrase 3 ; « t12.5 » = temps exact. ECH=echelle
+import {ouvrir} from '../../../imagine/moteur/nav.mjs';import fs from 'fs';import {execFileSync} from 'child_process';
+const [out,...A]=process.argv.slice(2);const ep=process.env.HOME+'/d/ep',tl=JSON.parse(fs.readFileSync(ep+'/tl.json')),L=tl.L;const T=[];const K=(process.env.K||'.02,.35,.68,1').split(',').map(Number);for(const a of A){if(a[0]=='t')T.push(+a.slice(1));else{const i=+a,s=L[i].s-.05,e=(L[i+1]?.s??tl.dur)-.12;for(const k of K)T.push(s+(e-s)*k)}}
+const DEC=JSON.parse(fs.readFileSync(ep+'/scenes.js','utf8').match(/DEC=(\[[^\]]*\])/)[1]);const dec=t=>{let i=0;while(i<L.length-1&&t>=L[i+1].s-.08)i++;return DEC[i]};const d=fs.mkdtempSync('/tmp/im');
+for(const p of [...new Set(T.map(dec))]){const {p:pg,fin}=await ouvrir(ep,'scenes.js&p='+p);for(const [k,t] of T.entries())if(dec(t)==p){const a=Date.now();fs.writeFileSync(`${d}/${String(k).padStart(3,0)}.jpg`,Buffer.from(await pg.evaluate(t=>window.image(t),t),'base64'));if(k%4==1)console.log(p,t.toFixed(2),Date.now()-a,'ms')}await fin()}
+execFileSync('montage',[...fs.readdirSync(d).sort().map(f=>d+'/'+f),'-resize',process.env.R||'330x','-geometry','+3+3','-tile',(process.env.C||8)+'x',out]);
