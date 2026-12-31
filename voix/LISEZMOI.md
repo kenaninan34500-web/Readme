@@ -41,7 +41,12 @@ Pour TOUS les comptes, avant de fabriquer la voix, écrire une ligne de jeu par 
 
 Avec Gaspard : mettre le mot appuyé entre étoiles dans le texte, « Mais c'est une *énorme* erreur ! ». Test du 30/12 : effet net sur « énorme » (la voix monte de 146 à 213 Hz), pas d'effet net sur « toutes » ; si l'appui ne s'entend pas dans les mesures, changer de mot ou le placer en fin de phrase. Avec les autres voix : isoler le mot fort dans une phrase courte, avec point d'exclamation, et jouer sur les pauses et le volume au montage.
 
-## La Hajja et le hajj (connecteur Soundza, outil generate_speech, language "fr", modèle gemini)
+## La Hajja et le hajj : méthode en service depuis le 31/12/2026 (remplace Soundza)
+`bash voix/lahajj/voix_hajj.sh lignes.json sortie` : gratuit, sans connecteur, accent à partir de deux voix inventées, contrôle automatique dans `sortie/controle.json`. Testé le 31/12 : 11 répliques sur 11 bonnes au premier essai, environ 35 s par réplique après installation.
+Piège mesuré : la mémoire monte à chaque réplique, et le système coupe le script vers la 4e. Le lancer par paquets de 2 répliques, sans rien d'autre en même temps.
+Narrateur `homme_A` : une ligne sur deux environ sort au-dessus de 220 Hz. Changer de graine (`torch.manual_seed`) jusqu'à moins de 220 Hz, et ne jamais lancer deux modèles de voix ensemble.
+
+## Ancienne méthode, gardée pour mémoire : La Hajja et le hajj (connecteur Soundza, outil generate_speech, language "fr", modèle gemini)
 Sons attendus : `lahajj/hajja_validee.mp3` et `lahajj/hajj_validee.mp3`. Garder ces descriptions mot pour mot, et changer seulement la dernière phrase (le jeu de la réplique) :
 - Hajja : "Elderly Algerian grandmother, about 72, speaking French with a natural authentic Maghrebi accent and rolled r. Warm, raspy, mischievous. Slow and menacing at first, shouts the three, bursts out laughing, then very tender."
 - Hajj : "Elderly Algerian grandfather, about 72, speaking French with a natural authentic Maghrebi accent and rolled r. Deep, slightly broken voice. Tender, then panicked and guilty, then sighing in despair. Funny but real."

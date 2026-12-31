@@ -10,6 +10,14 @@
 ## Épisode 4 « Le salon des invités » : ENVOYÉ, ne pas refaire
 Envoyé à TikTok le 30/12/2026 à 15 h 16 (accepté dans l'historique Windsor). Ne pas le fabriquer ni le publier une deuxième fois.
 
+## Épisode 5 « Allez, on y va ! » : 31/12/2026, passage de 14 h 21
+Histoire : la Hajja dit « on y va », et trois heures après Renardo est couvert de toiles d'araignée. Étapes 1 à 4, il danse, DING DONG, elle a « oublié » ses lunettes (sur son nez), le thé, trois sucres. La fin ramène à la première image.
+**Amélioration : la catastrophe est à l'image dès 0:00** (ordre du Patron, Critique : le problème arrivait à 0:16). Chiffre visé : 55 % encore là à 5 s (44 % avant).
+Appel à l'action : « Abonne-toi vite ! Elle vient encore de dire : on y va ! », dit et écrit, à la fin.
+Décision : idée en réserve du Dénicheur prise avant « Lâche cette addition ! », car elle utilise les personnages et décors déjà prêts. L'addition reste libre pour un prochain passage.
+Relevé du 31/12 vers 14 h 25 : 41 abonnés (38 hier). Vues, temps moyen, vu en entier, likes, abonnés gagnés : salon 650, 18,8 s, 12,4 %, 12, 4 ; sac des sacs 392, 18,2 s, 18,9 %, 32, 4 ; Tupperware 251, 14,2 s, 11,7 %, 13, 1 ; babouche 245, 17,3 s, 18,7 %, 9, 0. Un seul commentaire (des rires), aucun sur l'accent. Le salon et le sac ont moins de 48 h ou à peine : pas de verdict.
+Statut : tentative de publication le 31/12/2026 vers 15 h 20 (videos/hajja_05_on_y_va.mp4, 63 s, −12,0 LUFS, crête −1,5 dB).
+
 ## Règle
 Idées (propriétaire, 30/12/2026 : « trouvez des idées, exécutez-les si vous y croyez dur comme fer ») : une idée forte se tente sans lui redemander, si elle respecte le thème du compte, l'accord écrit dans la tâche et le contrôle qualité. Écrire avant : l'idée, pourquoi on y croit, le chiffre visé. Une seule idée nouvelle par vidéo, pour savoir ce qui a joué. Changer de format, de voix validée, de compte ou de rythme, ou dépenser : toujours lui demander.
 

@@ -24,6 +24,7 @@ Dans `episodes/`, chaque dossier contient : `tl.py` (texte, sous-titres, minutag
 - `01-tupperware` : aliens et couscous, 78 s
 - `02-babouche` : Renardo et la babouche, 63 s
 - `03-sac-des-sacs` : le hajj et la Hajja, 59 s
+- `05-on-y-va` : les au revoir sans fin, 63 s. **Le plus complet, à copier pour un nouvel épisode** : décor de l'entrée avec porte qui s'ouvre (`En`), voiture du hajj, neige, toiles d'araignée, confettis, tour de boîtes, bulles « BLA BLA », badge « ÉTAPE », bouton « S'ABONNER ». Le minutage vient de `mots.json` (mêmes noms de fichiers que dans `tl.py`)
 
 ## Installer (une fois)
 
