@@ -19,6 +19,15 @@ Décision : idée en réserve du Dénicheur prise avant « Lâche cette addition
 Relevé du 31/12 vers 14 h 25 : 41 abonnés (38 hier). Vues, temps moyen, vu en entier, likes, abonnés gagnés : salon 650, 18,8 s, 12,4 %, 12, 4 ; sac des sacs 392, 18,2 s, 18,9 %, 32, 4 ; Tupperware 251, 14,2 s, 11,7 %, 13, 1 ; babouche 245, 17,3 s, 18,7 %, 9, 0. Un seul commentaire (des rires), aucun sur l'accent. Le salon et le sac ont moins de 48 h ou à peine : pas de verdict.
 Statut : PUBLIÉ le 31/12/2026 à 15 h 15, accepté par TikTok, sans numéro (videos/hajja_05_on_y_va.mp4, 63 s, −12,0 LUFS, crête −1,5 dB). Ne pas refaire. Prochaine sortie possible 6 h plus tard (ordre du 31/12, 13 h 16).
 
+## Épisode 6 « Personne ne touche à cette addition ! » : 31/12/2026, passage de 20 h 21
+Histoire : au restaurant, le hajj et Renardo se battent pour payer (billet dans la poche, dans la casquette, faux départ aux toilettes, chantage). L'addition se déchire. Renardo sort son portefeuille : c'est celui du hajj. La Hajja : « J'ai payé avant d'entrer. » Avec le portefeuille du renard. Un nouveau ticket tombe, la fin ramène à la première phrase.
+**Amélioration : la Hajja est à l'image dès 0:00 et dit le problème tout de suite, sans retour en arrière ni étapes** (ordre du Patron, défaut 1 du Critique). Chiffre visé : 50 % encore là à 5 s (24 % avant).
+Appel à l'action dans la blague (conseil d'imagine) : « Abonnez-vous… ça, au moins, c'est gratuit ! », dit par Renardo ruiné.
+Décision : idée du Dénicheur, l'ami remplacé par Renardo (un voleur qui veut payer) pour garder les personnages connus.
+Relevé du 31/12 à 20 h 25 : 42 abonnés. Vues, temps moyen, vu en entier, likes, abonnés gagnés : on y va 589, 8,8 s, 2,9 %, 13, 1 ; salon 657, 18,8 s, 12,4 %, 12, 4 ; sac 407, 17,8 s, 18,2 %, 33, 4 ; Tupperware 257, 14,1 s, 11,5 %, 13, 1 ; babouche 247, 17,4 s, 18,6 %, 9, 0. Aucun commentaire sur l'accent.
+Contrôle : 63,4 s, −12,1 LUFS, crête −1,3 dB, une réplique refaite.
+Statut : TENTATIVE DE PUBLICATION le 31/12/2026 vers 21 h 25 (videos/hajja_06_addition.mp4). Ne pas refaire.
+
 ## Règle
 Idées (propriétaire, 30/12/2026 : « trouvez des idées, exécutez-les si vous y croyez dur comme fer ») : une idée forte se tente sans lui redemander, si elle respecte le thème du compte, l'accord écrit dans la tâche et le contrôle qualité. Écrire avant : l'idée, pourquoi on y croit, le chiffre visé. Une seule idée nouvelle par vidéo, pour savoir ce qui a joué. Changer de format, de voix validée, de compte ou de rythme, ou dépenser : toujours lui demander.
 
