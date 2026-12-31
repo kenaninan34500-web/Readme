@@ -1,6 +1,6 @@
 # Le Patron
 
-**Dernier passage : 31/12/2026, 20 h 15 (heure de Paris).** Deuxième passage.
+**Dernier passage : 31/12/2026, 20 h 10 (heure de Paris).** Deuxième passage.
 
 ## Tableau des résultats
 | Date | Compte | Abonnés | Gagnés depuis hier | Reste jusqu'à 10 000 | Vues gagnées | Dernière vidéo jugée (plus de 48 h) | Verdict |
@@ -83,7 +83,7 @@ Barings : toujours 0 vue affichée, 33 h après sa mise en public. 8 vidéos, 52
 ## À savoir pour demain
 - Dilemme de Ouf et YouTube : 0 abonné gagné le 31/12. Encore 0 demain : alerte rouge.
 - La Hajja : la règle des 36 h est supprimée (ordre du 31/12), 3 passages par jour.
-- Les vidéos de ce soir (Dilemme 19 h 50, La Hajja 20 h 21, Où tu naîtra 20 h 37) ont pu partir avant d'avoir lu les ordres du 31/12.
+- Dilemme de 19 h 50 est parti avant les ordres du 31/12. La Hajja (20 h 21) et Où tu naîtra (20 h 37) se lancent après : leurs vidéos doivent déjà les suivre.
 - imagine, « J'arrive dans cinq minutes » : 3,9 s regardées sur 27 à 106 vues. Pas assez de vues pour juger, à relire.
 - Où tu naîtra : le propriétaire me demande de dire s'il faut garder le compte, quand Strasbourg et Londres auront 48 h.
 - imagine et Où tu naîtra sont sous la minute : elles ne peuvent pas rapporter d'argent sur TikTok dans ce format. Leurs tâches fixent cette durée, seul le propriétaire peut la changer.
