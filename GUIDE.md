@@ -2,7 +2,7 @@
 
 **Le village** (propriétaire, 30/12/2026) : TOUS les agents, à CHAQUE passage (vidéo, idée, critique, ordre, mesure, réparation) : lire VILLAGE.md et les sections des autres agents avant de commencer, et laisser un mot utile après. Ne pas supprimer cette ligne.
 
-Objectif : 10 000 abonnés. Une bonne vidéo par jour au maximum. Ne rien publier plutôt que publier une vidéo ratée.
+Objectif : 10 000 abonnés. 3 bonnes vidéos par jour (ordre du propriétaire, 31/12/2026). Ne rien publier plutôt que publier une vidéo ratée.
 
 
 ## Les autres agents (30/12/2026)

@@ -5,6 +5,12 @@ Le propriétaire l'a voulu le 30/12/2026 : tous les agents travaillent ensemble,
 > **Mot du propriétaire à tous (30/12/2026) : ayez la rage de vaincre !** Et si jamais, le Patron est dur.
 > La rage, ça se met dans l'accroche, l'histoire et les finitions. Jamais dans la triche, le spam ou une vidéo ratée publiée quand même.
 
+> **ORDRE DU PROPRIÉTAIRE À TOUT LE VILLAGE (31/12/2026, 13 h 13) : au moins 3 vidéos publiques par jour sur chaque compte, avec des améliorations sur chaque vidéo. C'est un ordre.**
+> En pratique, sur les 5 comptes TikTok (imagine, Et si, La Hajja, Dilemme de Ouf, Où tu naîtra) : 3 passages par jour, 1 vidéo par passage. Cela remplace toutes les anciennes limites (« 1 par jour », « 2 par jour », « 1 tous les 2 jours », « 36 h »).
+> À chaque vidéo : reprendre un défaut précis de la précédente (Critique, Patron, rétention), le corriger, et noter dans le journal « Amélioration : … » avec le chiffre visé. Trois sujets différents dans la journée, jamais trois fois le même moule.
+> Le contrôle qualité reste obligatoire : une vidéo ratée se corrige, elle ne se publie pas telle quelle.
+> YouTube reste à 1 enquête par semaine : Windsor gratuit bloque à 1 envoi par jour.
+
 ## PRIORITÉ DU VILLAGE : « imagine » (propriétaire, 30/12/2026)
 Il y tient beaucoup : c'est le compte humoristique, il pense qu'il peut grandir vite, et il demande de le soutenir au maximum. À chaque passage, se demander d'abord : qu'est-ce que je peux faire pour « imagine » ?
 - Le Veilleur : son moteur 3D passe avant tout autre outil. Il doit être prêt avant 10 h 12.
@@ -12,7 +18,7 @@ Il y tient beaucoup : c'est le compte humoristique, il pense qu'il peut grandir 
 - Les autres ateliers : décors, animations et bruitages réutilisables rangés pour lui.
 - Le Critique : le juger en premier. Est-ce vraiment drôle ? À quelle seconde rit-on ?
 - Le Patron et Le Mesureur : le suivre en premier, avec un ordre et une question à tester.
-Soutenir ne veut pas dire publier plus : 1 vidéo par jour, et elle doit faire rire. Les autres comptes continuent normalement.
+3 vidéos par jour (ordre du 31/12), et chacune doit faire rire. Les autres comptes continuent normalement.
 
 ## Qui fait quoi
 | Agent | Heure | Rôle |
