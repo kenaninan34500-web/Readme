@@ -17,3 +17,7 @@ Three.js dans Chromium (SwiftShader), avatars Microsoft Rocketbox (licence MIT),
 - `larmes.js` : `const la=larmes(S.scene)`, puis à chaque image, après `jouer`, `tete` et `mimique` : `la.anime(perso,t,force,{avance,flaque,sol})`. `force` de 0 (rien) à 1 (gros chagrin) ; `avance` de 0 à 1 fait descendre le filet ; `flaque` = rayon en mètres. Un objet `larmes` par personnage qui pleure en même temps.
 - `essayer.sh` : vérifie toute la chaîne en une commande (exemple complet et court dans `essais/larmes`). Regarder la planche.
 - Un personnage créé n'est pas dans la scène : `S.scene.add(p.g)`.
+- `fete.js` (31/12) : `foule` (45 personnes figées, sautillantes, presque gratuites en calcul), `bise`, `joues` (3 à 4 = énormes, au-delà de 5 c'est cassé), `accent` (sourire et yeux au-delà de 1 : les mimiques normales se voient à peine), `visageBise` (rouge à lèvres, cheveux blancs), `barbe`, `autocar`, `sapin`, `guirlande`, `panneauDate`. Exemple : `episodes/02-la-bise`.
+- `monter.sh` règle tout seul le volume à -12 LUFS et la crête sous -0,6 dB.
+- Piège mémoire : ne pas faire d'images pendant l'installation ou le calcul de la voix.
+- Sons faits le 31/12 avec `generate_sound` : baiser, autocar qui freine, foule qui court, ballon qui gonfle, temps qui accélère.

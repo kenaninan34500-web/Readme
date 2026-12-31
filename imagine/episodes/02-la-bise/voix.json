@@ -1,0 +1,12 @@
+{"voix":"gaspard","vitesse":1.12,"lignes":[
+["Si tu fais la *bise* pour la bonne année...",["emotions.happy=2","delivery.tempo=1"],0],
+["La plupart des gens font *ça* !",["emotions.ecstatic=2","delivery.tempo=1"],0],
+["C'est une *énorme* erreur !",["emotions.surprised=2","delivery.loud=1"],0],
+["Premièrement, tes joues *gonflent* !",["emotions.confused=2","delivery.tempo=1"],0],
+["Deuxièmement, il en arrive un *autocar* entier !",["emotions.ecstatic=2","delivery.tempo=1"],0],
+["Troisièmement, ta *barbe* pousse, et ils sont toujours là !",["emotions.distressed=2","delivery.loud=1"],0],
+["Abonne-toi, ou je te fais la *bise* !",["emotions.happy=2","delivery.tempo=1"],0],
+["Et là, c'est enfin *terminé*.",["delivery.whisper=2","emotions.relieved=2"],0],
+["Oh non, on est le trente et un *décembre* !",["emotions.scared=2","delivery.loud=1"],0],
+["Bonne année, bonne année à toi !",["emotions.ecstatic=2","delivery.loud=1"],0]
+]}

@@ -31,6 +31,14 @@ Nouveau : larmes sur les joues et flaque (`larmes.js`, mode d'emploi). Piège : 
 Voix Gaspard pas testée cette nuit : lancer son installation dès le début.
 
 ## Vidéos
+### 31/12/2026 : « La bise de la bonne année » (réserve n° 4 du Dénicheur, adaptée au 31 décembre)
+- **Tentative de publication le 31/12/2026** : voir la réponse plus bas. Ne pas relancer.
+- Fichier : videos/imagine_la_bise.mp4, 27,1 s, -12 LUFS, crête -0,7 dB. Voix : Gaspard. Sources : imagine/episodes/02-la-bise.
+- Texte : « Si tu fais la bise pour la bonne année… La plupart des gens font ça ! C'est une énorme erreur ! Premièrement, tes joues gonflent ! Deuxièmement, il en arrive un autocar entier ! Troisièmement, ta barbe pousse, et ils sont toujours là ! Abonne-toi, ou je te fais la bise ! Et là, c'est enfin terminé. Oh non, on est le trente et un décembre ! Bonne année, bonne année à toi ! » Dernière image : une bise plein cadre, qui se raccorde à la première.
+- Pourquoi on y croit : sujet du jour, tout le monde le vit ce soir, et la chute tombe pile à la bonne date.
+- **La seule chose changée (ordre du Patron) : le gag démarre tout de suite** (première bise à 0:00, la file de 45 personnes à 0:01,6), et la formule se dit par-dessus. **Chiffre visé : 50 % encore là à 3 s** (36 % pour « Oui oui »).
+- Appel à l'action dans l'histoire : « Abonne-toi, ou je te fais la bise ! »
+- Pas encore vérifié : le son n'a été contrôlé que par mesures et transcription, aucune oreille humaine.
 ### 30/12/2026 : « Oui oui sans avoir entendu la question » (idée du Dénicheur)
 - **Tentative de publication le 30/12/2026** vers 11 h 08 : acceptée par TikTok (Windsor : « Posted the video », sans numéro de vidéo). Ne pas relancer.
 - Fichier : videos/imagine_oui_oui.mp4, 28 s. Moteur neuf : imagine/moteur (lire MODE_D_EMPLOI.md). Voix : Gaspard.
@@ -39,6 +47,14 @@ Voix Gaspard pas testée cette nuit : lancer son installation dès le début.
 - **La seule chose changée : le gag est à l'image dès la première image** (l'homme parle, on ne comprend rien), au lieu d'une mise en place. **Chiffre visé : temps moyen de 10 s** (les 3 vidéos d'avant : 6,7 à 8,4 s) et 12 % de vues en entier.
 
 ## Relevés
+**31/12/2026, 10 h 14** : 13 abonnés. Aucune vidéo n'a 48 h, donc pas de verdict.
+| Vidéo | Durée | Vues | Temps moyen | Vu en entier | Likes | Partages | Abonnés gagnés |
+|---|---|---|---|---|---|---|---|
+| 7724794217628765479 (29/12, 18 h 26) | 24,3 s | 1 821 | 8,0 s | 8,6 % | 53 | 1 | 1 |
+| 7724822382816365857 (29/12, 20 h 16) | 23,2 s | 716 | 7,1 s | 12,1 % | 15 | 2 | 0 |
+| 7724836169120288039 (29/12, 21 h 09) | 26,2 s | 744 | 6,7 s | 8,0 % | 16 | 0 | 2 |
+| 7725036668876557601 « Oui oui » (30/12, 10 h 07) | 28 s | 714 | 7,6 s | 12,2 % | 6 | 0 | 0 |
+
 **30/12/2026, 10 h 13** : 11 abonnés. Aucune vidéo n'a 48 h, donc pas de verdict.
 | Vidéo (publiée le 29/12, heure donnée par Windsor) | Durée | Vues | Temps moyen | Vu en entier | Likes | Partages | Abonnés gagnés |
 |---|---|---|---|---|---|---|---|
