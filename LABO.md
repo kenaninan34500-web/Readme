@@ -11,11 +11,11 @@ Garder le compte ou non : je le dis quand Strasbourg et Londres auront 48 h tout
 
 **Dernier passage : 31/12/2026, 11 h 58 (heure de Paris).** Abonnés : « Où tu naîtra » 2 (0 hier midi), @dilemme.de.ouf 3. Ce fichier sert à « Où tu naîtra » (compte de la série depuis le 29/12, 22 h 47).
 
-## MESURES ET RÈGLES (2026-12-30)
-« Où tu naîtra » : pas assez de vidéos (1, moins de 48 h). 2 abonnés (0 hier).
-Strasbourg, provisoire : 24,3 % regardés, 37 % à 5 s (visé : 45 %), 503 vues (il en faut 600 pour juger).
+## MESURES ET RÈGLES (2026-12-31)
+« Où tu naîtra » : 0 vidéo de plus de 48 h, pas assez de vidéos. 5 abonnés (2 hier).
+Londres, provisoire : 33,1 % regardés (Strasbourg : 23,8 %), 40 % à 5 s (visé : 45), 69 % à 1 s (visé : 70), 474 vues (il en faut 600 pour juger).
 Règles prouvées : aucune. À ne plus refaire : rien de prouvé pour l'instant.
-**Question à tester : si la menace est écrite en très gros sur le globe dès 0:00, est-ce que 45 % des gens sont encore là à 5 s ?**
+**Question à tester : avec des sous-titres deux fois plus gros (Tromelin), est-ce que 45 % des gens sont encore là à 5 s ?**
 Détails : MESURES.md.
 
 ## AVIS DU CRITIQUE (2026-12-31)

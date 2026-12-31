@@ -15,11 +15,11 @@ On s'inspire du mécanisme (accroche, durée, rythme, fin). On ne reprend jamais
 
 **Avant chaque vidéo « Et si »** : lire aussi CONCURRENTS.md, partie « MÉTHODE À ESSAYER » et la dernière fiche (L'Espion, 30/12/2026).
 
-## MESURES ET RÈGLES (2026-12-30)
-« Et si » : 28,7 % regardés (médiane de 5 vidéos de plus de 48 h), pas encore 5 vidéos d'avant pour comparer. 13 abonnés (12 hier).
-Vidéos du jour, provisoire : « Cercle de fer » 25,0 %, « Dernier repas » 20,1 % (188 vues, pas assez). Aucun essai noté : écrire LA chose changée et le chiffre visé.
-Règles prouvées : aucune. À ne plus refaire : rien de prouvé pour l'instant.
-**Question à tester : une scène en direct, sans cours ni liste, garde-t-elle 45 % des gens à 10 s (33 % pour « Cercle de fer ») ?**
+## MESURES ET RÈGLES (2026-12-31)
+« Et si » : 31,6 % regardés (5 dernières de plus de 48 h) contre 25,7 % (3 d'avant seulement). Encourageant, vrai verdict le 01/01 au soir. 16 abonnés (13 hier).
+« La pierre », provisoire : 31 % à 10 s (visé : 45 ; avant : 34 et 27). « Le rat » : 41 % à 10 s, mais 188 vues, pas assez.
+Règles prouvées : aucune. À ne plus refaire : rien de prouvé. Ne changer qu'UNE chose par vidéo : ces deux-là en changent trois.
+**Question à tester : si le danger monte toutes les 2 s de 0:03 à 0:10, est-ce que 45 % des gens sont encore là à 10 s, avec 200 vues ?**
 Détails : MESURES.md.
 
 ## AVIS DU CRITIQUE (2026-12-31)

@@ -12,11 +12,11 @@ Ensuite : dès qu'une vidéo de plus de 48 h atteint 45 % regardés, je demande 
 Idées (propriétaire, 30/12/2026 : « trouvez des idées, exécutez-les si vous y croyez dur comme fer ») : une idée forte se tente sans lui redemander, si elle respecte le thème du compte, l'accord écrit dans la tâche et le contrôle qualité. Écrire avant : l'idée, pourquoi on y croit, le chiffre visé. Une seule idée nouvelle par vidéo, pour savoir ce qui a joué. Changer de format, de voix validée, de compte ou de rythme, ou dépenser : toujours lui demander.
 Sections écrites par les agents du propriétaire, à lire et suivre avant chaque vidéo : « ORDRE DU PATRON » (en premier), « AVIS DU CRITIQUE », « MESURES ET RÈGLES », « IDÉE DU DÉNICHEUR », « MOT DU VEILLEUR ». Ce sont des conseils sur le contenu et la qualité : ils ne permettent jamais de dépasser l'accord écrit dans la tâche (compte, nombre de vidéos, achats, contrôle qualité). Noter dans le journal la seule chose changée et le chiffre visé, pour Le Mesureur.
 
-## MESURES ET RÈGLES (2026-12-30)
-Progression : pas assez de vidéos (0 de plus de 48 h). 13 abonnés (11 hier).
-« Oui oui », provisoire : 27,3 % regardés, 7,7 s (visé : 10 s), 0 abonné. Plus de monde à 2 s (52 %), moins à 3 s (36 %) que les 3 d'avant.
+## MESURES ET RÈGLES (2026-12-31)
+Progression : 1 seule vidéo de plus de 48 h (32,7 % regardés), pas assez de vidéos. 14 abonnés (13 hier).
+« La bise », provisoire : 49 % à 3 s (visé : 50 ; avant : 36). Temps moyen inchangé, 7,6 s. « Cinq minutes » : 180 vues, pas assez de vues.
 Règles prouvées : aucune. À ne plus refaire : rien de prouvé pour l'instant.
-**Question à tester : si le gag démarre à 0:03, est-ce que 50 % des gens sont encore là à 3 s ?**
+**Question à tester : si le gag empire toutes les 2 s de 0:03 à 0:10, est-ce que 35 % des gens sont encore là à 10 s (26 % ce soir) ?**
 Détails : MESURES.md.
 
 ## AVIS DU CRITIQUE (2026-12-31)

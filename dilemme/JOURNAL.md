@@ -12,11 +12,11 @@ La vidéo lancée le 31/12 à 19 h 50 est partie avant cet ordre : il compte à 
 ## Règle
 Idées (propriétaire, 30/12/2026 : « trouvez des idées, exécutez-les si vous y croyez dur comme fer ») : une idée forte se tente sans lui redemander, si elle respecte le thème du compte, l'accord écrit dans la tâche et le contrôle qualité. Écrire avant : l'idée, pourquoi on y croit, le chiffre visé. Une seule idée nouvelle par vidéo, pour savoir ce qui a joué. Changer de format, de voix validée, de compte ou de rythme, ou dépenser : toujours lui demander.
 
-## MESURES ET RÈGLES (2026-12-30)
-Progression : départ du nouveau format, 1 vidéo, pas assez de vidéos. 3 abonnés (2 hier). Ne pas comparer aux 26 % de l'ancien format.
-« Rire ou pleurer », provisoire : 19,4 % regardés, 12,3 s (visé : 15 s), 1 abonné (visé : 10).
+## MESURES ET RÈGLES (2026-12-31)
+Progression : nouveau format, 0 vidéo de plus de 48 h, pas assez de vidéos. 3 abonnés (3 hier).
+« Mensonge ou vérité », provisoire : 28 % à 10 s (visé : 35 ; avant : 23), mais 12,2 s regardées, comme avant (12,0 s). 220 vues, 0 abonné.
 Règles prouvées : aucune. À ne plus refaire : rien de prouvé pour l'instant.
-**Question à tester : si le choix B arrive à 0:14 au plus tard, est-ce que 35 % des gens sont encore là à 10 s (24 % ce soir) ?**
+**Question à tester : si la scène la plus folle passe en premier, à 0:08 au plus tard, est-ce que 35 % des gens sont encore là à 10 s ?**
 Détails : MESURES.md.
 
 ## AVIS DU CRITIQUE (2026-12-31)

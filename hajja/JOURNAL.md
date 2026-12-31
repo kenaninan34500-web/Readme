@@ -22,11 +22,11 @@ Statut : PUBLIÉ le 31/12/2026 à 15 h 15, accepté par TikTok, sans numéro (vi
 ## Règle
 Idées (propriétaire, 30/12/2026 : « trouvez des idées, exécutez-les si vous y croyez dur comme fer ») : une idée forte se tente sans lui redemander, si elle respecte le thème du compte, l'accord écrit dans la tâche et le contrôle qualité. Écrire avant : l'idée, pourquoi on y croit, le chiffre visé. Une seule idée nouvelle par vidéo, pour savoir ce qui a joué. Changer de format, de voix validée, de compte ou de rythme, ou dépenser : toujours lui demander.
 
-## MESURES ET RÈGLES (2026-12-30)
-Progression : pas assez de vidéos (0 de plus de 48 h). 38 abonnés (32 hier), le meilleur gain des 5 comptes.
-« Le salon des invités », provisoire : 30,3 % regardés, 43 % à 5 s. Aucun essai noté ici : écrire LA chose changée et le chiffre visé avant la prochaine sortie.
-Règles prouvées : aucune. À ne plus refaire : rien de prouvé pour l'instant.
-**Question à tester : si la catastrophe est à l'image dès la première seconde, est-ce que 55 % des gens sont encore là à 5 s ?**
+## MESURES ET RÈGLES (2026-12-31)
+Progression : 27,8 % regardés (3 vidéos de plus de 48 h), pas assez de vidéos. 42 abonnés (38 hier), le plus gros compte.
+« Allez, on y va ! », provisoire : 24 % à 5 s (visé : 55 ; avant : 42) et 13,9 % regardés. Essai mal parti, verdict le 02/01.
+Règles prouvées : aucune. À ne plus refaire : rien de prouvé (un seul essai, il en faut deux).
+**Question à tester : si la Hajja dit le problème dès 0:00, sans retour en arrière, est-ce que 50 % des gens sont encore là à 5 s ?**
 Détails : MESURES.md.
 
 ## AVIS DU CRITIQUE (2026-12-31)
