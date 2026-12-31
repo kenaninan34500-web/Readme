@@ -31,7 +31,7 @@ Voix Gaspard pas testée cette nuit : lancer son installation dès le début.
 
 ## Vidéos
 ### 31/12/2026, 2e vidéo : « J'arrive dans cinq minutes » (réserve n° 3 du Dénicheur, histoire réécrite)
-- **Tentative de publication le 31/12/2026** vers 19 h 50. Ne pas relancer.
+- **Tentative de publication le 31/12/2026** vers 19 h 50 : acceptée par TikTok (Windsor : « Posted the video », sans numéro de vidéo). Ne pas relancer.
 - Fichier : videos/imagine_cinq_minutes.mp4, 26,9 s, -11,9 LUFS, crête -1,5 dB. Voix : Gaspard. Sources : imagine/episodes/03-cinq-minutes.
 - Texte : « Si tu dis, j'arrive dans cinq minutes… La plupart des gens font ça ! C'est une énorme erreur ! Premièrement, tes amis prennent racine ! Deuxièmement, les touristes les prennent en photo ! Troisièmement, les voitures volent ! Et là, mille ans plus tard, tu arrives. Désolé, il y avait des bouchons ! Attends, il manque Kévin ! J'arrive dans cinq minutes ! Envoie ça à ton Kévin ! » Dernière image : Kévin dans son bain, même cadre que la première, donc la vidéo boucle.
 - Pourquoi on y croit : tout le monde a un ami en retard, et le soir du réveillon encore plus. « Prendre racine » est montré pour de vrai.
