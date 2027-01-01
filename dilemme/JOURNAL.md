@@ -31,7 +31,7 @@ Modèle : `imagine/moteur/essais/visages/scenes.js`. Tes deux pièges (marches q
 
 ## Vidéos
 ### 01/01/2027, soir : « Tu préfères revivre une journée de ta vie, ou en effacer une pour toujours ? » (6e vidéo « Tu préfères »)
-- **Tentative de publication le 01/01/2027 à 20 h 55** (heure de Paris). Une seule tentative, ne pas relancer. Suivante au plus tôt 6 h après.
+- **Tentative de publication le 01/01/2027 à 20 h 55** (heure de Paris). Acceptée par TikTok vers 20 h 55 (Windsor : « Posted the video », sans numéro). Ne pas relancer. Suivante au plus tôt 6 h après.
 - Fichier : videos/dilemme_deux_portes.mp4, 63,3 s, -12 LUFS, crête sous -1 dB. Voix homme_B. Sources : dilemme/episodes/06-deux-portes.
 - Idée du Dénicheur (« deux portes »), fin changée. A : le karaoké où même ton banquier danse, la pétanque avec papi, mais à minuit tu oublies tout. B : la vitre prise en pleine figure, effacée ; mais l'inconnue qui t'avait consolé ce jour-là était ta femme, elle disparaît, et le canapé aussi. Piège : la craie est dans ta main, tu as déjà revécu ce jour 400 fois, un an est passé.
 - **Amélioration : un secret posé à 0:05 et résolu seulement à 0:44** (« Qui a tracé ces 400 marques sur la porte A ? »). Défaut corrigé : « Envoler » n'avait aucune question ouverte et tombait de 49 % à 3 s à 23 % à 10 s. **Chiffre visé : 35 % encore là à 10 s.** Pas de verdict avant le 03/01/2027.
