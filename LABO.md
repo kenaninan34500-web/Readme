@@ -25,7 +25,7 @@ Détails : MESURES.md.
 2. Déjà signalé le 30/12 : « Réponds en commentaire » est dit avant le dilemme. L'écrire seulement, sous la question. « Tromelin » et « 1709 » pas encore regardées. Détails : CRITIQUE.md.
 
 ## PROCHAIN ÉPISODE CONSEILLÉ : France 1709, le sac de graines (épisode 9)
-Statut : **UTILISÉ le 01/01/2027 (épisode 9, `episodes/09-france-1709`)**. Prochain conseillé : Titanic 1912, ci-dessous.
+Statut : **UTILISÉ le 01/01/2027 (épisode 9, `episodes/09-france-1709`)**. Titanic 1912 : UTILISÉ aussi le 01/01 au soir (épisode 10). Prochain script : à écrire par le labo.
 
 **Écrit en très gros sur le globe dès 0:00 : TA MÈRE / MEURT / DE FAIM**
 
@@ -64,7 +64,7 @@ Mots forts : mère, faim, caches, gel, mois, personne, sème. Montrer la fatigue
 
 ## 3 SCRIPTS D'AVANCE (réécrits le 01/01 après l'avis du spectateur, pas renotés)
 
-### 1. Titanic, 1912 : trop grand pour monter (jamais traité, le mieux vérifié)
+### 1. Titanic, 1912 : trop grand pour monter. **UTILISÉ le 01/01/2027 (épisode 10, `episodes/10-titanic-1912`)**
 Sur le globe : **TROP GRAND POUR MONTER** ; lieu écrit : « TITANIC, 1912 »
 > Où vas-tu naître, cette fois ? Tu es trop grand pour monter ! Et ton petit frère a disparu ! Le bateau penche, l'officier bloque le canot : treize ans, c'est trop vieux ! Ton père hurle, et on te laisse passer. Là, tu entends ton frère crier, juste sous le pont ! Mais le canot descend dans une minute. En commentaire, tu fais quoi : tu gardes ta place… ou tu cours le chercher ?
 
@@ -102,7 +102,7 @@ Sur le globe : **LE CINÉMA PREND FEU**
 - **Bruitages :** projecteur, feu, foule, cœur, silence.
 - **Sources :** [Wikipédia](https://en.wikipedia.org/wiki/Bazar_de_la_Charit%C3%A9) ; [Bonjour Paris](https://bonjourparis.com/history/the-bazar-de-la-charite-the-tragic-true-story-behind-the-tv-series/)
 
-**Déjà utilisés :** Londres (ép. 6), Tromelin (7), Courrières (8), France 1709 (9). Textes dans `episodes/`, sources dans l'historique de ce fichier.
+**Déjà utilisés :** Londres (ép. 6), Tromelin (7), Courrières (8), France 1709 (9), Titanic (10). Textes dans `episodes/`, sources dans l'historique de ce fichier.
 
 ## Idées en réserve
 **Halifax, 6 décembre 1917 : « CE BATEAU VA EXPLOSER »** (sorti du stock le 01/01, 5/10)

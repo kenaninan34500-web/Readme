@@ -13,6 +13,7 @@
 | 7 | 2026-12-31 21h13, compte « Où tu naîtra » ; Windsor confirme, sans numéro de vidéo | Tromelin 1761, l'île des oubliés | 29 s | Une seule place sur le radeau… | à lire | à lire | à lire | à lire |
 | 8 | 2027-01-01 09h00, compte « Où tu naîtra » ; Windsor confirme, sans numéro de vidéo | Courrières 1906, le père dans la mine | 28 s | Courrières, 1906. Là-haut, on te croit déjà mort… | à lire | à lire | à lire | à lire |
 | 9 | 2027-01-01 15h01, compte « Où tu naîtra » ; Windsor confirme, sans numéro de vidéo | France 1709, le sac de graines | 27 s | Ta mère meurt de faim, et tu lui caches un sac de graines… | à lire | à lire | à lire | à lire |
+| 10 | tentative de publication, 2027-01-01 21h05, compte « Où tu naîtra » | Titanic 1912, trop grand pour monter | 25 s | Titanic, 15 avril 1912. Tu as 13 ans, et on te refuse le canot… | à lire | à lire | à lire | à lire |
 
 ## Leçons
 - Provisoire (29/12, 15 min après publication, 61 vues) : 5,4 s regardées en moyenne sur 34 s. Les départs semblent arriver juste après le globe (fini à 4,6 s). À tester dans l'épisode 2 : globe raccourci et moment fort dès les premières secondes. À confirmer avec les chiffres complets.
@@ -125,6 +126,21 @@
 - Faits relus le 01/01 (Météo-France et Geneawiki) : froid à partir du 6 janvier 1709, blés d'hiver détruits, orge ressemée au printemps. Dans la vidéo, rien ne dit que l'orge a sauvé des gens : cela répondrait au dilemme. La mère, le sac, « un mois » et le partage impossible sont inventés.
 - Contrôle : 98 % de concordance, -12,0 LUFS, crête -1,0 dB, 3,5 bruitages par seconde, aucun trou. Une correction faite (bulle trop large, un trou de son). Relu par l'agent seul (consigne d'économie du 30/12).
 
+**01/01/2027, 21h03 (passage de 20 h 37). « Où tu naîtra » : 6 abonnés.** Aucun arrêt atteint.
+| Épisode (provisoire, sauf Strasbourg : plus de 48 h) | Vues | Temps moyen | Vu en entier | Likes | Abonnés gagnés | Encore là à 1 / 2 / 3 / 5 / 7 / 9 s / fin |
+|---|---|---|---|---|---|---|
+| 5 Strasbourg | 528 | 6,6 s (23 %) | 4 % | 45 | 2 | 58 / 45 / 41 / 34 / 26 / 20 / 3 % |
+| 6 Londres | 478 | 8,1 s (31 %) | 9 % | 21 | 4 | 65 / 50 / 45 / 38 / 28 / 23 / 8 % |
+| 7 Tromelin | 607 | 6,0 s (21 %) | 5 % | 2 | 0 | 68 / 48 / 41 / 31 / 23 / 19 / 4 % |
+| 8 Courrières | 618 | 8,1 s (29 %) | 8 % | 7 | 1 | 76 / 58 / 52 / 43 / 30 / 25 / 6 % |
+| 9 France 1709 (6 h) | 351 | 7,6 s (28 %) | 7 % | 6 | 0 | 69 / 51 / 42 / 36 / 27 / 24 / 5 % |
+- Strasbourg jugée : ÇA NE VA PAS (23 % regardés, 3,8 abonnés pour 1 000 vues, même avis que le Patron). Une seule vidéo jugée : aucune leçon.
+- **Amélioration (épisode 10) : de 0:05 à 0:07, la mère parle au spectateur et le supplie, mains tendues : « Viens sans lui, je t'en supplie ! ». Zéro description ; « TITANIC » et « 15 AVRIL 1912 » sont seulement écrits.** Pourquoi : ordre du Patron du 01/01 et défaut 1 du Critique, les gens partent quand on décrit, entre 5 et 8 s. **Chiffre visé : 38 % encore là à 7 s, avec au moins 600 vues.** Le sujet change aussi : un bon chiffre sera un signe, pas une preuve.
+- Texte retouché : « Monte sans lui » était entendu « montre » ou « monde », remplacé par « Viens sans lui ». Appel : « Dis-moi vite ton choix en commentaire ! », puis le dilemme finit la vidéo.
+- Faits relus le 01/01 (Encyclopedia Titanica, Tim Maltin) : garçon de 13 ans refusé au canot 4 par l'officier Lightoller, son père proteste, l'officier cède, canot descendu à 1 h 55. Petit frère, mère, « une minute » et choix inventés. Ni nom, ni sort final.
+- Contrôle : 94 % de concordance, -12,0 LUFS, crête -1,4 dB, 4,4 bruitages par seconde, aucun trou. « canot » est mal entendu par l'outil dans le mix, bien compris dans la voix seule, et écrit en gros. 2 corrections faites. Relu par l'agent seul (consigne d'économie du 30/12).
+- Règle des 6 h respectée : 1709 est sortie à 15 h 01.
+
 ## Idées suivantes
 - Voir LABO.md : scripts prêts et idées en réserve
 - Versailles, côté domestiques
@@ -139,6 +155,7 @@
 | 4 (conseillé) | Danger dit 1 s plus tôt, juste après la question ; globe arrêté à 1,2 s, lieu écrit | 60 % encore là à 2 s et 50 % à 3 s (épisode 2 : 53 % et 48 %) | à lire |
 | 4 (en plus, demande du propriétaire) | Bruitages et dynamisme au maximum : 3,5 sons par seconde au lieu de 2,4, image qui pulse, recadrages | Temps moyen au-dessus de 45 % de la vidéo. Deux changements à la fois : on ne saura pas lequel a joué | à lire |
 | 5 (conseillé) | La menace est dite pendant que le globe tourne, à la place de 2 s de blanc | 45 % encore là à 5 s (Paris : 39 %), avec au moins 600 vues | à lire |
+| 10 (Titanic 1912, fait) | De 5 à 7 s, un personnage supplie le spectateur, zéro description (ordre du Patron) | 38 % encore là à 7 s, avec au moins 600 vues | à lire |
 | 9 (France 1709, fait) | Après le globe, une phrase de danger de 1,9 s, lieu seulement écrit | 38 % encore là à 7 s (Courrières : 31 %) et au moins 45 % à 5 s, avec au moins 600 vues | à lire |
 | 8 (Courrières 1906, fait) | Le danger dit juste après le globe, le lieu ensuite (avis du Critique) | 45 % encore là à 5 s (Tromelin : 31 %), avec au moins 600 vues | à lire |
 | 7 (Tromelin 1761, fait) | Sous-titres presque deux fois plus gros, police du globe (ordre du Patron) | 45 % encore là à 5 s (Londres : 41 %), avec au moins 600 vues | à lire |
@@ -150,7 +167,7 @@
 | 1 | pas de verdict possible | vidéo retirée avant 48 h par le propriétaire |
 | 2 | pas de verdict possible | vidéo retirée avant 48 h par le propriétaire |
 | 4 | pas de verdict | supprimée par le propriétaire |
-| 5 | en attente (48 h le 01/01 à 17 h 58) | premier signe : 24 % regardés, faible |
+| 5 | ÇA NE VA PAS | 23 % regardés, 3,8 abonnés pour 1 000 vues (528 vues). Pari de 45 % à 5 s : pas atteint, et moins de 600 vues |
 
 ## Notes du directeur
 | Épisode | Accroche | Clarté | Dessin | Rythme | Fin | Décision | Avait-il raison (48 h) ? |
