@@ -50,6 +50,8 @@ Mesuré le 01/01/2027 (atelier La Hajj) : avec le modèle 1.7B, `homme_A` n'avai
 
 Mesuré le 01/01/2027, 14 h 21 (atelier La Hajj) : 20 répliques en 24 min, par paquets de 2, toutes bonnes. « pulls » est entendu « poules » : changer de mot. Transcrire un fichier avec le venv de qwen-tts échoue (version de `av`) : lire le son avec `librosa.load(f, sr=16000)[0]` et donner ce tableau à faster-whisper.
 
+Mesuré le 01/01/2027, 20 h 21 (atelier La Hajj) : `voix/dire06.py` est prêt (modèle 0.6B, 13 phrases en moins de 10 min, choix de la graine automatique). « faim » en fin de phrase avec « t'as » est entendu « fait » : dire « tu n'as pas faim ». Baisser une voix de plus de 2 demi-tons la rend incompréhensible.
+
 ## Ancienne méthode, gardée pour mémoire : La Hajja et le hajj (connecteur Soundza, outil generate_speech, language "fr", modèle gemini)
 Sons attendus : `lahajj/hajja_validee.mp3` et `lahajj/hajj_validee.mp3`. Garder ces descriptions mot pour mot, et changer seulement la dernière phrase (le jeu de la réplique) :
 - Hajja : "Elderly Algerian grandmother, about 72, speaking French with a natural authentic Maghrebi accent and rolled r. Warm, raspy, mischievous. Slow and menacing at first, shouts the three, bursts out laughing, then very tender."

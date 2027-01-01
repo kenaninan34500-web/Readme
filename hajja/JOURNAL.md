@@ -48,6 +48,15 @@ Relevé du 01/01 à 14 h 23 : 42 abonnés. Vues, temps moyen, vu en entier, like
 Contrôle : 63,4 s, −12,0 LUFS, crête −1,2 dB, toutes les répliques comprises à la transcription du mixage, sauf « Ferme » et « vous deux », écrits à l'écran.
 Statut : PUBLIÉ le 01/01/2027 à 15 h 16, accepté par TikTok, sans numéro (videos/hajja_08_chauffage.mp4). Ne pas refaire. Prochaine sortie possible 6 h plus tard (règle des 6 h).
 
+## Épisode 9 « Comment ça ? T'as pas faim ?! » : 01/01/2027, passage de 20 h 21
+Histoire : Renardo n'a plus faim. Dès que la Hajja a le dos tourné, il jette le couscous dans la plante… qui ouvre les yeux et avale tout. Assiette après assiette, puis toute la marmite, elle grandit jusqu'au plafond, vole la casquette du hajj et fait un énorme rot (« Ça, c'est un compliment pour la cuisinière ! »). La Hajja la découvre enfin : on attend la colère, c'est un câlin. « Enfin quelqu'un qui finit son assiette ! » À la fin, la plante est à table, Renardo est dans le pot, et elle n'a plus faim : retour à la première phrase.
+**Amélioration : le spectateur voit la meilleure idée à 0:03 (la plante qui mange), la Hajja ne la découvre qu'à 0:43** (ordre du Patron du 01/01 ; défaut mesuré sur « Allô » : le téléphone éteint n'arrivait qu'à 0:38). Chiffre visé : 50 % encore là à 5 s (39 % pour « Chauffage », provisoire).
+Appel à l'action dans la blague : « Abonne-toi vite ! Sinon, elle te ressert une assiette ! », dit et écrit.
+Décision : idée en réserve du Dénicheur (« j'ai pas faim »), avec une autre chute et une plante inventée par nous. Décor nouveau : patio au soleil. « T'as pas faim » était entendu « pas fait » : la voix dit « Tu n'as pas faim ».
+Relevé du 01/01 à 20 h 25 : 42 abonnés. Vues, temps moyen, vu en entier, likes, abonnés gagnés : chauffage 391, 14 s, 4,7 %, 8, 0 (74 % à 1 s, 47 % à 3 s, 39 % à 5 s, 28 % à 10 s, provisoire) ; allô 642, 16,4 s, 7,1 %, 29, 0 ; addition 564, 10,9 s, 4 %, 8, 0 ; on y va 598, 8,3 s, 2,6 %, 13, 1 ; salon 664, 19 s, 12,7 %, 12, 4 ; sac 443, 18 s, 18,3 %, 35, 4 ; Tupperware 264, 14 s, 11,5 %, 13, 1 ; babouche 250, 17,8 s, 19,3 %, 9, 0. Un commentaire nouveau sur « chauffage » : quelqu'un trouve dommage que la vidéo « perce pas » vu le travail. Aucune critique de l'accent.
+Contrôle : 68,6 s, −12,2 LUFS, crête −1,4 dB, répliques comprises à la transcription, sous-titres à l’écran partout.
+Statut : TENTATIVE DE PUBLICATION le 01/01/2027 (videos/hajja_09_pas_faim.mp4). Ne pas relancer.
+
 ## Règle
 Idées (propriétaire, 30/12/2026 : « trouvez des idées, exécutez-les si vous y croyez dur comme fer ») : une idée forte se tente sans lui redemander, si elle respecte le thème du compte, l'accord écrit dans la tâche et le contrôle qualité. Écrire avant : l'idée, pourquoi on y croit, le chiffre visé. Une seule idée nouvelle par vidéo, pour savoir ce qui a joué. Changer de format, de voix validée, de compte ou de rythme, ou dépenser : toujours lui demander.
 
