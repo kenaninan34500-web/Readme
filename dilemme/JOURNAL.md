@@ -31,7 +31,7 @@ Modèle : `imagine/moteur/essais/visages/scenes.js`. Tes deux pièges (marches q
 
 ## Vidéos
 ### 01/01/2027, après-midi : « Tu préfères t'envoler dès que tu es content, ou t'enfoncer dans le sol dès que tu as honte ? » (5e vidéo « Tu préfères »)
-- **Tentative de publication le 01/01/2027 à 14 h 52** (heure de Paris). Ne pas relancer.
+- **Tentative de publication le 01/01/2027 à 14 h 52** (heure de Paris). Acceptée par TikTok vers 14 h 53 (Windsor : « Posted the video », sans numéro). Ne pas relancer. Suivante au plus tôt 6 h après.
 - Fichier : videos/dilemme_envoler_ou_enfoncer.mp4, 63,1 s, -12 LUFS, crête sous -1 dB. Voix homme_B. Sources : dilemme/episodes/05-envoler-enfoncer.
 - A : elle dit oui, tu décolles ; un but, ta tête perce le plancher de la voisine ; les vacances, tu arrives avant ton avion. B : le pigeon ; « bon film ! vous aussi ! » ; le coucou qui n'était pas pour toi ; « oui, maman » à ton chef, tu ressors chez les manchots. Pièges : heureux, tu finis seul sur la Lune ; honteux, plus tu coules, plus on te filme.
 - **Amélioration : un seul plan sans aucune coupe de 0 à 11,4 s, avec les deux choix dedans, et B dès 0:05.** Défaut corrigé : « Mère ou patron » perdait 10 points entre 8 et 10 s (33 à 23 %), pile à la coupe et à l'écran blanc vers le choix B. **Chiffre visé : 35 % encore là à 10 s.** Pas de verdict avant le 03/01/2027.
