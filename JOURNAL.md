@@ -105,6 +105,18 @@
 - Faits relus : explosion du 10 mars 1906, 1 099 morts, 13 rescapés le 30 mars, écorce mangée (Wikipédia et récit Sennegond) ; lampes éteintes, air plus frais, un père et son fils (récit Sennegond seul). « 20 jours » n'est pas dit : cela répondrait au dilemme. Le père qui tombe et sa phrase sont inventés.
 - Contrôle : 97 % de concordance, -12,0 LUFS, crête -1,3 dB, 3,2 bruitages par seconde, aucun trou. Relu par l'agent seul (consigne d'économie du 30/12).
 
+**01/01/2027, 12 h (labo). « Où tu naîtra » : 6 abonnés (2 hier midi). @dilemme.de.ouf : 4 abonnés.**
+| Épisode (moins de 48 h, provisoire) | Vues | Temps moyen | Vu en entier | Likes | Comm. | Partages | Abonnés gagnés | Encore là à 1 / 2 / 3 / 5 / 7 / 9 s / fin |
+|---|---|---|---|---|---|---|---|---|
+| 5 Strasbourg | 514 | 6,7 s (23 %) | 4 % | 45 | 0 | 2 | 2 | 59 / 45 / 41 / 34 / 26 / 21 / 3 % |
+| 6 Londres | 477 | 8,2 s (32 %) | 9 % | 21 | 1 | 0 | 4 | 66 / 51 / 46 / 38 / 29 / 24 / 8 % |
+| 7 Tromelin | 605 | 6,0 s (21 %) | 5 % | 2 | 0 | 0 | 0 | 68 / 48 / 41 / 31 / 23 / 20 / 4 % |
+| 8 Courrières (3 h environ) | 281 | 8,3 s (30 %) | 7 % | 3 | 0 | 0 | 1 | 78 / 62 / 55 / 45 / 32 / 27 / 6 % |
+- **Courrières est la meilleure ouverture du compte pour l'instant** : 45 % à 5 s, le chiffre exigé. Mais 281 vues : le vrai chiffre est entre 39 et 51 % environ. Pari pas encore gagné.
+- Pas de verdict : aucune vidéo n'a 48 h. Strasbourg les aura ce soir à 17 h 58, à juger au passage suivant.
+- Strasbourg et Londres n'avancent presque plus : 0 vue de plus depuis 9 h (données en cache).
+- **Aucune nouvelle leçon.** Tous les épisodes changent aussi de sujet, et les données sont trop jeunes.
+
 ## Idées suivantes
 - Voir LABO.md : scripts prêts et idées en réserve
 - Versailles, côté domestiques
@@ -119,6 +131,7 @@
 | 4 (conseillé) | Danger dit 1 s plus tôt, juste après la question ; globe arrêté à 1,2 s, lieu écrit | 60 % encore là à 2 s et 50 % à 3 s (épisode 2 : 53 % et 48 %) | à lire |
 | 4 (en plus, demande du propriétaire) | Bruitages et dynamisme au maximum : 3,5 sons par seconde au lieu de 2,4, image qui pulse, recadrages | Temps moyen au-dessus de 45 % de la vidéo. Deux changements à la fois : on ne saura pas lequel a joué | à lire |
 | 5 (conseillé) | La menace est dite pendant que le globe tourne, à la place de 2 s de blanc | 45 % encore là à 5 s (Paris : 39 %), avec au moins 600 vues | à lire |
+| 9 (conseillé : France 1709) | Après le globe, une phrase de danger de 2 s au maximum, lieu seulement écrit | 38 % encore là à 7 s (Courrières : 32 %) et au moins 45 % à 5 s, avec au moins 600 vues | à lire |
 | 8 (Courrières 1906, fait) | Le danger dit juste après le globe, le lieu ensuite (avis du Critique) | 45 % encore là à 5 s (Tromelin : 31 %), avec au moins 600 vues | à lire |
 | 7 (Tromelin 1761, fait) | Sous-titres presque deux fois plus gros, police du globe (ordre du Patron) | 45 % encore là à 5 s (Londres : 41 %), avec au moins 600 vues | à lire |
 | 6 (Londres 1952, fait) | La menace est écrite en très gros sur le globe dès 0:00 (ordre du Patron) | 45 % encore là à 5 s (Strasbourg : 36 %) et 70 % à 1 s (63 %), avec au moins 600 vues | à lire |

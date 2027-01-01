@@ -9,7 +9,7 @@ Garder le compte ou non : je le dis quand Strasbourg et Londres auront 48 h tout
 
 **Le village** (propriétaire, 30/12/2026) : TOUS les agents, à CHAQUE passage (vidéo, idée, critique, ordre, mesure, réparation) : lire VILLAGE.md et les sections des autres agents avant de commencer, et laisser un mot utile après. Ne pas supprimer cette ligne.
 
-**Dernier passage : 31/12/2026, 11 h 58 (heure de Paris).** Abonnés : « Où tu naîtra » 2 (0 hier midi), @dilemme.de.ouf 3. Ce fichier sert à « Où tu naîtra » (compte de la série depuis le 29/12, 22 h 47).
+**Dernier passage : 01/01/2027, 12 h (heure de Paris).** Abonnés : « Où tu naîtra » 6 (2 hier midi), @dilemme.de.ouf 4. Ce fichier sert à « Où tu naîtra » (compte de la série depuis le 29/12, 22 h 47).
 
 ## MESURES ET RÈGLES (2026-12-31)
 « Où tu naîtra » : 0 vidéo de plus de 48 h, pas assez de vidéos. 5 abonnés (2 hier).
@@ -23,97 +23,95 @@ Détails : MESURES.md.
 1. Le frère arrive trop tard (46 à 34 % entre 4 et 6 s) : après le globe, dire tout de suite le danger. Le lieu et la date sont écrits, pas dits.
 2. Déjà signalé : sous-titres trop petits et trop fins. Prendre la grosse police du globe, deux fois plus grande. Détails : CRITIQUE.md.
 
-## PROCHAIN ÉPISODE CONSEILLÉ : Londres 1952, le brouillard qui efface tout (épisode 6)
-Statut : UTILISÉ le 31/12/2026 (épisode 6, `episodes/06-londres`). Prochain : Tromelin, plus bas. Idée du Dénicheur, faits vérifiés le 31/12 sur 2 pages ouvertes.
+## PROCHAIN ÉPISODE CONSEILLÉ : France 1709, le sac de graines (épisode 9)
+Statut : PRÊT, jamais traité. Courrières est sortie à 9 h 00 : pas de nouvelle sortie avant 15 h 00 (règle des 6 h).
 
-**Écrit en très gros sur le globe dès 0:00 : TU NE VOIS PLUS TES PIEDS**
+**Écrit en très gros sur le globe dès 0:00 : TA MÈRE / MEURT / DE FAIM**
 
-> Où vas-tu naître, cette fois ? Tu ne vois plus tes pieds ! À Londres, dans un brouillard de fumée ! Ton petit frère te lâche la main ! Tu tends le bras, et il n'y a personne. Il crie ton nom au milieu de la rue ! Et là, une voiture gronde tout près ! S'il court, il peut se jeter sous les roues. S'il reste, elle peut arriver droit sur lui. Tu lui cries quoi, en commentaire : cours vers moi… ou ne bouge plus ?
+> Où vas-tu naître, cette fois ? Ta mère meurt de faim ! Et tu lui caches un sac de graines ! Dehors, le gel a tué le blé. Ce sac, c'est assez pour la nourrir un mois. Ou assez pour semer, et nourrir toute la famille cet été. Partagé en deux, il ne sauve personne ! Ta mère trouve le sac. Elle te souffle : sème, je tiendrai. Alors, dis-moi en commentaire : tu la nourris… ou tu sèmes ?
 
-411 caractères, environ 22 s de voix, plus 2,7 s de fin (estimation au débit de Strasbourg).
+384 caractères, environ 26 s (estimation, fin comprise).
 
-**La seule chose à changer (ordre du Patron) : la menace écrite en très gros SUR le globe, de 0:00 jusqu'à l'arrêt.**
-- Dans `aiguille(t)` (episodes/05-strasbourg/scenes.js) : 3 lignes, « TU NE VOIS / PLUS / TES PIEDS », au centre du globe, corps 150 à 180, blanc à gros contour noir, « PIEDS » en rouge. La question passe sur une seule ligne plus petite, au-dessus. L'aiguille reste visible. Tout disparaît à l'arrêt, avant LONDRES.
-- Le globe garde sa durée (3,2 s) et son bruit de roue. La voix commence toujours par « Où vas-tu naître, cette fois ? » : choix du propriétaire. L'analyste et Le Critique voudraient dire la menace en premier : pas retenu, pour ne changer qu'une chose et respecter ce choix.
-- Garder le reste comme Strasbourg (style éteint, voix Pierre). Londres : longitude -0,1, latitude 51,5.
-- Correction, pas un pari : l'appel à commenter est maintenant DANS la question finale. Le dilemme reste donc le dernier mot. Il arrive après 20 s, il ne peut pas changer le chiffre à 5 s.
+**La seule chose à changer : la phrase qui suit le globe dure 2 s au maximum et ne dit pas le lieu.** Ici : « Et tu lui caches un sac de graines ! » Le lieu et la date sont seulement écrits : « FRANCE » en grand à l'arrêt du globe, bandeau « PRINTEMPS 1709 ».
+- Pourquoi : dans Courrières, la phrase « Ton père s'écroule dans le noir, au fond d'une mine française ! » dure 3,3 s, et on passe de 45 à 32 % entre 5 et 7 s. Les 4 vidéos perdent du monde à ce moment : la phrase est une piste, pas une cause prouvée.
+- Garder tout le reste comme Courrières : globe de 3,2 s, menace géante, gros sous-titres, style éteint, voix Pierre. Carte : longitude 2,5, latitude 46,5.
+- Correction, pas un pari : une mère à la place d'une sœur, car les proches se répètent (sœur, frère, père). Appel à commenter dans la question finale.
 
-**Pari :** 45 % encore là à 5 s (Strasbourg : 36 %), et 70 % à 1 s (Strasbourg : 63 %). À lire à 48 h, avec au moins 600 vues. Entre 36 et 45 % : pas clair. Le sujet change aussi : un bon chiffre sera un signe, pas une preuve.
+**Pari :** 38 % encore là à 7 s (Courrières : 32 %, Londres : 29 %, Tromelin : 23 %), et garder au moins 45 % à 5 s. À lire à 48 h, avec au moins 600 vues. Le sujet change aussi : un bon chiffre sera un signe, pas une preuve.
 
-**Vrai :** brouillard mêlé de fumée du 5 au 9 décembre 1952 ; moins d'un mètre de visibilité par endroits ; dans certains quartiers, on ne voyait plus ses pieds ; des conducteurs roulaient encore, phares allumés, tête à la fenêtre ; les parents devaient garder les enfants à la maison, en partie de peur qu'ils se perdent.
-**Inventé :** toi, le petit frère, la main lâchée, son cri, la voiture, le dilemme. Écrire « Personnages inventés » dans la description.
-**Ne pas dire :** le nombre de morts (débattu), ce qui arrive au frère, que les gens suivaient les murs (seulement des commentaires de lecteurs), que les bus roulaient vite (ils étaient guidés à pied).
-**Sources ouvertes :** [Historic England](https://heritagecalling.com/2022/12/01/the-great-smog-of-london-1952) ; [History](https://www.history.com/articles/the-killer-fog-that-blanketed-london-60-years-ago)
+**Vrai (pages lues par le chasseur le 30/12) :** gel à partir du 6 janvier 1709, blé d'hiver détruit, orge semée au printemps.
+**Inventé :** toi, ta mère, le sac caché, « un mois », « partagé en deux, il ne sauve personne », sa phrase, le dilemme. Écrire « Hiver réel, personnages inventés » dans la description.
+**À relire avant la voix :** les 2 premières pages ci-dessous. Elles n'ont pas pu être rouvertes aujourd'hui (accès refusé à l'outil). Si c'est encore impossible, prendre le Titanic, relu aujourd'hui.
+**Ne pas dire :** que l'orge a sauvé des gens (cela répond au dilemme), un nombre de morts, « en janvier » (la scène est au printemps).
+**Sources :** [Météo-France](https://meteofrance.com/magazine/meteo-histoire/meteo-fait-histoire/le-grand-hiver-1709) ; [témoignages d'époque](https://fr.geneawiki.com/wiki/Le_Grand_Hiver) ; [Monahan, Lyon](https://core.ac.uk/download/159556541.pdf)
 
 **Scènes** (caler sur la voix)
 | Voix | Image / transition | Bruitage | Jeu |
 |---|---|---|---|
 | Où vas-tu naître… | Globe, aiguille, menace géante | tics de roue serrés | mystérieux |
-| Tu ne vois plus tes pieds ! | Le globe tourne encore, brume qui monte, puis arrêt | tics plus bas, choc et cloche | inquiet |
-| À Londres… | LONDRES en grand, bandeau « DÉCEMBRE 1952 », rue avalée / zoom | souffle sourd | net, sûr |
-| Ton petit frère te lâche la main ! | Gros plan, les deux mains se séparent / coupe | coup sec, silence de 0,3 s | choqué |
-| Tu tends le bras… | Ta main dans le gris, vide / coupe | tissu, souffle | plus bas |
-| Il crie ton nom… | Petite silhouette floue au loin / fouet | cri étouffé | tendu |
-| Une voiture gronde tout près ! | Deux phares pâles, sans dire de quel côté / coupe | moteur grave qui monte | pressé |
-| S'il court… | Son pied se lève / coupe | cœur | tendu |
-| S'il reste… | Ses pieds immobiles, la lumière grandit / zoom | cœur plus fort | tendu |
-| Tu lui cries quoi… | Toi, bouche ouverte, les 2 choix écrits / iris | moteur, puis silence net | même force pour les deux |
+| Ta mère meurt de faim ! | Le globe ralentit, arrêt sur la France, « FRANCE » en grand | tics plus lents, choc, cloche | grave |
+| Et tu lui caches un sac de graines ! | Tes mains poussent le sac sous la paille / coupe | paille, souffle retenu | honteux, rapide |
+| Dehors, le gel a tué le blé. | Champ noirci, bandeau « PRINTEMPS 1709 » / zoom | vent, tige qui casse | sec |
+| Assez pour la nourrir un mois. | Un bol, ta mère assise, très fatiguée / coupe | bois, cuillère | doux |
+| Ou assez pour semer… | Une main ouverte au-dessus du sillon / fouet | grains qui tombent | espoir |
+| Partagé en deux… | Le sac coupé en deux petits tas / coupe | coup sec | dur |
+| Ta mère trouve le sac. | Sa main soulève la paille / secousse | paille, silence de 0,4 s | choqué |
+| Sème, je tiendrai. | Gros plan, elle sourit à peine / zoom lent | cœur, vent très bas | chuchoté |
+| Tu la nourris… ou tu sèmes ? | Toi, sac au milieu : bol à gauche, champ à droite, 2 choix écrits / iris | cœur, puis silence net | même force pour les deux |
 
-Mots forts : pieds, Londres, lâche, personne, crie, roues, bouge. « Tu » est toujours le même personnage. L'image ne montre jamais d'où vient la voiture : cela donnerait la réponse.
+Mots forts : mère, faim, caches, gel, mois, personne, sème. Montrer la fatigue, jamais un corps très maigre. L'image ne penche vers aucun choix.
 
-## 3 SCRIPTS D'AVANCE (réécrits le 31/12 après l'avis du spectateur, pas renotés)
+## 3 SCRIPTS D'AVANCE (réécrits le 01/01 après l'avis du spectateur, pas renotés)
 
-### 1. Tromelin, 1761 : l'île des oubliés (jamais traité, ton digne)
-Statut : UTILISÉ le 31/12/2026 (épisode 7, `episodes/07-tromelin`). Prochain : Courrières, plus bas.
-Sur le globe : **LE BATEAU PART SANS TOI**
-> Où vas-tu naître, cette fois ? Le bateau part sans toi ! Sur un îlot, en plein océan Indien ! Vous êtes quatre-vingts, arrachés à Madagascar pour être vendus. Les marins ont promis de revenir. Mais l'horizon reste vide, jour après jour. Tes amis poussent un radeau vers les vagues ! La terre est à cinq cents kilomètres. Il reste une seule place, et ils partent maintenant. Réponds en commentaire : tu montes… ou tu attends le bateau promis ?
+### 1. Titanic, 1912 : trop grand pour monter (jamais traité, le mieux vérifié)
+Sur le globe : **TROP GRAND POUR MONTER** ; lieu écrit : « TITANIC, 1912 »
+> Où vas-tu naître, cette fois ? Tu es trop grand pour monter ! Et ton petit frère a disparu ! Le bateau penche, l'officier bloque le canot : treize ans, c'est trop vieux ! Ton père hurle, et on te laisse passer. Là, tu entends ton frère crier, juste sous le pont ! Mais le canot descend dans une minute. En commentaire, tu fais quoi : tu gardes ta place… ou tu cours le chercher ?
 
-442 caractères, environ 24 s.
-- **Changé :** le radeau ne prend plus l'eau (le choix était trop facile) ; une seule place, départ maintenant.
-- **Vrai :** naufrage de l'Utile le 31 juillet 1761 ; 80 Malgaches laissés avec une promesse de retour ; vers 1763, 18 partent en radeau, sort non indiqué dans les sources ; sauvetage le 29 novembre 1776, 7 femmes et un bébé de 8 mois.
-- Garder les « 15 ans » hors de la vidéo et de la description : ils répondent au dilemme.
-- **Inventé :** les amis, la dernière place, le moment du choix.
-- **Scènes :** globe ; voile qui s'éloigne ; îlot vu du ciel ; groupe sur le sable ; main levée du marin ; horizon vide ; radeau poussé ; mer immense ; toi entre radeau et feu.
-- **Bruitages :** eau, vent, frappe, cœur, silence.
-- **Sources :** [journal d'exposition, TAAF et Inrap](https://taaf.fr/content/uploads/2019/09/Le-petit-journal-Tromelin.pdf) ; [dossier Inrap](https://www.inrap.fr/sites/inrap.fr/files/atoms/files/dp_-_expo_tromelin.pdf)
+379 caractères, environ 26 s.
+- **Changé :** le frère est tout près et on l'entend. Avant, aller le chercher semblait perdu d'avance, donc choix trop facile.
+- **Vrai (2 pages relues le 01/01) :** John Ryerson, 13 ans, d'abord refusé au canot 4 par l'officier Lightoller ; son père proteste, l'officier cède ; canot descendu à 1 h 55.
+- **Incertain :** la phrase de l'officier (« plus de garçons »), racontée comme une anecdote : ne pas la citer.
+- **Inventé :** le petit frère perdu, son cri, la minute, le choix. Ne pas donner le nom, ni le sort du père.
+- **Scènes :** globe ; main d'officier qui barre ; petite chaussure seule ; pont qui penche ; père qui crie ; toi dans le canot ; escalier noir ; cordes qui filent ; toi entre canot et escalier.
+- **Bruitages :** grave, eau, cordes, bois, cri étouffé, cœur, silence.
+- **Sources :** [Encyclopedia Titanica](https://encyclopedia-titanica.org/john-borie-ryerson-1928.html) ; [Tim Maltin](https://timmaltin.com/2019/04/19/men-boys-lifeboats-titanic/)
 
-### 2. Courrières, 1906 : vingt jours dans le noir (jamais traité, ton digne)
-Statut : UTILISÉ le 01/01/2027 (épisode 8, `episodes/08-courrieres`). Prochains : France 1709 (dilemme à réécrire) ou Halifax, puis Paris 1910.
-Sur le globe : **ILS TE CROIENT MORT**
-> Où vas-tu naître, cette fois ? Là-haut, on te croit déjà mort ! Dans une mine, au nord de la France ! Ton père serre ta main dans le noir. Vous marchez depuis des jours, sans lumière. Enfin, tu sens un filet d'air frais ! Mais ton père tombe, et tu ne peux pas le porter. Il te souffle : pars sans moi. Si tu pars, tu risques de ne jamais le retrouver. Tu fais quoi, en commentaire : tu restes avec lui… ou tu pars chercher la sortie ?
+### 2. Paris, janvier 1910 : la grande crue (jamais traité, idée du Dénicheur)
+À garder de préférence pour le 28 janvier (jour du maximum). Sur le globe : **L'EAU SORT DU SOL**
+> Où vas-tu naître, cette fois ? L'eau sort du sol ! Et ta grand-mère ne peut plus marcher ! L'eau glacée touche déjà son matelas. Tu veux la monter à l'étage… Crac ! L'escalier s'effondre ! Dehors, deux planches mènent encore à la rue. À deux, elles risquent de casser. Une barque approche, mais elle s'arrête à chaque fenêtre ! Écris vite ton choix : tu la portes sur les planches… ou vous attendez la barque ?
 
-435 caractères, environ 24 s.
-- **Changé :** tu es l'enfant, plus le père (« naître » avec un fils sonnait faux) ; on ne peut pas le porter ; il te dit de partir.
-- **Vrai (pages lues le 30/12) :** explosion le 10 mars 1906, 1 099 morts ; 13 mineurs ressortent vivants le 30 mars, après 20 jours. Un père et son fils parmi eux : une seule source.
-- **Inventé :** le père qui tombe, sa phrase, l'air frais, le risque de le perdre.
-- Ne pas parler de la faute de la compagnie. Ne pas dire dans la description qu'ils ont survécu.
-- **Scènes :** globe ; galerie effondrée ; deux silhouettes à tâtons ; marques sur le bois ; poussière qui bouge ; le père à terre ; sa main ; galerie à gauche, père à droite.
-- **Bruitages :** grave, gouttes, pas, souffle, cœur, silence.
-- **Sources :** [Wikipédia](https://en.wikipedia.org/wiki/Courri%C3%A8res_mine_disaster) ; [récit de M. Sennegond](https://tholance-sennegond.123.fr/courrieres.pdf)
+410 caractères, environ 28 s.
+- **Changé :** l'attente devient dangereuse (l'eau touche le matelas) ; monter à l'étage est impossible.
+- **Vrai :** maximum de 8,62 m le 28 janvier ; eau propagée par le métro et les égouts ; passerelles ; 300 canots pliables ; 20 000 immeubles inondés.
+- **Inventé :** la grand-mère, l'escalier qui s'effondre, les planches trop faibles, la barque lente. Aucune maison effondrée n'est prouvée : ne pas le présenter comme vrai. Ne pas donner de bilan humain.
+- **Scènes :** globe ; eau entre les pavés ; lit au rez-de-chaussée ; main dans l'eau ; escalier qui casse ; rue devenue rivière ; planches ; barque au loin ; toi, elle sur ton dos.
+- **Bruitages :** eau, bois qui craque, vent, rame, cœur, silence.
+- **Sources :** [Archives de Paris](https://archives.paris.fr/_depot_ad75/_depot_arko/articles/1847/dossier-enseignants-crue-de-1910-une-societe-face-aux-risques-_doc.pdf) ; [Météo-Paris](https://www.meteo-paris.com/actualites/il-y-a-110-ans-la-crue-centennale-de-la-seine-inondait-paris-30-janvier-2020)
 
-### 3. Halifax, 1917 : le dernier message (jamais traité, le plus faible : début confus selon le spectateur)
-Sur le globe : **NE REGARDE PAS CE FEU**
-> Où vas-tu naître, cette fois ? Ne regarde pas ce feu ! À Halifax, un bateau brûle dans le port ! Toi, tu es à la gare, et ta petite sœur regarde depuis le quai. Un marin hurle : ce bateau est plein d'explosifs ! Au même moment, un train approche ! Trois cents passagers roulent vers le port. Tu as le temps pour une seule chose. Ton choix en commentaire : tu cours chercher ta sœur… ou tu préviens le train ?
+### 3. Paris, 1897 : le cinéma en feu (jamais traité, BLOQUÉ pour l'instant)
+**Ne pas publier avant février, et le relire avant.** Une foule coincée dans un incendie rappelle trop Crans-Montana (1er janvier 2026), dont c'est l'anniversaire aujourd'hui. Même règle pour le métro Couronnes.
+Sur le globe : **LE CINÉMA PREND FEU**
+> Où vas-tu naître, cette fois ? Le cinéma prend feu ! Et la main de ta sœur glisse de la tienne ! Tu la rattrapes. Tout le monde court vers la même porte. Ça pousse, des gens tombent, mais quelques-uns passent encore ! Derrière vous, une cour presque vide, avec des murs partout. Vous n'aurez le temps que pour un seul essai. Toi et ta sœur, en commentaire : la porte avec la foule… ou la cour ?
 
-408 caractères, environ 22 s.
-- **Changé :** une petite sœur en danger ; on sait tout de suite où tu es ; un seul des deux choix possible.
-- **Vrai :** 6 décembre 1917, le Mont-Blanc brûle environ 20 minutes et explose vers 9 h 05. Des badauds regardent sans connaître le danger. Un marin prévient la gare. Vincent Coleman part, puis revient envoyer un message. Environ 300 personnes dans le train.
-- **Incertain :** si son message a arrêté le train. Ne jamais dire « il a sauvé 300 personnes ». Ne pas citer son nom ni donner son choix.
-- **Inventé ou simplifié :** la sœur, le quai, le cri exact, le train au même moment.
-- **Scènes :** globe ; navire en feu ; foule de dos ; gare ; sœur sur le quai ; marin à la porte ; caisses ; phare du train ; horloge ; toi entre rue et télégraphe.
-- **Bruitages :** feu, foule, porte, télégraphe, train, cœur, silence.
-- **Sources :** [Maritime Museum, Coleman](https://maritimemuseum.novascotia.ca/stories/vincent-coleman-and-halifax-explosion) ; [Maritime Museum, explosion](https://maritimemuseum.novascotia.ca/what-see-do/halifax-explosion/halifax-explosion-infosheet) ; [CBC](https://www.cbc.ca/lite/story/1.4425343) ; [History](https://www.history.com/this-day-in-history/december-6/the-great-halifax-explosion)
+394 caractères, environ 27 s.
+- **Changé :** la porte reste possible ; la sœur vient avec toi dans les deux cas.
+- **Vrai (pages lues par le chasseur) :** Bazar de la Charité, feu parti d'un projecteur de cinéma ; sorties devant ; cour derrière.
+- **Inventé :** la sœur, « un seul essai ». Ne pas révéler la fenêtre de l'hôtel voisin : cela répond au dilemme. Ne rien montrer de dur.
+- **Scènes :** globe ; projecteur ; deux mains ; foule de dos ; porte étroite ; cour vide ; mur haut ; vous deux au milieu.
+- **Bruitages :** projecteur, feu, foule, cœur, silence.
+- **Sources :** [Wikipédia](https://en.wikipedia.org/wiki/Bazar_de_la_Charit%C3%A9) ; [Bonjour Paris](https://bonjourparis.com/history/the-bazar-de-la-charite-the-tragic-true-story-behind-the-tv-series/)
+
+**Déjà utilisés :** Londres (ép. 6), Tromelin (7), Courrières (8). Textes dans `episodes/`, sources dans l'historique de ce fichier.
 
 ## Idées en réserve
-**France, printemps 1709, après le Grand Hiver (idée du Dénicheur, script prêt, réécrit, pas renoté)**
-> Où vas-tu naître, cette fois ? Une main plonge dans ton sac ! En France, après un hiver terrible ! Tu bondis, et tu attrapes un poignet ! C'est ta petite sœur, et elle a faim. Mais ce sont vos dernières graines. Le gel a tué le blé dans les champs. Elle te souffle : juste une poignée, s'il te plaît. Si vous mangez tout, rien ne poussera. Et la moitié ne suffira pas. Tu manges le sac… ou tu le sèmes ?
+**Halifax, 6 décembre 1917 : « CE BATEAU VA EXPLOSER »** (sorti du stock le 01/01, 5/10)
+> Où vas-tu naître, cette fois ? Ce bateau va exploser ! Ta petite sœur le regarde brûler ! Dans ce port du Canada, elle ne se doute de rien. Et elle est trop loin pour t'entendre. Tu sors de la gare en courant ! Mais un train arrive, avec trois cents personnes ! Toi seul peux leur envoyer un message. Tu n'as le temps que pour une seule chose. En commentaire, tu préviens qui : ta sœur… ou le train ?
 
-403 caractères, environ 24 s (estimation au débit de l'épisode 4).
-- **Vrai (pages lues par le chasseur) :** gel à partir du 6 janvier, blé d'hiver détruit, orge semée au printemps. Un témoin du Bugey écrit le 1er mars que le laboureur « mange par nécessité le blé qu'il devait donner à la terre » (à relire sur la page). À Lyon, il a d'abord été interdit de ressemer, jusqu'au 23 avril.
-- Le choix se passe au printemps, pas en janvier, et le sac contient de l'orge. Ne pas dire que l'orge a sauvé des gens : cela répond au dilemme. Sœur et sac inventés.
-- **Sources :** [Météo-France](https://meteofrance.com/magazine/meteo-histoire/meteo-fait-histoire/le-grand-hiver-1709) ; [Monahan, Lyon](https://core.ac.uk/download/159556541.pdf) ; [témoignages d'époque](https://fr.geneawiki.com/wiki/Le_Grand_Hiver)
+- À réparer : « 300 contre 1 » paraît truqué, et on ne sait pas comment prévenir la sœur. Ne pas dire que le message a arrêté le train (incertain), ne pas citer Coleman. [Maritime Museum](https://maritimemuseum.novascotia.ca/stories/vincent-coleman-and-halifax-explosion) ; [CBC](https://www.cbc.ca/lite/story/1.4425343)
 
-- Spectateur, 31/12 : 6,5/10. « Lui donner une poignée et semer le reste » casse le dilemme : à réécrire avant usage.
+**Nouvelle idée du 01/01 (pages lues par le chasseur)**
+- **Martinique, 7 mai 1902 : « IL PLEUT DES CENDRES ».** Ta mère refuse de quitter la ville. Fin trop connue, proche de Pompéi. [Futura](https://www.futura-sciences.com/planete/actualites/volcan-il-y-120-ans-plus-grande-catastrophe-volcanique-xxe-siecle-98374/) ; [RCI](https://rci.fm/martinique/infos/Culture/Eruption-du-8-mai-1902-la-tragedie-aurait-pu-etre-evitee)
+- Couronnes 1903 (ci-dessous) : le remboursement n'a été lu que sur un seul site, la RATP n'en parle pas. À confirmer.
 
 **Nouvelles idées du 31/12 (pages lues par le chasseur, proches et dilemmes inventés)**
 - **Pays-Bas, 1er février 1953 : « LA DIGUE VIENT DE CÉDER ».** Un batelier met son bateau de 18 m en travers du trou. « Tu fonces avec ton fils à bord… ou tu perds des minutes à le faire descendre ? » La manœuvre n'a qu'une source. À garder pour le 1er février. [Dutch Genealogy](https://www.dutchgenealogy.nl/why-the-little-dutch-boy-never-put-his-finger-in-the-dike) ; [musée Watersnood](https://watersnoodmuseum.nl/en/stories/the-grendel-holland-the-hollandsche-ijselkering)
@@ -150,7 +148,14 @@ Sur le globe : **NE REGARDE PAS CE FEU**
 | 31/12 | Chasseur d'idées | Londres utilisable, pas les murs ; préfère ensuite la digue de 1953 | à lire |
 | 31/12 | Scénariste | Londres d'abord ; choix refait : courir ou ne plus bouger | à lire |
 | 31/12 | Spectateur (à l'aveugle) | Londres 7, Tromelin 6,5, Courrières 6,5, France 1709 6,5, Halifax 6, Irlande 6. Lassé par « Soudain » et « Dis-le en commentaire » répétés | à lire |
+| 01/01 | Analyste | Chute commune de 5 à 7 s. Après le globe : danger en 2 s, sans dire le lieu. Viser 38 % à 7 s | à lire |
+| 01/01 | Chasseur d'idées | Cinéma en feu 1897 d'abord, puis Couronnes, Titanic, Paris 1910, Martinique | à lire |
+| 01/01 | Scénariste | Halifax d'abord, puis France 1709, Paris 1910 | à lire |
+| 01/01 | Spectateur (à l'aveugle) | France 1709 7 (ouverture 5), Titanic 7 (7), cinéma 6 (8), Paris 6 (6), Halifax 5 (7). Lassé par les petites sœurs, les petits frères et « en commentaire » | à lire |
 
+- Décision du chef, 01/01 : France 1709, seul choix où le spectateur hésite vraiment. Son ouverture, jugée faible, est réécrite (la faim et le mensonge d'abord). L'idée de la vache du scénariste n'est pas gardée : aucune source. Incendies parisiens repoussés, par respect.
+- Grok Bot et Muse, 01/01 : pas de question, pas nécessaire.
+- Qui avait vu juste ? Toujours impossible à dire : aucune vidéo encore en ligne n'a 48 h. Premiers signes : le spectateur notait Courrières 6,5 et Londres 7, et Courrières retient mieux pour l'instant.
 - Décision du chef, 31/12 : Londres, seul choix vraiment partagé. « Tu suis le mur » supprimé (mou et mal prouvé), « Soudain » retiré partout, appel à commenter différent dans chaque script. Réécrit une fois, pas renoté.
 - Grok Bot et Muse, 31/12 : pas de question, pas nécessaire.
 - Strasbourg, premiers signes (pas un verdict) : le spectateur lui donnait 8, le pari de 45 % à 5 s est mal parti (36 %).
@@ -159,9 +164,9 @@ Sur le globe : **NE REGARDE PAS CE FEU**
 - **Qui avait vu juste ? Impossible à dire.** Gévaudan a 0 vue, et les épisodes 1 à 3 ne sont plus publics.
 - Grok Bot et Muse : pas de question aujourd'hui, pas nécessaire.
 
-## Blocages au 31/12, 12 h
-- **ElevenLabs : 259 et 23 crédits, donc 0 épisode possible** (retour fin janvier). Pas bloquant : la série utilise la voix gratuite Chatterbox.
-- Windsor : accessible. Rien d'autre ne bloque.
+## Blocages au 01/01, 12 h
+- **ElevenLabs : 259 et 23 crédits, donc 0 épisode possible** (retour les 24 et 28 janvier). Pas bloquant : la série utilise la voix gratuite Chatterbox.
+- Windsor : accessible. Données en cache, pas de rafraîchissement à la demande avec l'offre actuelle.
 
 ## IDÉE DU DÉNICHEUR (2027-01-01), pour « Où tu naîtra »
 Détails dans VEILLE.md. Faits NON vérifiés, 2 sources à lire avant le script.
