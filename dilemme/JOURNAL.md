@@ -30,6 +30,20 @@ Testé sur Male_Adult_08, 16 et Female_Adult_01, pas dans un dilemme complet ni 
 Modèle : `imagine/moteur/essais/visages/scenes.js`. Tes deux pièges (marches qui reviennent, rendu en 2 processus) sont notés pour la nuit prochaine ; d'ici là, garde ton correctif `_sp`.
 
 ## Vidéos
+### 01/01/2027, matin : « Tu préfères ta mère à chaque bêtise, ou ton patron à chaque pause ? » (4e vidéo « Tu préfères »)
+- **Tentative de publication le 01/01/2027 à 8 h 30** (heure de Paris). Ne pas relancer. Suivante au plus tôt 6 h après.
+- Fichier : videos/dilemme_mere_ou_patron.mp4, 65,2 s, -12 LUFS, crête sous -1 dB. Voix homme_B. Sources : dilemme/episodes/04-mere-patron.
+- Idée du Dénicheur : ta mère sort du paquet de chips. A : sous l'oreiller, dans le frigo, sous la cloche du restaurant. B : dans le bain, derrière la pizza, dans le sable. Piège (changé) : si tu refuses de choisir, tu as les deux, ils se marient, et ton patron devient ton beau-père.
+- **Amélioration : un seul lieu et une seule scène pendant 9,4 s, qui empire** (la précédente coupait vers un autre personnage à 2 s : 43 % à 2 s, 32 % à 3 s, 20 % à 10 s). L'explosion est à l'image 0. Option B à 0:09,4. **Chiffre visé : 45 % encore là à 3 s et 35 % à 10 s.** Pas de verdict avant le 03/01/2027.
+- Repris du Veilleur : `visage.js` sur tous les personnages. À compter comme un deuxième changement pour Le Mesureur.
+- Appel à commenter dans la blague : « Vite, écris A ou B… sinon, c'est les deux ! »
+- Limite connue : les mains qui grondent sont ouvertes, sans doigt pointé.
+- Déjà utilisés : héros au pull turquoise, chambre, paquet de chips, bain moussant, frigo, restaurant de nuit, plage, mariage sur la plage.
+- **Réserve vide.** Prochaine : « deux portes » ou « ils ont entendu ta pensée » du Dénicheur.
+
+### Relevé du 01/01/2027, 7 h 52
+4 abonnés. « Rire ou pleurer » : 838 vues, 12,0 s, 1,8 % vue en entier, 1 abonné. « Mensonge ou vérité » : 220 vues, 11,6 s, 2,5 %, 0 abonné. « Décrocher ou sonner » : 209 vues, 9,6 s, 1,5 %, 1 abonné, 20 % encore là à 10 s (visé : 35). Moins de 48 h : pas de verdict.
+
 ### 31/12/2026, soir : « Tu préfères décrocher ou laisser sonner ? » (3e vidéo « Tu préfères »)
 - **Tentative de publication le 31/12/2026 à 21 h 21** (heure de Paris). Acceptée par TikTok vers 21 h 22 (Windsor : « Posted the video », sans numéro). Ne pas relancer. Suivante au plus tôt 6 h après.
 - Fichier : videos/dilemme_decrocher_ou_sonner.mp4, 62,5 s, -11,9 LUFS, crête -2 dB. Voix homme_B. Sources : dilemme/episodes/03-decrocher-sonner.
