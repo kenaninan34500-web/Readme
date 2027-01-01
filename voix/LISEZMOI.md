@@ -48,6 +48,8 @@ Narrateur `homme_A` : une ligne sur deux environ sort au-dessus de 220 Hz. Chang
 
 Mesuré le 01/01/2027 (atelier La Hajj) : avec le modèle 1.7B, `homme_A` n'avait sorti aucune phrase après 8 min, faute de mémoire (disque saturé). `Qwen/Qwen3-TTS-12Hz-0.6B-Base` en bfloat16, avec `m.model.speech_tokenizer.model.float()` et un décodage sans mkldnn : 7 phrases en moins de 4 min, même référence, toutes comprises. La Hajja sort parfois vers 155 Hz : remontée de 2,5 demi-tons au maximum dans `07-allo/assemble.py`. « Chut ! » est mal prononcé : écrire « Silence ! ».
 
+Mesuré le 01/01/2027, 14 h 21 (atelier La Hajj) : 20 répliques en 24 min, par paquets de 2, toutes bonnes. « pulls » est entendu « poules » : changer de mot. Transcrire un fichier avec le venv de qwen-tts échoue (version de `av`) : lire le son avec `librosa.load(f, sr=16000)[0]` et donner ce tableau à faster-whisper.
+
 ## Ancienne méthode, gardée pour mémoire : La Hajja et le hajj (connecteur Soundza, outil generate_speech, language "fr", modèle gemini)
 Sons attendus : `lahajj/hajja_validee.mp3` et `lahajj/hajj_validee.mp3`. Garder ces descriptions mot pour mot, et changer seulement la dernière phrase (le jeu de la réplique) :
 - Hajja : "Elderly Algerian grandmother, about 72, speaking French with a natural authentic Maghrebi accent and rolled r. Warm, raspy, mischievous. Slow and menacing at first, shouts the three, bursts out laughing, then very tender."

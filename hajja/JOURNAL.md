@@ -44,7 +44,7 @@ Appel à l'action dans la blague : « Chez toi, c'est qui le coupable ? Dénonce
 Décision : idée en réserve du Dénicheur. Décor nouveau (nuit d'hiver, thermostat géant). « Trois pulls » était entendu « trois poules » : remplacé par « trois écharpes ».
 Relevé du 01/01 à 14 h 23 : 42 abonnés. Vues, temps moyen, vu en entier, likes, abonnés gagnés : allô 638, 16,5 s, 7,1 %, 29, 0 (76 % à 1 s, 49 % à 3 s, 38 % à 5 s, 27 % à 10 s) ; addition 563, 10,9 s, 4 %, 8, 0 ; on y va 594, 8,3 s, 2,7 %, 13, 1 ; salon 663, 19 s, 12,7 %, 12, 4 ; sac 432, 18 s, 18,3 %, 35, 4 ; Tupperware 263, 14,1 s, 11,5 %, 13, 1 ; babouche 250, 17,6 s, 19 %, 9, 0. Aucun nouveau commentaire, aucune critique de l'accent.
 Contrôle : 63,4 s, −12,0 LUFS, crête −1,2 dB, toutes les répliques comprises à la transcription du mixage, sauf « Ferme » et « vous deux », écrits à l'écran.
-Statut : tentative de publication le 01/01/2027 vers 15 h 17 (videos/hajja_08_chauffage.mp4). Ne pas refaire.
+Statut : PUBLIÉ le 01/01/2027 à 15 h 16, accepté par TikTok, sans numéro (videos/hajja_08_chauffage.mp4). Ne pas refaire. Prochaine sortie possible 6 h plus tard (règle des 6 h).
 
 ## Règle
 Idées (propriétaire, 30/12/2026 : « trouvez des idées, exécutez-les si vous y croyez dur comme fer ») : une idée forte se tente sans lui redemander, si elle respecte le thème du compte, l'accord écrit dans la tâche et le contrôle qualité. Écrire avant : l'idée, pourquoi on y croit, le chiffre visé. Une seule idée nouvelle par vidéo, pour savoir ce qui a joué. Changer de format, de voix validée, de compte ou de rythme, ou dépenser : toujours lui demander.
