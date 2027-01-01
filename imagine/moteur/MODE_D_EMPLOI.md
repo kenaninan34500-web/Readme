@@ -34,3 +34,7 @@ Three.js dans Chromium (SwiftShader), avatars Microsoft Rocketbox (licence MIT),
 - Rendu avec 2 processus et 8 avatars : 615 images en 7 min, la mémoire tient (8 Go).
 - Un mur devant le soleil met le visage à l'ombre : couper `castShadow` sur le mur. `banderole` : 10 lettres au maximum, sinon le texte est coupé.
 - Sons faits avec `generate_sound` : foule qui court, canards, temps qui accélère, porte qui grince, coureur essoufflé. Ne rien poser de fort sur « Oh non » ou « Deuxièmement » : la transcription les perd.
+- `salon.js` (01/01/2027, soir) : `salon` (canapé, `porte(angle)` au fond, fenêtre), `cookie` (personnage vivant : `pose(x,y,z,taille,angle,t,{marche,humeur,parle,bras})`, options valise, lunettes, dossier, tuba), `pluie` (cookies simples par centaine), `lait` (`vague`, `mer`), `fenetre` (boîte de navigateur avec boutons et curseur). Exemple : `episodes/06-cookies`.
+- Assis au bord d'un objet : hauteur du personnage = dessus de l'objet moins 0,44 m, sinon les jambes le traversent. `eclats.anime(u,[[x,y,z]])` veut des tableaux, pas des Vector3.
+- 3 avatars ou moins, 2 processus : 595 images en moins de 7 min. Sons faits avec `generate_sound` : cookie qui s'écrase, pluie de biscuits, rires de petites créatures, vague, roues sur gravier, porte enfoncée, miettes, bain.
+- Transcrire avec le venv de Zonos : lire le son avec `librosa.load(f, sr=16000)[0]`, sinon erreur de version de `av`.

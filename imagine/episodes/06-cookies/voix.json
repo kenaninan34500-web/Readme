@@ -1,0 +1,10 @@
+{"voix":"gaspard","vitesse":1.14,"lignes":[
+["Si tu acceptes tous les *cookies*...",["emotions.happy=2","delivery.tempo=2"],0],
+["La plupart le font, c'est une *erreur* !",["emotions.surprised=2","delivery.tempo=2"],0],
+["Premièrement, ils débarquent chez *toi* !",["emotions.scared=2","delivery.tempo=1"],0],
+["Deuxièmement, ils savent *tout* sur toi !",["emotions.embarrassed=2","delivery.tempo=1"],0],
+["Troisièmement, ils te suivent *partout* !",["emotions.distressed=2","delivery.loud=1"],0],
+["Et là, tu cliques sur tout *refuser* !",["emotions.proud=2"],0],
+["Oh non, j'ai accepté le *lait* !",["emotions.fearful=2","delivery.tempo=1"],0],
+["Abonne-toi, c'est *sans* cookies !",["emotions.ecstatic=2","delivery.loud=1"],0]
+]}

@@ -30,6 +30,13 @@ Pièges : ne donner `mots` qu'à celui qui parle, et seulement ses mots à lui. 
 Modèle à copier : `imagine/moteur/essais/visages/scenes.js`. Vérifier la chaîne : `bash imagine/moteur/essayer.sh /tmp/essai visages`, 2 min.
 
 ## Vidéos
+### 01/01/2027, 3e vidéo : « Les cookies » (idée de l'atelier)
+- **Tentative de publication le 01/01/2027** vers 19 h 52 (6 h après la précédente). Ne pas relancer.
+- Fichier : videos/imagine_cookies.mp4, 20,2 s, -12 LUFS, crête -0,8 dB. Voix : Gaspard. Sources : imagine/episodes/06-cookies.
+- Texte : « Si tu acceptes tous les cookies… La plupart le font, c'est une erreur ! Premièrement, ils débarquent chez toi ! Deuxièmement, ils savent tout sur toi ! Troisièmement, ils te suivent partout ! Et là, tu cliques sur tout refuser ! Oh non, j'ai accepté le lait ! Abonne-toi, c'est sans cookies ! » Dernière image : la fenêtre « Accepter les cookies ? » revient, comme à la première, donc la vidéo boucle.
+- Pourquoi on y croit : tout le monde clique dessus chaque jour, et les vrais cookies font pour de vrai ce que font ceux d'Internet.
+- **Amélioration : les 2 premières secondes.** « Trop loin » perd 40 % des gens avant 2 s (80 % à 1 s, 60 % à 2 s), puis tient bien. Ici, un cookie géant s'écrase à 0,4 s, puis 0,8 s, 1,2 s et 1,6 s, et la première phrase finit à 1,8 s au lieu de 2,5. **Chiffre visé : 66 % encore là à 2 s, 57 % à 3 s** (60 et 52 pour « Trop loin »).
+- Gardé : durée de 20 s, première raison avant 4,3 s (3,7 s ici), appel dans la dernière blague. Décor neuf : salon. Pas vérifié : aucune oreille humaine sur le son.
 ### 01/01/2027, 2e vidéo : « Trop loin » (réserve n° 3 du Dénicheur, chute réécrite)
 - **Tentative de publication le 01/01/2027** vers 13 h 51 : acceptée par TikTok (Windsor : « Posted the video », sans numéro de vidéo). Ne pas relancer.
 - Fichier : videos/imagine_trop_loin.mp4, 20,5 s, -12 LUFS, crête -2,6 dB. Voix : Gaspard. Sources : imagine/episodes/05-trop-loin.
@@ -69,6 +76,7 @@ Modèle à copier : `imagine/moteur/essais/visages/scenes.js`. Vérifier la cha�
 - **La seule chose changée : le gag est à l'image dès la première image** (l'homme parle, on ne comprend rien), au lieu d'une mise en place. **Chiffre visé : temps moyen de 10 s** (les 3 vidéos d'avant : 6,7 à 8,4 s) et 12 % de vues en entier.
 
 ## Relevés
+**01/01/2027, 19 h 15** : 15 abonnés. « Trop loin » (5 h 25 après la sortie, provisoire) : 616 vues, **8,3 s de moyenne sur 20,5 (41 %, le meilleur du compte), 14,2 % en entier (record aussi)**, 10 likes, 0 partage, 0 abonné gagné. Courbe : 80 % à 1 s, 60 % à 2 s, 52 % à 3 s, 45 % à 5 s, 37 % à 7 s, 28 % à 10 s, 21 % à 15 s, 14 % à 20 s. Chiffres visés (30 % à 7 s, 22 % à 10 s) : dépassés pour l'instant. « Pas fâchée » : 647 vues, 6,2 s, 4 %, 53 likes. Les autres n'ont pas bougé.
 **01/01/2027, 13 h 15** : 15 abonnés. « Pas fâchée » (6 h 30 après la sortie, provisoire) : 644 vues, 6,2 s de moyenne (25,8 s), 3,9 % en entier, **53 likes (8 % des vues, le meilleur taux du compte)**, 0 partage, 0 abonné gagné. Courbe : 80 % à 1 s, 66 % à 2 s, 51 % à 3 s, 35 % à 5 s, 22 % à 7 s, 15 % à 10 s, 8 % à 20 s. Chiffre du Patron (35 % à 10 s) : pas atteint pour l'instant. « Cinq minutes » : 726 vues, 5,6 s, 3,2 %, 9 likes, 1 abonné. Les 5 autres n'ont pas bougé.
 **01/01/2027, 7 h 15** : 15 abonnés. Les 3 vidéos du 29/12 ont environ 58 h, les autres moins de 48 h : pas de verdict pour elles.
 | Vidéo | Durée | Vues | Temps moyen | Vu en entier | Likes | Partages | Abonnés gagnés |
