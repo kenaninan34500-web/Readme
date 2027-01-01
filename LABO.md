@@ -78,6 +78,7 @@ Sur le globe : **LE BATEAU PART SANS TOI**
 - **Sources :** [journal d'exposition, TAAF et Inrap](https://taaf.fr/content/uploads/2019/09/Le-petit-journal-Tromelin.pdf) ; [dossier Inrap](https://www.inrap.fr/sites/inrap.fr/files/atoms/files/dp_-_expo_tromelin.pdf)
 
 ### 2. Courrières, 1906 : vingt jours dans le noir (jamais traité, ton digne)
+Statut : UTILISÉ le 01/01/2027 (épisode 8, `episodes/08-courrieres`). Prochains : France 1709 (dilemme à réécrire) ou Halifax, puis Paris 1910.
 Sur le globe : **ILS TE CROIENT MORT**
 > Où vas-tu naître, cette fois ? Là-haut, on te croit déjà mort ! Dans une mine, au nord de la France ! Ton père serre ta main dans le noir. Vous marchez depuis des jours, sans lumière. Enfin, tu sens un filet d'air frais ! Mais ton père tombe, et tu ne peux pas le porter. Il te souffle : pars sans moi. Si tu pars, tu risques de ne jamais le retrouver. Tu fais quoi, en commentaire : tu restes avec lui… ou tu pars chercher la sortie ?
 
