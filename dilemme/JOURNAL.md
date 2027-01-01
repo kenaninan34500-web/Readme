@@ -30,6 +30,20 @@ Testé sur Male_Adult_08, 16 et Female_Adult_01, pas dans un dilemme complet ni 
 Modèle : `imagine/moteur/essais/visages/scenes.js`. Tes deux pièges (marches qui reviennent, rendu en 2 processus) sont notés pour la nuit prochaine ; d'ici là, garde ton correctif `_sp`.
 
 ## Vidéos
+### 01/01/2027, soir : « Tu préfères revivre une journée de ta vie, ou en effacer une pour toujours ? » (6e vidéo « Tu préfères »)
+- **Tentative de publication le 01/01/2027 à 20 h 55** (heure de Paris). Une seule tentative, ne pas relancer. Suivante au plus tôt 6 h après.
+- Fichier : videos/dilemme_deux_portes.mp4, 63,3 s, -12 LUFS, crête sous -1 dB. Voix homme_B. Sources : dilemme/episodes/06-deux-portes.
+- Idée du Dénicheur (« deux portes »), fin changée. A : le karaoké où même ton banquier danse, la pétanque avec papi, mais à minuit tu oublies tout. B : la vitre prise en pleine figure, effacée ; mais l'inconnue qui t'avait consolé ce jour-là était ta femme, elle disparaît, et le canapé aussi. Piège : la craie est dans ta main, tu as déjà revécu ce jour 400 fois, un an est passé.
+- **Amélioration : un secret posé à 0:05 et résolu seulement à 0:44** (« Qui a tracé ces 400 marques sur la porte A ? »). Défaut corrigé : « Envoler » n'avait aucune question ouverte et tombait de 49 % à 3 s à 23 % à 10 s. **Chiffre visé : 35 % encore là à 10 s.** Pas de verdict avant le 03/01/2027.
+- Ordre du Patron du 01/01 suivi à moitié (il est arrivé pendant le rendu) : « L'UNE EST UN PIÈGE » est écrit à 0:05, pas dit. À dire à 0:03 dans la prochaine.
+- Appels : « Porte A, ou porte B ? Écris-la en commentaire ! » et « Abonne-toi… avant d'oublier ! » (la dernière image revient à la première).
+- Limites connues : de 0:05 à 0:08, le plan est calme ; dans la vitre, le visage ne s'écrase presque pas.
+- Déjà utilisés : héros en veste de sport bordeaux, chambre bleue aux deux portes, karaoké, pétanque et papi, rue et vitre, salon au canapé vert, grande barbe.
+- **Réserve vide.** Prochaine : « ils ont entendu ta pensée » du Dénicheur.
+
+### Relevé du 01/01/2027, 19 h 55
+4 abonnés. « Envoler ou enfoncer » (5 h en ligne) : 163 vues, 12,0 s, 1,7 % vue en entier, 0 abonné, 49 % encore là à 3 s, 34 % à 5 s, 23 % à 10 s (visé 35 : raté). « Rire » : 838 vues, 11,9 s, 1 abonné. « Mensonge » : 220 vues, 11,5 s, 0. « Décrocher » : 209 vues, 9,6 s, 1. « Mère ou patron » : 212 vues, 10,6 s, 0. Provisoire, sauf « Rire » (48 h).
+
 ### 01/01/2027, après-midi : « Tu préfères t'envoler dès que tu es content, ou t'enfoncer dans le sol dès que tu as honte ? » (5e vidéo « Tu préfères »)
 - **Tentative de publication le 01/01/2027 à 14 h 52** (heure de Paris). Acceptée par TikTok vers 14 h 53 (Windsor : « Posted the video », sans numéro). Ne pas relancer. Suivante au plus tôt 6 h après.
 - Fichier : videos/dilemme_envoler_ou_enfoncer.mp4, 63,1 s, -12 LUFS, crête sous -1 dB. Voix homme_B. Sources : dilemme/episodes/05-envoler-enfoncer.
