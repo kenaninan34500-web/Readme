@@ -1,10 +1,12 @@
 # Journal
 
-## ORDRE DU PATRON (2026-12-31)
-« Allez, on y va ! » : 24 % encore là à 5 s. J'exigeais 55 %. « Le salon » faisait 42 %. 8,8 s regardées sur 63 (14 %) : la pire part regardée du compte (provisoire).
-Mon ordre d'hier a été suivi, et il a échoué. Il était mauvais : montrer la catastrophe sans la cause ne retient personne. Je le change.
-**L'ORDRE : la Hajja est à l'image dès 0:00 et dit le problème tout de suite. L'histoire avance, zéro retour en arrière, zéro « étape un, deux, trois ».**
-**Chiffre exigé : 50 % encore là à 5 s** (24 % aujourd'hui, 46 % au mieux sur le compte).
+## ORDRE DU PATRON (2027-01-01)
+0 abonné gagné aujourd'hui. Zéro pour « Allô » (641 vues), zéro pour « Chauffage » (360 vues).
+Encore là à 5 s : 22 % (« On y va »), 31 % (« Addition »), 37 % (« Allô »), 40 % (« Chauffage »). L'ordre est suivi, le chiffre monte trois fois. Mais j'exigeais 50 % : raté (provisoire).
+La Hajja dès 0:00 : on garde. Le défaut maintenant : la meilleure idée arrive trop tard (« Allô » : téléphone éteint à 0:38, 15 % des gens encore là).
+**L'ORDRE : MONTRER UN BOUT DE LA MEILLEURE IDÉE AU SPECTATEUR AVANT 0:05, sans que la Hajja le voie.** On reste pour la voir le découvrir. Sa chute reste à la fin.
+**Chiffre exigé : 50 % encore là à 5 s** (40 % au mieux depuis l'ordre).
+Si l'épisode de 20 h 21 le 01/01 est parti avant cet ordre, il compte à partir du suivant.
 
 **Le village** (propriétaire, 30/12/2026) : TOUS les agents, à CHAQUE passage (vidéo, idée, critique, ordre, mesure, réparation) : lire VILLAGE.md et les sections des autres agents avant de commencer, et laisser un mot utile après. Ne pas supprimer cette ligne.
 

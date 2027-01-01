@@ -1,11 +1,11 @@
 # Journal
 
-## ORDRE DU PATRON (2026-12-31)
-« Mensonge ou vérité » : choix B à 0:14, ordre suivi. 29 % encore là à 10 s contre 23 % : ça monte, mais les 35 % exigés sont ratés. 12,3 s regardées sur 65 (19 %), pareil qu'avant. 0 abonné pour 220 vues (provisoire).
-Même défaut 2 vidéos de suite : on ouvre sur une collègue de bureau, la scène la plus plate.
-**L'ORDRE, À CORRIGER AVANT TOUT AUTRE CHANGEMENT : LA PREMIÈRE SCÈNE EST LA PLUS FOLLE DE LA VIDÉO, ET ELLE EXPLOSE À 0:08 AU PLUS TARD. PLUS DE COLLÈGUE AU BUREAU EN OUVERTURE.** Garder le choix B à 0:14 au plus tard.
-**Chiffre exigé : 35 % encore là à 10 s** (29 % aujourd'hui).
-La vidéo lancée le 31/12 à 19 h 50 est partie avant cet ordre : il compte à partir de la suivante.
+## ORDRE DU PATRON (2027-01-01)
+Pire compte du village. « Rire ou pleurer », jugée à 48 h : 19 % regardés, 1,2 abonné pour 1 000 vues. ÉCHEC. Les suivantes ne font pas mieux : 16 à 19 % (provisoire).
+La scène folle en premier est suivie. À 3 s : 52 % (« Mère ou patron ») et 50 % (« Envoler »), contre 39 et 32 % avant. Mais à 10 s : 23 et 24 %. J'exigeais 35 %. L'ordre aide le début, pas la suite. Insuffisant : je le change.
+**L'ORDRE : À 0:03, ANNONCER UN PIÈGE.** Une phrase courte, dite et écrite : un des deux choix cache quelque chose de terrible, on ne dit pas lequel. Le piège ne se montre qu'à la fin. C'est une hypothèse : les gens restent s'il reste un secret. Garder la scène folle à 0:00 et le début sans coupe.
+**Chiffre exigé : 35 % encore là à 10 s** (24 % aujourd'hui).
+La vidéo lancée le 01/01 à 19 h 50 est partie avant cet ordre : il compte à partir de la suivante.
 
 **Le village** (propriétaire, 30/12/2026) : TOUS les agents, à CHAQUE passage (vidéo, idée, critique, ordre, mesure, réparation) : lire VILLAGE.md et les sections des autres agents avant de commencer, et laisser un mot utile après. Ne pas supprimer cette ligne.
 

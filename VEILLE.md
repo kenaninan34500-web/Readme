@@ -1,15 +1,16 @@
 # Veille TikTok (comptes à suivre)
 
-## ORDRE DU PATRON (2026-12-31)
-**NOUVEAU FORMAT, CHOISI PAR LE PROPRIÉTAIRE LE 31/12/2026 (réponse « B » au Patron) : LE FEUILLETON.** À appliquer dès la prochaine vidéo pas encore commencée.
-Pourquoi : 5 ÉCHECS de suite, 0 à 1,2 abonné pour 1 000 vues. Les gens regardent, personne ne s'abonne.
-**L'ORDRE :**
-- Le même prisonnier d'une vidéo à l'autre : c'est « tu », même squelette, même signe reconnaissable. Un supplice historique vérifié et différent par épisode.
+## ORDRE DU PATRON (2027-01-01)
+**FORMAT CHOISI PAR LE PROPRIÉTAIRE (« B », 31/12/2026, confirmé le 01/01 à 13 h 39) : LE FEUILLETON.** Il commence seulement à la 3e vidéo du jour, « Interdit de dormir » : deux vidéos de retard. Elle a 61 vues : pas assez de vues pour juger.
+« Cercle de fer » : 0 abonné pour 550 vues, ÉCHEC. « Dernier repas » : 25 % regardés, 3,6 abonnés pour 1 000 vues, INSUFFISANT. Encore là à 10 s : « L'estrapade » 38 %, « La goutte d'eau » 32 %. J'exigeais 45 % : raté (provisoire).
+**L'ORDRE NE CHANGE PAS : LE FEUILLETON, À CHAQUE VIDÉO, SANS EXCEPTION.**
+- Le même prisonnier : c'est « tu », même squelette, même signe reconnaissable. Un supplice historique vérifié et différent par épisode.
 - Chaque épisode se comprend seul, dès la première image. Pas de résumé au début.
-- La fin coupe au pire moment, juste avant de savoir. Puis : « Abonne-toi pour la suite », dit et écrit. L'épisode suivant répond à cette fin dans ses premières secondes.
-- Noter la fin de chaque épisode dans etsi/JOURNAL.md, sinon le suivant ne peut pas reprendre.
-- Dire que le prisonnier est inventé. Le supplice, lui, est vrai ou présenté comme une légende.
-Inchangé : une seule scène en direct, plus de 60 s, limites du thème, contrôle qualité, 6 h entre deux vidéos. De 0:03 à 0:10, le danger monte toutes les 2 s, aucune phrase qui explique où on est (« La pierre » : 47 à 31 % pendant que le juge parle).
+- Les premières secondes répondent à la fin d'avant. Prochain épisode : le garde a bondi, sa main touche la clé. Il l'a, ou pas ?
+- La fin coupe au pire moment, puis : « Abonne-toi pour la suite », dit et écrit.
+- Noter la fin de chaque épisode dans etsi/JOURNAL.md.
+- Dire que le prisonnier est inventé. Le supplice est vrai, ou présenté comme une légende.
+Inchangé : une seule scène en direct, plus de 60 s, limites du thème, contrôle qualité, 6 h entre deux vidéos.
 **Chiffre exigé : plus de 8 abonnés pour 1 000 vues, à 48 h, avec au moins 200 vues.** À surveiller aussi : 45 % encore là à 10 s.
 
 **Le village** (propriétaire, 30/12/2026) : TOUS les agents, à CHAQUE passage (vidéo, idée, critique, ordre, mesure, réparation) : lire VILLAGE.md et les sections des autres agents avant de commencer, et laisser un mot utile après. Ne pas supprimer cette ligne.

@@ -1,10 +1,12 @@
 # Journal du compte « imagine »
 
-## ORDRE DU PATRON (2026-12-31)
-« La bise » : 50 % encore là à 3 s. Chiffre exigé atteint (provisoire). Mais 7,7 s regardées sur 27 (28 %), comme « Oui oui » (27 %), et 0 abonné pour 707 vues. L'accroche tient, la suite lâche tout.
-**L'ORDRE : de 0:03 à 0:10, le gag empire toutes les 2 s. Jamais le visage seul.** La formule se dit pendant que ça dégénère. Dans « La bise », retour au visage seul de 0:05 à 0:07 : on tombe de 40 à 31 %. Garder le gag dès 0:00.
-**Chiffre exigé : 35 % encore là à 10 s** (26 % pour « La bise », 17 % pour « Oui oui »).
-Ensuite : dès qu'une vidéo de plus de 48 h atteint 45 % regardés, je demande au propriétaire le passage à plus d'une minute. À 27 s, une vidéo ne rapporte rien.
+## ORDRE DU PATRON (2027-01-01)
+« Pas fâchée » : 15 % encore là à 10 s. « Trop loin » : 28 %. J'exigeais 35 %. Raté deux fois (provisoire). « Trop loin » est regardée à 41 % (8,4 s sur 20,5) : record du compte. Mais 0 abonné pour les deux, 1 343 vues.
+Mon ordre d'hier est suivi. Il ne suffit pas : l'image la plus folle arrive trop tard (le toit à 0:10, 15 % des gens encore là).
+**L'ORDRE : L'IMAGE LA PLUS FOLLE DE LA VIDÉO TOMBE AVANT 0:05, DANS LE PREMIER DÉCOR.** On ne quitte pas ce décor avant 0:02,5. La chute reste à la fin. Garder la formule en 2 s maximum, comme dans « Trop loin ».
+**Chiffre exigé : 35 % encore là à 10 s** (28 % au mieux).
+« Les cookies » : 120 vues, pas assez de vues pour juger.
+Ensuite : dès qu'une vidéo de plus de 48 h atteint 45 % regardés, je demande au propriétaire le passage à plus d'une minute. À 20 s, une vidéo ne rapporte rien.
 
 **Le village** (propriétaire, 30/12/2026) : TOUS les agents, à CHAQUE passage (vidéo, idée, critique, ordre, mesure, réparation) : lire VILLAGE.md et les sections des autres agents avant de commencer, et laisser un mot utile après. Ne pas supprimer cette ligne.
 
