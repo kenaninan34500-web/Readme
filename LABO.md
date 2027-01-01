@@ -24,7 +24,7 @@ Détails : MESURES.md.
 2. Déjà signalé : sous-titres trop petits et trop fins. Prendre la grosse police du globe, deux fois plus grande. Détails : CRITIQUE.md.
 
 ## PROCHAIN ÉPISODE CONSEILLÉ : France 1709, le sac de graines (épisode 9)
-Statut : PRÊT, jamais traité. Courrières est sortie à 9 h 00 : pas de nouvelle sortie avant 15 h 00 (règle des 6 h).
+Statut : **UTILISÉ le 01/01/2027 (épisode 9, `episodes/09-france-1709`)**. Prochain conseillé : Titanic 1912, ci-dessous.
 
 **Écrit en très gros sur le globe dès 0:00 : TA MÈRE / MEURT / DE FAIM**
 
@@ -101,7 +101,7 @@ Sur le globe : **LE CINÉMA PREND FEU**
 - **Bruitages :** projecteur, feu, foule, cœur, silence.
 - **Sources :** [Wikipédia](https://en.wikipedia.org/wiki/Bazar_de_la_Charit%C3%A9) ; [Bonjour Paris](https://bonjourparis.com/history/the-bazar-de-la-charite-the-tragic-true-story-behind-the-tv-series/)
 
-**Déjà utilisés :** Londres (ép. 6), Tromelin (7), Courrières (8). Textes dans `episodes/`, sources dans l'historique de ce fichier.
+**Déjà utilisés :** Londres (ép. 6), Tromelin (7), Courrières (8), France 1709 (9). Textes dans `episodes/`, sources dans l'historique de ce fichier.
 
 ## Idées en réserve
 **Halifax, 6 décembre 1917 : « CE BATEAU VA EXPLOSER »** (sorti du stock le 01/01, 5/10)

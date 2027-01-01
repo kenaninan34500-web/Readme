@@ -12,6 +12,7 @@
 | 6 | 2026-12-31 15h12, compte « Où tu naîtra » ; Windsor confirme, sans numéro de vidéo | Londres 1952, le smog et le petit frère | 26 s | Londres, décembre 1952. Tu ne vois plus tes pieds… | à lire | à lire | à lire | à lire |
 | 7 | 2026-12-31 21h13, compte « Où tu naîtra » ; Windsor confirme, sans numéro de vidéo | Tromelin 1761, l'île des oubliés | 29 s | Une seule place sur le radeau… | à lire | à lire | à lire | à lire |
 | 8 | 2027-01-01 09h00, compte « Où tu naîtra » ; Windsor confirme, sans numéro de vidéo | Courrières 1906, le père dans la mine | 28 s | Courrières, 1906. Là-haut, on te croit déjà mort… | à lire | à lire | à lire | à lire |
+| 9 | TENTATIVE DE PUBLICATION le 2027-01-01 à 15h03, compte « Où tu naîtra » | France 1709, le sac de graines | 27 s | Ta mère meurt de faim, et tu lui caches un sac de graines… | à lire | à lire | à lire | à lire |
 
 ## Leçons
 - Provisoire (29/12, 15 min après publication, 61 vues) : 5,4 s regardées en moyenne sur 34 s. Les départs semblent arriver juste après le globe (fini à 4,6 s). À tester dans l'épisode 2 : globe raccourci et moment fort dès les premières secondes. À confirmer avec les chiffres complets.
@@ -117,6 +118,13 @@
 - Strasbourg et Londres n'avancent presque plus : 0 vue de plus depuis 9 h (données en cache).
 - **Aucune nouvelle leçon.** Tous les épisodes changent aussi de sujet, et les données sont trop jeunes.
 
+**01/01/2027, 14h58 (passage de 14 h 37). « Où tu naîtra » : 6 abonnés. @dilemme.de.ouf : 4 abonnés.** Aucun arrêt atteint.
+- Courrières (6 h, provisoire) : 537 vues, 8,3 s, vu en entier 8 %, 7 likes, 1 abonné ; encore là à 1 / 2 / 3 / 5 / 7 / 9 s / fin : 75 / 58 / 52 / 43 / 31 / 25 / 6 %. Le pari de 45 % à 5 s n'est pas gagné pour l'instant (43 %). Tromelin 606 vues, Londres 477, Strasbourg 519 : presque immobiles. Pas de verdict avant 48 h, pas de nouvelle leçon.
+- **Amélioration (épisode 9) : la phrase après le globe dure moins de 2 s (1,9 s) et ne dit pas le lieu.** « Et tu lui caches un sac de graines ! » ; « FRANCE » puis « PRINTEMPS 1709 » sont seulement écrits. Pourquoi : dans Courrières, la phrase de 3,3 s qui disait aussi le lieu tombe là où l'on perd du monde (43 à 31 % entre 5 et 7 s). C'est une piste, pas une preuve. **Chiffre visé : 38 % encore là à 7 s (Courrières : 31 %) et au moins 45 % à 5 s, avec au moins 600 vues.** Le sujet change aussi.
+- Texte retouché : « sème, je tiendrai » était entendu « s'aime » (le sens change), remplacé par « va semer, moi je tiendrai ». Appel : « dis-moi en commentaire, tu fais quoi ? », puis le dilemme finit la vidéo.
+- Faits relus le 01/01 (Météo-France et Geneawiki) : froid à partir du 6 janvier 1709, blés d'hiver détruits, orge ressemée au printemps. Dans la vidéo, rien ne dit que l'orge a sauvé des gens : cela répondrait au dilemme. La mère, le sac, « un mois » et le partage impossible sont inventés.
+- Contrôle : 98 % de concordance, -12,0 LUFS, crête -1,0 dB, 3,5 bruitages par seconde, aucun trou. Une correction faite (bulle trop large, un trou de son). Relu par l'agent seul (consigne d'économie du 30/12).
+
 ## Idées suivantes
 - Voir LABO.md : scripts prêts et idées en réserve
 - Versailles, côté domestiques
@@ -131,7 +139,7 @@
 | 4 (conseillé) | Danger dit 1 s plus tôt, juste après la question ; globe arrêté à 1,2 s, lieu écrit | 60 % encore là à 2 s et 50 % à 3 s (épisode 2 : 53 % et 48 %) | à lire |
 | 4 (en plus, demande du propriétaire) | Bruitages et dynamisme au maximum : 3,5 sons par seconde au lieu de 2,4, image qui pulse, recadrages | Temps moyen au-dessus de 45 % de la vidéo. Deux changements à la fois : on ne saura pas lequel a joué | à lire |
 | 5 (conseillé) | La menace est dite pendant que le globe tourne, à la place de 2 s de blanc | 45 % encore là à 5 s (Paris : 39 %), avec au moins 600 vues | à lire |
-| 9 (conseillé : France 1709) | Après le globe, une phrase de danger de 2 s au maximum, lieu seulement écrit | 38 % encore là à 7 s (Courrières : 32 %) et au moins 45 % à 5 s, avec au moins 600 vues | à lire |
+| 9 (France 1709, fait) | Après le globe, une phrase de danger de 1,9 s, lieu seulement écrit | 38 % encore là à 7 s (Courrières : 31 %) et au moins 45 % à 5 s, avec au moins 600 vues | à lire |
 | 8 (Courrières 1906, fait) | Le danger dit juste après le globe, le lieu ensuite (avis du Critique) | 45 % encore là à 5 s (Tromelin : 31 %), avec au moins 600 vues | à lire |
 | 7 (Tromelin 1761, fait) | Sous-titres presque deux fois plus gros, police du globe (ordre du Patron) | 45 % encore là à 5 s (Londres : 41 %), avec au moins 600 vues | à lire |
 | 6 (Londres 1952, fait) | La menace est écrite en très gros sur le globe dès 0:00 (ordre du Patron) | 45 % encore là à 5 s (Strasbourg : 36 %) et 70 % à 1 s (63 %), avec au moins 600 vues | à lire |
