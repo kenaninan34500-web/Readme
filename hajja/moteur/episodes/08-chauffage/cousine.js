@@ -1,0 +1,3 @@
+// la cousine Fatma : foulard vert, robe violette, sans lunettes
+const co=C.Hajja(smallSlip);{const t=tex(1024,1024,(g,w)=>{g.fillStyle='#2fae6a';g.fillRect(0,0,w,w);for(let i=0;i<34;i++){const x=rnd(i+7)*w,y=rnd(i+77)*w,r=36+rnd(i+9)*18;for(const d of[-w,0,w]){g.fillStyle=i%2?'#ffe08a':'#eafff0';for(let k=0;k<6;k++){g.beginPath();g.arc(x+d+cos(k*1.047)*r*.6,y+sin(k*1.047)*r*.6,r*.42,0,7);g.fill()}g.fillStyle='#e8305a';g.beginPath();g.arc(x+d,y,r*.34,0,7);g.fill()}}});t.wrapS=t.wrapT=THREE.RepeatWrapping;
+ co.scarf.material=mat('#fff',{map:t});co.cape.material=mat('#fff',{map:t});co.robe.material=mat('#8a4fd0');const pv=mat('#8a4fd0');for(const a of[co.R,co.L])for(const k of['a','b','el','sh'])a[k].material=pv;co.glasses.visible=false}

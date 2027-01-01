@@ -37,6 +37,15 @@ Relevé du 01/01 à 8 h 23 : 42 abonnés. Vues, temps moyen, vu en entier, likes
 Contrôle : 61,8 s, −12,1 LUFS, crête −1,1 dB, son refait une fois (bruitages trop forts sur « tu es loin »).
 Statut : PUBLIÉ le 01/01/2027 à 9 h 10, accepté par TikTok, sans numéro (videos/hajja_07_allo.mp4). Ne pas refaire. Prochaine sortie possible à partir de 15 h 10 (règle des 6 h).
 
+## Épisode 8 « QUI a touché au chauffage ?! » : 01/01/2027, passage de 14 h 21
+Histoire : le thermostat est à 20 au lieu de 18. La Hajja baisse le rideau de fer, interroge tout le monde sous la lampe, déroule la facture, cherche les empreintes. Il y a une trace de babouche (lien avec l'épisode 2)… et une seule personne en porte. « J'avais froid aux pieds ! » Elle met 19, c'est la fête. Fatma chauffe à 25 (lien avec l'épisode 7) : tout le monde part dormir chez elle. La fin ramène à la première question : « QUI a laissé la lumière allumée ?! »
+**Amélioration : une question posée dès 0:00 (« QUI ? »), dont la réponse n'arrive qu'à 0:40** (défaut mesuré sur « Allô » : on passe de 38 % à 5 s à 27 % à 10 s, car rien ne reste à découvrir). Chiffre visé : 35 % encore là à 10 s (27 % avant).
+Appel à l'action dans la blague : « Chez toi, c'est qui le coupable ? Dénonce-le en commentaire ! », dit et écrit.
+Décision : idée en réserve du Dénicheur. Décor nouveau (nuit d'hiver, thermostat géant). « Trois pulls » était entendu « trois poules » : remplacé par « trois écharpes ».
+Relevé du 01/01 à 14 h 23 : 42 abonnés. Vues, temps moyen, vu en entier, likes, abonnés gagnés : allô 638, 16,5 s, 7,1 %, 29, 0 (76 % à 1 s, 49 % à 3 s, 38 % à 5 s, 27 % à 10 s) ; addition 563, 10,9 s, 4 %, 8, 0 ; on y va 594, 8,3 s, 2,7 %, 13, 1 ; salon 663, 19 s, 12,7 %, 12, 4 ; sac 432, 18 s, 18,3 %, 35, 4 ; Tupperware 263, 14,1 s, 11,5 %, 13, 1 ; babouche 250, 17,6 s, 19 %, 9, 0. Aucun nouveau commentaire, aucune critique de l'accent.
+Contrôle : 63,4 s, −12,0 LUFS, crête −1,2 dB, toutes les répliques comprises à la transcription du mixage, sauf « Ferme » et « vous deux », écrits à l'écran.
+Statut : tentative de publication le 01/01/2027 vers 15 h 17 (videos/hajja_08_chauffage.mp4). Ne pas refaire.
+
 ## Règle
 Idées (propriétaire, 30/12/2026 : « trouvez des idées, exécutez-les si vous y croyez dur comme fer ») : une idée forte se tente sans lui redemander, si elle respecte le thème du compte, l'accord écrit dans la tâche et le contrôle qualité. Écrire avant : l'idée, pourquoi on y croit, le chiffre visé. Une seule idée nouvelle par vidéo, pour savoir ce qui a joué. Changer de format, de voix validée, de compte ou de rythme, ou dépenser : toujours lui demander.
 
