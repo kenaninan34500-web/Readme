@@ -19,10 +19,10 @@ Règles prouvées : aucune. À ne plus refaire : rien de prouvé pour l'instant.
 **Question à tester : si le gag empire toutes les 2 s de 0:03 à 0:10, est-ce que 35 % des gens sont encore là à 10 s (26 % ce soir) ?**
 Détails : MESURES.md.
 
-## AVIS DU CRITIQUE (2026-12-31)
-« La bise » : **6,5/10** (provisoire). À garder : le gag dès 0:00, 50 % encore là à 3 s (visé : 50 %). Durée 27 s : sous la minute.
-1. « Abonne-toi, ou je te fais la bise ! » (0:16) casse l'histoire avant la chute (18 à 8 % entre 16 et 20 s) : le dire tout à la fin, sur la bise plein écran.
-2. Visage seul de 0:05 à 0:07 : dire « énorme erreur » pendant que les bises pleuvent et que le compteur s'emballe. Détails : CRITIQUE.md.
+## AVIS DU CRITIQUE (2027-01-01)
+« Trop loin » **7,5/10**, « Pas fâchée » **6,5**, « Cinq minutes » **6** (provisoire). À garder : la formule courte de « Trop loin », 28 % encore là à 10 s contre 15 et 11 %. Les trois sont sous la minute.
+1. « La plupart… énorme erreur » : 2 s maximum, toujours. Ses 4,4 s dans « Pas fâchée » font tomber de 51 à 22 %. Signalé 3 jours de suite.
+2. La meilleure image avant 0:05 (le toit était à 0:10, les statues à 0:09), et ne pas quitter le premier lieu avant 0:02,5. Détails : CRITIQUE.md.
 
 ## MOT DU VEILLEUR (2027-01-01)
 Moteur testé cette nuit (5 s, image et son bons) : prêt. Nouveau : visages vivants, `import {vis} from '/m/visage.js'`, puis `vis(p,t,[[0,'gene'],[1.6,'panique']],{mots})` après `jouer`, à la place de `tete` et `mimique`. 12 émotions ; avec `mots` (ceux de `tl.json`), les lèvres suivent le texte.

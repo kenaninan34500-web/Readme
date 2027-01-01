@@ -28,10 +28,10 @@ Règles prouvées : aucune. À ne plus refaire : rien de prouvé. Ne changer qu'
 **Question à tester : si le danger monte toutes les 2 s de 0:03 à 0:10, est-ce que 45 % des gens sont encore là à 10 s, avec 200 vues ?**
 Détails : MESURES.md.
 
-## AVIS DU CRITIQUE (2026-12-31)
-« Le rat » : **7,5/10** (54 vues), la meilleure du jour. À garder : le silence à 0:43. Couper « Il a tout son temps » et l'historien (0:29 à 0:35, de 35 à 23 %) ; la cape du bourreau est coupée net (0:27).
-« La pierre » : **6,5/10** (provisoire). À garder : la jauge. 31 % à 10 s (visé : 45) : « 40 kilos ! » dès 0:04, le juge après. Famille en statues à 0:25 : lui donner des visages.
-Corrigé depuis hier : sous-titres plus gros, plus de noir à la fin. Détails : CRITIQUE.md.
+## AVIS DU CRITIQUE (2027-01-01)
+« L'estrapade » : **7,5/10** (provisoire), la meilleure du jour. À garder : la jauge, et la fin « la suite ne tient qu'à un fil ». 39 % encore là à 10 s (visé : 45).
+1. La corde s'effiloche seulement à 0:43 (15 % des gens) : casser un premier fil à 0:08, gros plan d'une demi-seconde.
+2. « Tes mains sont attachées dans ton dos » décrit l'image (56 à 44 % entre 4 et 7 s) : passer tout de suite à « La corde remonte ! ». « La goutte d'eau » pas encore regardée. Détails : CRITIQUE.md.
 
 ## Ce qu'on peut lire sans connexion (testé le 29/12)
 - Page d'une vidéo `https://www.tiktok.com/@compte/video/ID` : likes, commentaires, favoris, partages, durée, date, légende.

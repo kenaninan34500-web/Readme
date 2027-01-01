@@ -56,10 +56,10 @@ Règles prouvées : aucune. À ne plus refaire : rien de prouvé (un seul essai,
 **Question à tester : si la Hajja dit le problème dès 0:00, sans retour en arrière, est-ce que 50 % des gens sont encore là à 5 s ?**
 Détails : MESURES.md.
 
-## AVIS DU CRITIQUE (2026-12-31)
-« Allez, on y va ! » : **6/10** (provisoire). À garder : les lunettes sur son nez et « trois sucres ». 24 % encore là à 5 s (visé : 55 %).
-1. La première image montre le résultat sans la cause, puis on rembobine (0:03) : mettre la Hajja à l'image dès 0:00, « Attends… une dernière chose ! », sans retour en arrière.
-2. « Étape un, deux, trois, quatre » fait liste (0:07 à 0:32) : garder le couloir et les boîtes, couper les numéros. Détails : CRITIQUE.md.
+## AVIS DU CRITIQUE (2027-01-01)
+« Allô ?! » : **7/10** (provisoire). À garder : la télécommande de Fatma, et la Hajja à l'image dès 0:00. 37 % encore là à 5 s (22 % pour « On y va », visé : 50 %).
+1. La meilleure idée, le téléphone éteint, arrive à 0:38 (15 % des gens) : montrer l'écran « 0 % » au spectateur dès 0:03, sans qu'elle le voie.
+2. Les verres cassent 3 s après l'annonce : les faire exploser sur le premier « ALLÔ ?! ». « Addition » et « Chauffage » pas encore regardées. Détails : CRITIQUE.md.
 
 ## Vidéos
 

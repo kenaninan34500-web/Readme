@@ -18,10 +18,10 @@ Règles prouvées : aucune. À ne plus refaire : rien de prouvé pour l'instant.
 **Question à tester : avec des sous-titres deux fois plus gros (Tromelin), est-ce que 45 % des gens sont encore là à 5 s ?**
 Détails : MESURES.md.
 
-## AVIS DU CRITIQUE (2026-12-31)
-« Londres 1952 » : **6,5/10** (provisoire). À garder : la menace en très gros sur le globe. 70 % à 1 s (visé : 70), 41 % à 5 s (visé : 45), 4 abonnés. Durée 26 s : sous la minute.
-1. Le frère arrive trop tard (46 à 34 % entre 4 et 6 s) : après le globe, dire tout de suite le danger. Le lieu et la date sont écrits, pas dits.
-2. Déjà signalé : sous-titres trop petits et trop fins. Prendre la grosse police du globe, deux fois plus grande. Détails : CRITIQUE.md.
+## AVIS DU CRITIQUE (2027-01-01)
+« Courrières 1906 » : **6,5/10** (provisoire). À garder : la menace sur le globe, 76 % à 1 s, et les gros sous-titres (corrigé). 43 % à 5 s (visé : 45). Durée 28 s : sous la minute.
+1. De 0:06 à 0:08, on décrit la mine et les lampes (43 à 27 % entre 5 et 8 s) : le père dit « Pars sans moi ! » dès 0:06.
+2. Déjà signalé le 30/12 : « Réponds en commentaire » est dit avant le dilemme. L'écrire seulement, sous la question. « Tromelin » et « 1709 » pas encore regardées. Détails : CRITIQUE.md.
 
 ## PROCHAIN ÉPISODE CONSEILLÉ : France 1709, le sac de graines (épisode 9)
 Statut : **UTILISÉ le 01/01/2027 (épisode 9, `episodes/09-france-1709`)**. Prochain conseillé : Titanic 1912, ci-dessous.

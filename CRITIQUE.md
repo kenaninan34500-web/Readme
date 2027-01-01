@@ -5,6 +5,12 @@ Notes sur 10. Images et transcription regardées seconde par seconde ; rétentio
 ## Vidéos déjà jugées
 | Date de l'avis | Compte | Vidéo | Note |
 |---|---|---|---|
+| 01/01/2027 | imagine | 7725820812241980711, « Trop loin » | 7,5 |
+| 01/01/2027 | imagine | 7725725286037310753, « Pas fâchée » | 6,5 |
+| 01/01/2027 | imagine | 7725542742117403937, « Cinq minutes » | 6 |
+| 01/01/2027 | La Hajj | 7725748565653458209, « Allô ?! » | 7 |
+| 01/01/2027 | Et si | 7725714682396282151, « L'estrapade » | 7,5 |
+| 01/01/2027 | Où tu naîtra | 7725745901712461089, « Courrières 1906 » | 6,5 |
 | 31/12/2026 | imagine | 7725404789391002913, « La bise » | 6,5 |
 | 31/12/2026 | La Hajj | 7725471511754214689, « Allez, on y va ! » | 6 |
 | 31/12/2026 | Dilemme de Ouf | 7725451655730285863, « Mensonge ou vérité » | 6,5 |
@@ -19,9 +25,145 @@ Notes sur 10. Images et transcription regardées seconde par seconde ; rétentio
 | 30/12/2026 | Et si | 7725152402394844449, « Dernier repas » | 6,5 |
 
 **Pas encore jugées (limite de 6 par passage), à prendre si la journée est calme :**
+- **À prendre en premier le 02/01** (sorties, pas regardées, donc pas notées) : Dilemme 7725739980802264359 (dilemme_mere_ou_patron.mp4), 7725837020622310695 (dilemme_envoler_ou_enfoncer.mp4), 7725566173105884449 (dilemme_decrocher_ou_sonner.mp4) ; La Hajj 7725842981793664289 (hajja_08_chauffage.mp4), 7725566769032596769 (hajja_06_addition.mp4) ; Et si 7725812400510815521 (Goutte_deau.mp4) ; Où tu naîtra 7725839028288884001 (Grand_hiver_1709.mp4), 7725563915802905889 (Tromelin_1761.mp4).
 - YouTube : Barings _gOYqdFrXIU (fichier : yt/barings3.mp4, commit 9fae84d), Ponzi OSM82--RlLk, Shorts FU-aX4RgDr8, k0z5EKOXXMQ, LngKOEojKYg, lLyYqkiBIns, YTUlVtEQ-qA (fichiers pas encore cherchés).
 - Et si : 7724782707359714593 (Supplice_de_la_cale.mp4), 7724689458758536487 (Enterre_vivant.mp4).
 - Fichier pas trouvé dans l'historique, pas pu les regarder : imagine 7724794217628765479, 7724822382816365857, 7724836169120288039 ; La Hajj 7724470713700158759, 7724630608156118311, 7724732677315693863 ; Et si 7724255477843889447, 7724362805909966119, 7724438330577833255, 7724475698513055009.
+
+## Passage du 01/01/2027 (19 h 14, heure de Paris)
+Toutes ces vidéos ont moins de 48 h : **chiffres provisoires**. 14 vidéos étaient sorties depuis hier, j'en juge 6 (limite), les 3 « imagine » d'abord. Aucune ligne YouTube dans les stats des 3 derniers jours.
+
+| Encore là à… | 1 s | 2 s | 3 s | 5 s | 7 s | 10 s | Temps moyen | Vues | Abonnés gagnés |
+|---|---|---|---|---|---|---|---|---|---|
+| imagine, trop loin | 80 % | 60 % | 52 % | 45 % | 37 % | 28 % | 8,3 s / 20,5 s | 616 | 0 |
+| imagine, pas fâchée | 81 % | 66 % | 51 % | 35 % | 22 % | 15 % | 6,2 s / 26 s | 647 | 0 |
+| imagine, cinq minutes | 70 % | 44 % | 31 % | 23 % | 14 % | 11 % | 5,6 s / 27 s | 728 | 1 |
+| La Hajj, allô | 76 % | 58 % | 49 % | 37 % | 33 % | 27 % | 16,5 s / 62 s | 641 | 0 |
+| Et si, estrapade | 83 % | 68 % | 61 % | 51 % | 44 % | 39 % | 18,6 s / 62 s | 836 | 1 |
+| Courrières 1906 | 76 % | 58 % | 52 % | 43 % | 30 % | 22 % | 8,1 s / 28 s | 618 | 1 |
+
+Sorties mais **pas regardées** (chiffres seuls, pas d'avis) :
+| Encore là à… | 3 s | 5 s | 10 s | Vues |
+|---|---|---|---|---|
+| Dilemme, mère ou patron | 52 % | 38 % | 23 % | 212 |
+| Dilemme, envoler ou enfoncer | 51 % | 36 % | 25 % | 137 |
+| Dilemme, décrocher ou sonner | 32 % | 28 % | 20 % | 209 |
+| La Hajj, chauffage | 49 % | 41 % | 29 % | 305 |
+| La Hajj, addition | 41 % | 31 % | 19 % | 563 |
+| Et si, goutte d'eau | 53 % | 40 % | 32 % | 272 |
+| France 1709 | 43 % | 36 % | 22 % | 291 |
+| Tromelin 1761 | 41 % | 31 % | 17 % | 607 |
+
+### 1. imagine, « Trop loin » : 7,5/10
+| Critère | Note | Moment |
+|---|---|---|
+| Accroche | 7 | 0:00, la porte et le petit bonhomme entouré en rouge : clair sans le son |
+| Compréhension | 9 | le compteur « PORTE TENUE » raconte tout seul |
+| Image | 8 | 0:07, le canard géant ; 0:11, la barbe et le nid sur la tête ; visages plus vivants |
+| Rythme | 7 | « Premièrement » arrive dès 0:04,5 ; plan presque fixe de 0:12 à 0:14 |
+| Voix et bruitages (estimation) | 7 | -12,1 LUFS, crête -2,6 dB, aucun blanc |
+| Sous-titres | 9 | gros, lisibles |
+| Fin | 8 | 0:15, quelqu'un lui tient la porte de trop loin : vraie boucle |
+
+- **Est-ce drôle ?** Oui. Premier rire probable à 0:02,5 (« MOI AUSSI ! »), le meilleur à 0:11. Bien plus tôt que « Oui oui » (0:12).
+- **À garder : la formule courte** (« La plupart le font, c'est une erreur ! », 2 s). Essai de l'atelier réussi pour l'instant : 37 % à 7 s (visé : 30) et 28 % à 10 s (visé : 22). Les 35 % du Patron ne sont pas atteints. 41 % de la vidéo regardés en moyenne : record des vidéos jugées du compte.
+- **Défaut 1 : à 0:01, on quitte la porte** pour un barbu seul sur un fond vide. La distance, donc le gag, disparaît : 80 à 60 % entre 1 et 2 s. Correction : rester derrière le héros et zoomer vers le petit bonhomme, toujours minuscule, qui crie « J'arrive ! ».
+- **Défaut 2 : 3 s de « RETRAITE ! » (0:12 à 0:14).** Correction : 1 s, puis tout de suite « Oh non ! ».
+- Phrase la plus faible (texte) : « Et là, c'est enfin la retraite ! »
+- Monétisation : 20,5 s, donc **sous la minute**. Rien de choquant, rien de protégé vu.
+
+### 2. imagine, « Pas fâchée » : 6,5/10
+| Critère | Note | Moment |
+|---|---|---|
+| Accroche | 8 | 0:00, elle fait la vaisselle, calme, les assiettes volent : 66 % à 2 s, record des vidéos jugées du compte |
+| Compréhension | 9 | le compteur bloqué sur « FÂCHÉE : 0 % » est la meilleure idée |
+| Image | 8 | 0:10, le toit arraché ; le héros couché en l'air se lit mal de 0:07 à 0:13 |
+| Rythme | 5 | « Premièrement » n'arrive qu'à 0:06,7 |
+| Voix et bruitages (estimation) | 7 | -11,9 LUFS, crête -2,1 dB, aucun blanc |
+| Sous-titres | 9 | gros, lisibles |
+| Fin | 7 | 0:17, l'arc-en-ciel et « Pardon pour quoi ? » : très drôle ; « Abonne-toi » est bien dans la blague |
+
+- **Est-ce drôle ?** Oui, c'est même la meilleure idée des trois. Premier rire à 0:00 (0 %), le plus gros à 0:17, quand il ne reste que 8 % des gens.
+- **À garder :** la mère calme et le compteur à 0 %. 53 j'aime, record des vidéos jugées du compte.
+- **Défaut 1, déjà signalé les 30 et 31/12 : « La plupart des gens la croient ! C'est une énorme erreur ! » dure 4,4 s** (0:02,3 à 0:06,7). On tombe de 51 à 22 % entre 3 et 7 s. Correction : « Tu la crois ? Erreur ! » et la première assiette dans la tête à 0:03,5. « Trop loin » a déjà raccourci : garder ça pour toutes les suivantes.
+- **Défaut 2 : le toit, promis dans la légende, part à 0:10**, avec 15 % des gens. Correction : couper « les assiettes s'envolent » (on les voit depuis 0:00) et arracher le toit à 0:04.
+- Phrase la plus faible (texte) : « Premièrement, les assiettes s'envolent ! »
+- Monétisation : 26 s, donc **sous la minute**. Rien de choquant, rien de protégé vu.
+
+### 3. imagine, « Cinq minutes » : 6/10
+| Critère | Note | Moment |
+|---|---|---|
+| Accroche | 6 | 0:00, « JE SUIS EN ROUTE ! » dans son bain : drôle, mais on en part à 0:01,5 |
+| Compréhension | 6 | à 0:02,5, la mousse sur les amis ne veut rien dire |
+| Image | 8 | 0:09, les amis en statues, très réussi |
+| Rythme | 5 | quatre décors ou retours en 7 s |
+| Voix et bruitages (estimation) | 7 | -11,9 LUFS, crête -1,5 dB, aucun blanc |
+| Sous-titres | 9 | gros, lisibles |
+| Fin | 8 | 0:22, il manque Kévin, et « Envoie ça à ton Kévin ! » : la meilleure fin du compte pour le partage |
+
+- **Est-ce drôle ?** Oui, mais le vrai rire est à 0:09 (les statues), avec 11 % des gens.
+- **À garder :** « Envoie ça à ton Kévin ! ». Aucun partage pour l'instant : presque personne n'arrive là (4 %).
+- **Défaut 1 : on change de lieu à 0:01,5** avant d'avoir compris la blague : 70 à 31 % entre 1 et 3 s, le pire début des vidéos « imagine » jugées. Déjà corrigé dans les deux suivantes, qui gardent 51 et 52 % : continuer.
+- **Défaut 2 : les statues arrivent trop tard.** Correction : au premier changement de lieu, ils sont déjà en pierre, pigeon sur la tête, à 0:03. Couper la mousse et les racines.
+- Phrase la plus faible (texte) : « La plupart des gens font ça ! »
+- Monétisation : 27 s, donc **sous la minute**. Rien de choquant, rien de protégé vu.
+
+### 4. La Hajj, « Allô ?! » : 7/10 (« On y va » : 6)
+| Critère | Note | Moment |
+|---|---|---|
+| Accroche | 7 | 0:00, « ALLÔ ?! », le voleur et le hajj soufflés par la voix |
+| Compréhension | 8 | on comprend tout de suite qu'elle crie au téléphone |
+| Image | 9 | 0:15, les deux collés en l'air par le haut-parleur ; 0:27, l'immeuble en fête |
+| Rythme | 6 | gros plan presque fixe de 0:09 à 0:11 |
+| Voix et bruitages (estimation) | 7 | -12,1 LUFS, crête -1,1 dB ; silence de 0,4 s à 0:30, bien placé |
+| Sous-titres | 9 | une couleur par personnage |
+| Fin | 8 | 0:48, Fatma téléphone avec une télécommande ; puis retour à « ALLÔ ?! » |
+
+- **À garder :** la télécommande de Fatma. Corrigé depuis hier : la Hajja est là dès 0:00, pas de retour en arrière, pas d'étapes numérotées. 37 % à 5 s contre 22 % : ça remonte, mais loin des 50 % exigés.
+- **Défaut 1 : la meilleure idée arrive à 0:38** (le téléphone est éteint), avec 15 % des gens. La légende la promet dès le début. Correction : montrer l'écran « 0 % » au spectateur à 0:03, sans que personne ne le remarque. On reste pour voir la Hajja le découvrir.
+- **Défaut 2 : « Tu vas casser les verres ! » à 0:03, ils cassent à 0:06.** Entre les deux, deux plans calmes (49 à 35 % entre 3 et 6 s). Correction : les verres explosent sur le « ALLÔ ?! », puis le hajj dit : « Mes verres ! »
+- Phrase la plus faible (texte) : « Attends, Fatma, je t'entends mal ! » (elle a déjà dit « je n'entends rien »)
+- Monétisation : 61,8 s, bon. Rien de protégé vu.
+
+### 5. Et si, « L'estrapade » : 7,5/10
+| Critère | Note | Moment |
+|---|---|---|
+| Accroche | 8 | 0:00, vu d'en haut, il tombe : 83 % à 1 s, 61 % à 3 s |
+| Compréhension | 8 | la jauge « HAUTEUR » explique tout sans un mot |
+| Image | 8 | 0:45, la corde qui s'effiloche ; à 0:35, la poulie est presque noire, on ne lit rien |
+| Rythme | 7 | la deuxième montée (0:21 à 0:32) répète la première |
+| Voix et bruitages (estimation) | 7 | -11,9 LUFS, crête -1,1 dB |
+| Sous-titres | 8 | lisibles ; taille qui saute (« À PARIS », « UN FIL CASSE ») |
+| Fin | 9 | 0:58, « la suite ne tient qu'à un fil », la corde cède : on veut l'épisode suivant |
+
+- **À garder :** la corde qui s'effiloche, et l'abonnement glissé dans cette image. 39 % à 10 s (visé : 45), comme « Le rat ».
+- **Défaut 1 : la corde abîmée n'apparaît qu'à 0:43**, avec 15 % des gens. Correction : un fil casse à 0:08, gros plan d'une demi-seconde, quand la corde remonte. La peur tient alors toute la vidéo.
+- **Défaut 2 : « Tes mains sont attachées dans ton dos » (0:04 à 0:06)** décrit l'image : 56 à 44 % entre 4 et 7 s. Correction : passer de « sans jamais toucher le sol ? » à « La corde remonte ! Deux mètres ! » dès 0:04,5.
+- Phrase la plus faible (texte) : « Tes mains sont attachées dans ton dos. »
+- Monétisation : 61,7 s, bon. Ni sang ni peau, mais c'est de la torture : risque faible à moyen. Garder le corps transparent.
+
+### 6. Où tu naîtra, « Courrières 1906 » : 6,5/10 (« Londres » : 6,5)
+| Critère | Note | Moment |
+|---|---|---|
+| Accroche | 8 | 0:00, « ILS TE CROIENT MORT » en très gros sur le globe : 76 % à 1 s, record des vidéos jugées de la série |
+| Compréhension | 8 | 0:04, le père tombe dès qu'on quitte le globe |
+| Image | 7 | 0:08, deux paires d'yeux dans le noir : très bon ; 0:18, le plan des galeries est clair |
+| Rythme | 6 | trois images de description de 0:06 à 0:08 |
+| Voix et bruitages (estimation) | 7 | -11,8 LUFS, crête -1,3 dB, aucun blanc |
+| Sous-titres | 8 | enfin gros ; à 0:05 ils passent sur le corps du père |
+| Fin | 6 | l'appel à commenter coupe l'émotion juste avant le choix |
+
+- **À garder :** la menace sur le globe, et le danger dit avant le lieu. Corrigé depuis hier : les sous-titres. 43 % à 5 s (visé : 45), contre 38 % pour « Londres ».
+- **Défaut 1 : de 0:06 à 0:08, on décrit** (« au fond d'une mine française », « vos lampes sont éteintes ») : 43 à 27 % entre 5 et 8 s. Correction : le père parle dès 0:06 : « Pars sans moi ! » Le noir et les yeux viennent après.
+- **Défaut 2, déjà signalé le 30/12 (Strasbourg) : « Réponds en commentaire avant qu'ils ferment les yeux » (0:20 à 0:22) est dit AVANT le dilemme (0:23).** 15 à 8 % entre 20 et 24 s. Correction : ne plus le dire, seulement l'écrire sous la question. La voix enchaîne : « Tu ne le retrouveras peut-être jamais. Tu restes… ou tu pars ? »
+- Phrase la plus faible (texte) : « Au fond d'une mine française. »
+- Monétisation : 28 s, donc **sous la minute**. Rien de choquant ni de protégé vu.
+
+### Bilan du jour
+- **Meilleure du jour :** Et si, « L'estrapade » (39 % à 10 s). Meilleur progrès : imagine, « Trop loin ».
+- **Défaut qui revient (4 sur 6) : la meilleure idée arrive quand presque tout le monde est parti.** Toit 0:10 (15 %), statues 0:09 (11 %), téléphone éteint 0:38 (15 %), corde qui s'effiloche 0:43 (15 %).
+- **Règle proposée :** montrer un bout de la meilleure idée avant 0:08, et garder sa chute pour la fin.
+- **À dire au Patron :** 3 vidéos par jour sur 5 comptes, c'est 15 sorties pour 6 avis. Il en restera chaque jour sans avis.
 
 ## Passage du 31/12/2026 (19 h 14, heure de Paris)
 Toutes ces vidéos ont moins de 10 h : **chiffres provisoires**. « Le rat » n'a que 54 vues : ses pourcentages peuvent encore beaucoup bouger. Aucune nouvelle vidéo sur YouTube.
