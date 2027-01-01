@@ -29,3 +29,8 @@ Three.js dans Chromium (SwiftShader), avatars Microsoft Rocketbox (licence MIT),
 - `serrer.py` (même épisode) : accélère un peu les phrases trop longues, à lancer entre `voix.py` et `temps.py`.
 - Sons faits le 01/01 avec `generate_sound` : placards qui claquent, toit arraché, tornade, assiette cassée, sifflet de bouilloire, éponge.
 - Après `drapeau` ou `tourbillon`, remettre `p.g.rotation` à zéro : `place` ne change que l'axe vertical.
+- `rue.js` (01/01/2027, après-midi) : `rue` (70 m en perspective, commerces, arbres, fanions), `entree` (hall, `porte(angle)`, `poignee()`, façade côté rue), `surPlace(perso)` (obligatoire pour les courses et marches), `coureurs` (34 personnes qui courent vraiment, 8 poses par foulée : `debut`, `pose`, `fin`). Exemple : `episodes/05-trop-loin`.
+- `recuperer.sh` prend maintenant aussi les courses et marches (`m_run_slow_01`, `f_run_fast_01`, `m_walk_neutral_01`…).
+- Rendu avec 2 processus et 8 avatars : 615 images en 7 min, la mémoire tient (8 Go).
+- Un mur devant le soleil met le visage à l'ombre : couper `castShadow` sur le mur. `banderole` : 10 lettres au maximum, sinon le texte est coupé.
+- Sons faits avec `generate_sound` : foule qui court, canards, temps qui accélère, porte qui grince, coureur essoufflé. Ne rien poser de fort sur « Oh non » ou « Deuxièmement » : la transcription les perd.

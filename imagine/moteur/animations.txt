@@ -24,3 +24,7 @@ f_idle_waiting_01
 m_idle_waiting_01
 m_idle_look_around_01
 f_idle_neutral_01
+m_run_neutral_01
+m_run_slow_01
+m_run_fast_01
+f_run_fast_01

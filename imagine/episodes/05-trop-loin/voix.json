@@ -1,0 +1,10 @@
+{"voix":"gaspard","vitesse":1.14,"lignes":[
+["Si tu tiens la porte à quelqu'un de *trop* loin...",["emotions.happy=2","delivery.tempo=2"],0],
+["La plupart le font, c'est une *erreur* !",["emotions.surprised=2","delivery.tempo=2"],0],
+["Premièrement, il n'était pas tout *seul* !",["emotions.scared=2","delivery.tempo=1"],0],
+["Deuxièmement, même les *canards* en profitent !",["emotions.confused=2","delivery.tempo=1"],0],
+["Troisièmement, quarante ans *passent* !",["emotions.distressed=2","delivery.loud=1"],0],
+["Et là, c'est enfin la *retraite* !",["emotions.relieved=2"],0],
+["Oh non, quelqu'un me tient la porte de *trop* loin !",["emotions.fearful=2","delivery.tempo=1"],0],
+["Abonne-toi, ou je *lâche* la porte !",["emotions.ecstatic=2","delivery.loud=1"],0]
+]}

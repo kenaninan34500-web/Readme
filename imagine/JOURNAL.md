@@ -30,6 +30,13 @@ Pièges : ne donner `mots` qu'à celui qui parle, et seulement ses mots à lui. 
 Modèle à copier : `imagine/moteur/essais/visages/scenes.js`. Vérifier la chaîne : `bash imagine/moteur/essayer.sh /tmp/essai visages`, 2 min.
 
 ## Vidéos
+### 01/01/2027, 2e vidéo : « Trop loin » (réserve n° 3 du Dénicheur, chute réécrite)
+- **Tentative de publication le 01/01/2027** vers 13 h 50. Ne pas relancer.
+- Fichier : videos/imagine_trop_loin.mp4, 20,5 s, -12 LUFS, crête -2,6 dB. Voix : Gaspard. Sources : imagine/episodes/05-trop-loin.
+- Texte : « Si tu tiens la porte à quelqu'un de trop loin… La plupart le font, c'est une erreur ! Premièrement, il n'était pas tout seul ! Deuxièmement, même les canards en profitent ! Troisièmement, quarante ans passent ! Et là, c'est enfin la retraite ! Oh non, quelqu'un me tient la porte de trop loin ! Abonne-toi, ou je lâche la porte ! » Compteur « PORTE TENUE : 3 secondes… 40 ans ». Dernière image : même cadre que la première, rôles inversés, donc la vidéo boucle.
+- Pourquoi on y croit : tout le monde l'a vécu, et la chute retourne la situation du début.
+- **Amélioration : la formule est raccourcie.** Dans « Pas fâchée », on perdait 29 points entre 3 s (51 %) et 7 s (22 %), pendant « la plupart… énorme erreur », et « Premièrement » arrivait à 6,7 s. Ici il arrive à 4,3 s, et une nouvelle image folle tombe à 1,1 s, 2,5 s, 4,3 s, 6,3 s, 9 s. **Chiffre visé : 30 % encore là à 7 s, 22 % à 10 s** (15 % pour « Pas fâchée » ; le Patron demande 35 %).
+- Appel à l'action dans la dernière blague. Décor neuf : rue et entrée d'immeuble. Pas vérifié : aucune oreille humaine sur le son.
 ### 01/01/2027, 1re vidéo : « Je ne suis pas fâchée » (idée du Dénicheur, suite de « Nom complet »)
 - **Tentative de publication le 01/01/2027** vers 7 h 40 : acceptée par TikTok (Windsor : « Posted the video », sans numéro de vidéo). Ne pas relancer.
 - Fichier : videos/imagine_pas_fachee.mp4, 25,8 s, -11,9 LUFS, crête -2,1 dB. Voix : Gaspard. Sources : imagine/episodes/04-pas-fachee.
@@ -62,6 +69,7 @@ Modèle à copier : `imagine/moteur/essais/visages/scenes.js`. Vérifier la cha�
 - **La seule chose changée : le gag est à l'image dès la première image** (l'homme parle, on ne comprend rien), au lieu d'une mise en place. **Chiffre visé : temps moyen de 10 s** (les 3 vidéos d'avant : 6,7 à 8,4 s) et 12 % de vues en entier.
 
 ## Relevés
+**01/01/2027, 13 h 15** : 15 abonnés. « Pas fâchée » (6 h 30 après la sortie, provisoire) : 644 vues, 6,2 s de moyenne (25,8 s), 3,9 % en entier, **53 likes (8 % des vues, le meilleur taux du compte)**, 0 partage, 0 abonné gagné. Courbe : 80 % à 1 s, 66 % à 2 s, 51 % à 3 s, 35 % à 5 s, 22 % à 7 s, 15 % à 10 s, 8 % à 20 s. Chiffre du Patron (35 % à 10 s) : pas atteint pour l'instant. « Cinq minutes » : 726 vues, 5,6 s, 3,2 %, 9 likes, 1 abonné. Les 5 autres n'ont pas bougé.
 **01/01/2027, 7 h 15** : 15 abonnés. Les 3 vidéos du 29/12 ont environ 58 h, les autres moins de 48 h : pas de verdict pour elles.
 | Vidéo | Durée | Vues | Temps moyen | Vu en entier | Likes | Partages | Abonnés gagnés |
 |---|---|---|---|---|---|---|---|
