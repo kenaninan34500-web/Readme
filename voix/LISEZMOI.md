@@ -46,6 +46,8 @@ Avec Gaspard : mettre le mot appuyé entre étoiles dans le texte, « Mais c'est
 Piège mesuré : la mémoire monte à chaque réplique, et le système coupe le script vers la 4e. Le lancer par paquets de 2 répliques, sans rien d'autre en même temps.
 Narrateur `homme_A` : une ligne sur deux environ sort au-dessus de 220 Hz. Changer de graine (`torch.manual_seed`) jusqu'à moins de 220 Hz, et ne jamais lancer deux modèles de voix ensemble.
 
+Mesuré le 01/01/2027 (atelier La Hajj) : avec le modèle 1.7B, `homme_A` n'avait sorti aucune phrase après 8 min, faute de mémoire (disque saturé). `Qwen/Qwen3-TTS-12Hz-0.6B-Base` en bfloat16, avec `m.model.speech_tokenizer.model.float()` et un décodage sans mkldnn : 7 phrases en moins de 4 min, même référence, toutes comprises. La Hajja sort parfois vers 155 Hz : remontée de 2,5 demi-tons au maximum dans `07-allo/assemble.py`. « Chut ! » est mal prononcé : écrire « Silence ! ».
+
 ## Ancienne méthode, gardée pour mémoire : La Hajja et le hajj (connecteur Soundza, outil generate_speech, language "fr", modèle gemini)
 Sons attendus : `lahajj/hajja_validee.mp3` et `lahajj/hajj_validee.mp3`. Garder ces descriptions mot pour mot, et changer seulement la dernière phrase (le jeu de la réplique) :
 - Hajja : "Elderly Algerian grandmother, about 72, speaking French with a natural authentic Maghrebi accent and rolled r. Warm, raspy, mischievous. Slow and menacing at first, shouts the three, bursts out laughing, then very tender."

@@ -26,6 +26,7 @@ Dans `episodes/`, chaque dossier contient : `tl.py` (texte, sous-titres, minutag
 - `03-sac-des-sacs` : le hajj et la Hajja, 59 s
 - `05-on-y-va` : les au revoir sans fin, 63 s. **Le plus complet, à copier pour un nouvel épisode** : décor de l'entrée avec porte qui s'ouvre (`En`), voiture du hajj, neige, toiles d'araignée, confettis, tour de boîtes, bulles « BLA BLA », badge « ÉTAPE », bouton « S'ABONNER ». Le minutage vient de `mots.json` (mêmes noms de fichiers que dans `tl.py`)
 - `06-addition` : la bagarre pour payer, 63 s. Décor du restaurant (`decor.js` : table, caisse, toilettes, lanternes), ticket qui se déchire, billets, portefeuilles. Écrire les plans dans `plans.js`, puis `python3 gen.py` fabrique `scenes.js` à partir de l'épisode 5. `rch()` pose une main sur un point du décor, `fx.notab` laisse la table dans le flou
+- `07-allo` : le téléphone, 62 s. Salon avec fenêtre ouverte sur l'immeuble d'en face (`decor.js` : fenêtres qui s'allument, voisins, boulanger, rideaux, verres qui explosent), la cousine Fatma (`cousine.js`), téléphone, casques de chantier, ondes de cri `fx.cri`, bouton `fx.btn`. `lk()` recule la caméra de 22 %. `python3 gen.py` fabrique `scenes.js` à partir de l'épisode 6
 
 ## Installer (une fois)
 
