@@ -31,7 +31,7 @@ Modèle à copier : `imagine/moteur/essais/visages/scenes.js`. Vérifier la cha�
 
 ## Vidéos
 ### 01/01/2027, 3e vidéo : « Les cookies » (idée de l'atelier)
-- **Tentative de publication le 01/01/2027** vers 19 h 52 (6 h après la précédente). Ne pas relancer.
+- **Tentative de publication le 01/01/2027** vers 19 h 52 (6 h après la précédente) : acceptée par TikTok (Windsor : « Posted the video », sans numéro de vidéo). Ne pas relancer.
 - Fichier : videos/imagine_cookies.mp4, 20,2 s, -12 LUFS, crête -0,8 dB. Voix : Gaspard. Sources : imagine/episodes/06-cookies.
 - Texte : « Si tu acceptes tous les cookies… La plupart le font, c'est une erreur ! Premièrement, ils débarquent chez toi ! Deuxièmement, ils savent tout sur toi ! Troisièmement, ils te suivent partout ! Et là, tu cliques sur tout refuser ! Oh non, j'ai accepté le lait ! Abonne-toi, c'est sans cookies ! » Dernière image : la fenêtre « Accepter les cookies ? » revient, comme à la première, donc la vidéo boucle.
 - Pourquoi on y croit : tout le monde clique dessus chaque jour, et les vrais cookies font pour de vrai ce que font ceux d'Internet.
