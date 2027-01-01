@@ -65,12 +65,11 @@ Modèle : `imagine/moteur/essais/visages/scenes.js`. Tes deux pièges (marches q
 ### Relevé du 30/12/2026, 14 h 55
 2 abonnés. Aucune vidéo visible dans Windsor (les 3 anciennes ont été retirées par le propriétaire). Aucune mesure de vues ni de temps moyen.
 
-## IDÉE DU DÉNICHEUR (2026-12-31)
-Détails dans VEILLE.md. La vidéo déjà fabriquée (« Ta tête gonfle ») passe avant, si elle est bonne au contrôle.
-**Idée du jour : « Ton téléphone sonne. C'est toi, dans dix ans. »** A : tu décroches, il te donne la date du pire jour de ta vie, mais pas ce qui arrive. B (0:14 au plus tard) : tu laisses sonner, mais il voulait peut-être l'empêcher. Piège : il n'appelle qu'une fois. En dernier : « Tu préfères décrocher… ou laisser sonner ? » Garder l'humour, ne jamais parler de mort ni de maladie.
-Repris du commentaire reçu sur « Rire ou pleurer » : les gens aiment défendre leur choix, donc chaque choix doit avoir une bonne excuse.
-Chiffre visé par le Patron : 35 % encore là à 10 s.
+## IDÉE DU DÉNICHEUR (2027-01-01)
+Détails dans VEILLE.md.
+**Idée du jour : « Tu manges des chips au lit… et ta mère SORT DU PAQUET ! »** A : ta mère apparaît à chaque bêtise. B (0:14 au plus tard) : ton patron apparaît à chaque pause, sous la table, dans le bain moussant, derrière la pizza. Piège : une bêtise pendant ta pause, les deux apparaissent ensemble… et s'entendent très bien. En dernier : « Tu préfères ta mère à chaque bêtise… ou ton patron à chaque pause ? »
+Ordre du Patron suivi : la scène la plus folle en premier, pas de bureau en ouverture. Chiffre visé : 35 % encore là à 10 s.
 
 En réserve :
-1. « Ce matin, il y a deux portes dans ta chambre. Hier, il n'y en avait qu'une. » L'une fait revivre une journée, mais tu oublieras l'avoir revécue. L'autre en efface une, avec les gens rencontrés ce jour-là. En dernier : « Tu préfères revivre une journée… ou en effacer une ? »
+1. « Ce matin, il y a deux portes dans ta chambre. Hier, il n'y en avait qu'une. » L'une fait revivre une journée, mais tu l'oublieras. L'autre en efface une, avec les gens rencontrés ce jour-là. En dernier : « Tu préfères revivre une journée… ou en effacer une ? »
 2. « Tout le monde dans la pièce s'arrête de parler. Ils ont entendu ta pensée. » En dernier : « Tu préfères que tout le monde entende tes pensées… ou entendre celles de tout le monde ? »

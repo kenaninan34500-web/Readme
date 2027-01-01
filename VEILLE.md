@@ -69,7 +69,19 @@ Retirés le 31/12 pour faire place au français : @truemyst1, @darkhistorian67, 
 Hashtags utiles : **cafaitquoi** (4 des 10 vidéos vidIQ du 31/12, à ouvrir en premier), medievaltorture, torturemedievale, darkhistory. Peu utiles : torture (films), supplice (hors sujet), etsi (boutique Etsy).
 
 ## « imagine » : comptes à suivre
-@gta6acturockstar (3D, « Peugeot 206 », 978 700 vues, 14,9 x, 74 s) et @kodanimation (à vérifier) : fiches dans CONCURRENTS.md.
+Chiffres vidIQ du 01/01 (sauf @gta6acturockstar, 30/12). « x » = nombre de fois l'habitude du compte. Presque tous font des dialogues entre personnages, pas une voix off comme nous.
+| Compte | Style | Vidéo repère | Durée | Vues | x |
+|---|---|---|---|---|---|
+| @tropika.tv | 3D, mini-série comique | 7716173429786873127 (appareil dentaire qui capte la 4G, 07/12) | 71 s | 1 700 000 | 75,1 |
+| @gta6acturockstar | 3D, humour | 7720780642996292903 (Peugeot 206, 18/12) | 74 s | 978 700 | 14,9 |
+| @petitsgrandsdrames | animation IA, séries | 7718081552353086753 (« Fils à maman », 11/12) | 90 s | 507 500 | 17,4 |
+| @griotdeminuit | 3D, quiproquos | 7721413794521550102 (la mère et le patron, 20/12) | 126 s | 346 200 | 2,2 |
+| @aureole.studio | 3D, famille | 7723910198087273767 (27/12) | 66 s | 140 800 | 26,6 |
+| @moussa_broo | 3D, couple au restaurant | 7723488900550757654 (« J'ai pas faim », 28/12) | 75 s | 135 000 | 3,2 |
+| @hemoxifank7 | animation, voix off : **le plus proche de nous** | 7723157919872716054 (« Et si votre mère vous formait… », 25/12) | 259 s | 122 900 | 392 |
+| @kodanimation | dessin animé | à vérifier, voir CONCURRENTS.md | | | |
+
+Hashtag à ouvrir en premier : **OnRegardeQuoi** (3 des 10 vidéos vidIQ du 01/01).
 
 ## « Dilemme de Ouf » : comptes à suivre
 | Compte | Style | Repère |
@@ -85,6 +97,74 @@ Hashtags utiles : **cafaitquoi** (4 des 10 vidéos vidIQ du 31/12, à ouvrir en 
 
 ## La Hajja : comptes à suivre
 Aucun pour l'instant. Thème de recherche vidIQ à venir.
+
+## Relevé du 2027-01-01
+**TikTok n'a PAS pu être lu directement ce jour-là** : le navigateur cloud manque encore dans la session (3e jour de suite). Aucune page de vidéo ouverte. Likes, commentaires, favoris, partages des autres : pas lisible.
+**vidIQ, thème du jour : « imagine »** (animation 3D, humour absurde, situation du quotidien, mère). 1 recherche, 5 crédits. **Il reste 145 crédits.** Prochaine recherche : La Hajja, puis « imagine », Dilemme, « imagine », Où tu naîtra.
+
+Constats (hypothèses) :
+1. **La mère de famille fait rire, chez les autres et chez nous.** Elle est au centre de plusieurs des 10 vidéos trouvées, et de notre meilleure « imagine », « Nom complet » (1 821 vues, contre 500 à 745 pour les cinq autres). Attention : le mot « mère » était dans ma recherche, donc ce n'est pas une preuve.
+2. **Presque partout, quelqu’un parle dès la première image**, parfois en colère. Et les 10 vidéos durent toutes plus d'une minute (66 à 259 s), alors que les nôtres font 23 à 28 s. Au Patron : la durée reste au choix du propriétaire.
+3. **Les séries à épisodes sont fréquentes** : 8 vidéos sur 10 portent « partie » ou « épisode ». Cela va dans le sens du feuilleton choisi pour « Et si », sans le prouver.
+
+Vidéos gardées (ce qui marche peut-être) :
+- [L'appareil dentaire qui capte la 4G, @tropika.tv](https://www.tiktok.com/@tropika.tv/video/7716173429786873127), 1,7 million de vues, 75,1 x, 71 s, 07/12 : **la plus forte**. Un petit défaut banal devient un objet absurde, qu'on voit dès la première image, sans explication.
+- [« Et si votre mère vous formait… », @hemoxifank7](https://www.tiktok.com/@hemoxifank7/video/7723157919872716054), 122 900 vues, 392 x (habitude très basse : 314 vues), 259 s, 25/12 : une habitude de toutes les mères, prise très au sérieux.
+- [« Fils à maman », @petitsgrandsdrames](https://www.tiktok.com/@petitsgrandsdrames/video/7718081552353086753), 507 500 vues, 17,4 x, 90 s, 11/12 : la mère s'invite là où elle n'a rien à faire, un rendez-vous amoureux.
+- [Le ring, @aureole.studio](https://www.tiktok.com/@aureole.studio/video/7723910198087273767), 140 800 vues, 26,6 x, 66 s, 27/12 : on commence en plein combat, et la mère arrive avec une réaction énorme.
+
+Chez nous (Windsor, vers 6 h 45, vidéos du 31/12 provisoires) :
+- Aucune vidéo récente ne dépasse nettement les autres de son compte. Les seules à le faire restent « Nom complet » (imagine) et le cercueil (Et si, 1 961 vues).
+- « Le rat » 451 vues, 18,7 s regardées sur 62. « L'addition » 561 vues, 10,9 s sur 63. « Cinq minutes » 500 vues, 5,7 s sur 27. « Tromelin » 594 vues, 6,0 s sur 29. « Décrocher » 209 vues, 9,6 s sur 62.
+- Commentaires nouveaux : « le cri » sur « Dernier repas » (le son se remarque), deux petites blagues sur La Hajja. Pas de quoi faire une idée.
+
+Idées. **Faits NON vérifiés : pages trouvées par recherche web, pas ouvertes. 2 sources à lire AVANT le script.**
+
+**« imagine » (priorité du village)**
+- Première phrase : **« Si ta mère dit “je ne suis pas fâchée”… C'est une erreur de la croire ! »**
+- Sujet : elle fait la vaisselle, calme, de dos. À 0:03 une assiette explose, à 0:05 les placards claquent tout seuls, à 0:07 le toit s'envole, à 0:09 la télé annonce « l'ouragan Maman ». Elle, toujours calme : « Je ne suis PAS fâchée. »
+- Chute : tu cries « Pardon ! ». Silence, soleil, petits oiseaux. Elle sourit : « Pardon pour quoi ? » Tu ne sais pas. Le ciel redevient noir. « Je ne suis pas fâchée… » La vidéo boucle.
+- Appel à l'action dans la blague : « Abonne-toi, et dis pardon à ta mère, on ne sait jamais ! » à placer avec la dernière image, pas avant.
+- Mécanisme : **suite** de « Nom complet » (même mère à la pantoufle, piste du Claude du 29/12), et l'ordre du Patron : le gag empire toutes les 2 s.
+- À vérifier : la phrase d'accroche doit être finie avant 0:03. La mère reste drôle et aimée, jamais méchante ni violente envers son enfant.
+
+**« Et si », le feuilleton** (même prisonnier inventé)
+Fin de l'épisode « L'estrapade », lue sur les images du fichier : il est suspendu à 4 m, la corde s'effiloche, « … ne tient qu'à un fil ». L'épisode suivant doit donc ouvrir sur la corde qui casse.
+1. **« Et si une seule goutte d'eau te faisait avouer ? »** MEILLEURE IDÉE.
+   - Ouverture : 0:00, CRAC, la corde casse, il tombe. 0:02, il ouvre les yeux, attaché sur un banc, vivant. 0:03, PLOC, une goutte énorme au milieu du front. « Une goutte. C'est tout ? »
+   - Sujet : la goutte revient, toujours au même endroit, jamais au même rythme. Jauge : « Ta raison », qui baisse. Chaque ploc est plus fort, le crâne résonne, le plafond semble descendre. Le bourreau ne le touche même pas : il s'assoit et il attend.
+   - Fin : les gouttes s'arrêtent. Silence. Il compte… rien. Puis un bruit de clé, et une voix inconnue, derrière lui : « Ne te retourne pas. » Couper là. « Abonne-toi pour la suite. »
+   - Mécanisme : un objet qui n'a l'air de rien et qui devient terrible (Vierge de fer et cheval de bois, relevé du 31/12), plus le feuilleton. Le son porte tout : « le cri » a été remarqué dans « Dernier repas ».
+   - À vérifier : cette torture est attribuée à un juriste italien, Hippolytus de Marsiliis ; le surnom « chinoise » serait trompeur, donc ne pas le dire. Son usage réel à l'époque est à prouver : sinon la présenter comme « racontée ». [Wikipédia, torture](https://www.wikipedia.org/wiki/Chinese_water_torture), [Wikipédia, Marsiliis](https://en.wikipedia.org/wiki/Hippolytus_de_Marsiliis). Trouver aussi une source hors Wikipédia.
+2. **« Et si fermer les yeux t'était interdit ? »** (épisode d'après)
+   - Ouverture : répondre à « Ne te retourne pas » : il se retourne. C'est un veilleur, payé pour une seule chose : l'empêcher de dormir.
+   - Sujet : la veille forcée, connue dans les procès de sorcellerie en Écosse. Jauge : « Tes paupières ». Première nuit, il rit. Deuxième, il voit le mur respirer. Troisième, il parle à quelqu'un qui n'est pas là.
+   - Fin : le veilleur, épuisé, s'endort. La clé pend à sa ceinture. Il tend la main… et ses propres yeux se ferment. Couper là.
+   - Mécanisme : une peur que tout le monde comprend sans explication, comme le cercueil.
+   - À vérifier : durée, méthode, époque : [Dundee Scottish Culture](https://dundeescottishculture.org/history/judicial-torture-in-early-modern-scotland/), [BBC History Magazine](https://www.pressreader.com/uk/bbc-history-magazine/20220217/281878711773729). Le feuilleton change alors de lieu ou d'époque : rester flou ou le dire clairement.
+- En réserve : la cangue (31/12), « Little Ease » (31/12), à adapter au même prisonnier.
+
+**La Hajja**
+- Première phrase, criée par la Hajja dès 0:00 : **« ALLÔ ?! PARLE PLUS FORT, TU ES LOIN ! »**
+- Sujet : elle téléphone à sa cousine et crie comme s'il n'y avait pas de téléphone. À 0:03 les verres éclatent, à 0:05 Renardo est collé au mur par le souffle, à 0:08 le hajj met un casque de chantier. Les voisins répondent à la cousine par la fenêtre.
+- Chute : la batterie est morte depuis le début. Et la cousine répond quand même… parce qu'elle habite en face. « Bon, raccroche, toi d'abord ! – Non, toi d'abord ! »
+- Mécanisme : idée originale, ordre du Patron (la Hajja à l'image dès 0:00, le problème dit tout de suite, tout avance).
+- À vérifier : on rit du volume, jamais de l'accent ni de l'origine. Ne pas saturer la voix criée (crête sous -0,5 dB).
+
+**« Dilemme de Ouf »**
+- Première phrase : **« Tu manges des chips au lit… et ta mère SORT DU PAQUET ! »**
+- Sujet : A, ta mère apparaît à chaque bêtise. B (0:14 au plus tard), ton patron apparaît à chaque pause : sous la table, dans le bain moussant, derrière la pizza. Aller-retour A puis B, chaque apparition plus folle.
+- Piège : un jour, tu fais une bêtise pendant ta pause. Les deux apparaissent ensemble… et ils s'entendent très bien.
+- Chute, en dernier : **« Tu préfères ta mère à chaque bêtise… ou ton patron à chaque pause ? »**
+- Mécanisme : la mère qui s'invite partout (@petitsgrandsdrames), et la scène la plus folle en premier (ordre du Patron).
+- À vérifier : le paquet explose avant 0:03, la règle A se comprend avant 0:08. Bain avec beaucoup de mousse, rien de gênant.
+
+**« Où tu naîtra »** (peu d'énergie ; le script Courrières, déjà prêt dans LABO.md, peut passer avant)
+- Première phrase : **« Où vas-tu naître cette fois ? »**, avec en très gros sur le globe dès 0:00 : **« L'EAU SORT DU SOL »**.
+- Sujet : Paris, janvier 1910, la grande crue. Ta rue est devenue une rivière. Ta grand-mère est bloquée au premier étage, et l'eau monte encore. Dehors, il n'y a qu'un passage de planches, qui plie.
+- Chute, en dernier : **« Tu la portes sur les planches… ou tu la laisses pour aller chercher une barque ? »**
+- Mécanisme : un proche en danger et un vrai lieu connu des Français. Idéal vers la fin janvier, pour l'anniversaire.
+- À vérifier : dates, eau par les égouts et le métro, passerelles et barques : [Archives de Paris](https://archives.paris.fr/_depot_ad75/_depot_arko/articles/643/crue-1910_doc.pdf), [Ville de Paris](https://www.paris.fr/pages/la-crue-de-la-seine-de-1910-en-video-32709). La grand-mère et les planches qui plient sont inventées. Ne pas dire qui a raison.
 
 ## Relevé du 2026-12-31
 **TikTok n'a PAS pu être lu directement ce jour-là** : le navigateur cloud manque dans la session. Aucune page de vidéo ouverte. Likes, commentaires, favoris et partages des autres : pas lisible.

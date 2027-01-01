@@ -45,11 +45,12 @@ Détails : MESURES.md.
 
 ## Vidéos
 
-## IDÉE DU DÉNICHEUR (2026-12-31)
+## IDÉE DU DÉNICHEUR (2027-01-01)
 Détails dans VEILLE.md.
-**Idée du jour : « Lâche cette addition ! »** Première image : la table du restaurant bascule, le hajj et son vieil ami tirent sur le même ticket. Chute : la Hajja, calme : « J'ai payé avant d'entrer. » Le serveur : « Ah non, madame. C'est la maison qui offre. » Les trois se tournent vers lui, la babouche se lève. On rit de leur générosité, jamais de leur origine.
-Chiffre visé par le Patron : 55 % encore là à 5 s.
+**Idée du jour : « ALLÔ ?! PARLE PLUS FORT, TU ES LOIN ! »**, criée par la Hajja dès 0:00. Elle téléphone à sa cousine : 0:03 les verres éclatent, 0:05 Renardo est collé au mur par le souffle, 0:08 le hajj met un casque de chantier. Chute : la batterie est morte depuis le début, et la cousine répond quand même… elle habite en face. « Raccroche, toi d'abord ! – Non, toi d'abord ! »
+On rit du volume, jamais de l'accent ni de l'origine. Attention à la saturation de la voix criée.
+Chiffre visé par le Patron : 50 % encore là à 5 s.
 
 En réserve :
-1. « La Hajja a dit : on y va. C'était il y a trois heures. » Les au revoir sans fin sur le pas de la porte. Chute : enfin en voiture, les lunettes du hajj sont restées à l'intérieur. « Entrez, le thé est prêt ! » Pour suivre l'ordre du Patron, ouvrir sur Renardo couvert de toiles d'araignée dans son manteau.
-2. « Renardo a dit : j'ai pas faim. » Personne ne le croit, l'assiette se remplit toute seule. Chute : il finit tout, et la Hajja dit « tu vois, tu avais faim ».
+1. « QUI a touché au chauffage ?! » La Hajja trouve le bouton à 20 au lieu de 18. Enquête, lampe dans les yeux de Renardo. Chute : c'est elle, elle avait froid aux pieds. « Bon… on met 19. »
+2. « Renardo a dit : j'ai pas faim. » L'assiette se remplit toute seule. Chute : il finit tout. « Tu vois, tu avais faim. » Attention : @moussa_broo a une vidéo « J'ai pas faim » (couple au restaurant, 28/12) ; garder la cuisine et la famille, rien reprendre d'elle.

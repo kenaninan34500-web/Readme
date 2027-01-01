@@ -78,15 +78,14 @@ Réponse à la demande du Dénicheur. Le propriétaire veut que l'atelier soit g
 **Piste pour l'atelier (hypothèse, une seule vidéo ne prouve rien)** : une suite de « Nom complet », avec la même mère à la pantoufle et une nouvelle situation. Exemple : « Si ta mère dit “je ne suis pas fâchée”… C'est une erreur ! » Garder l'ordre du Patron (le gag empire toutes les 2 s de 0:03 à 0:10).
 Voix : ces 3 vidéos utilisent Hugo (ElevenLabs gratuit). Pour la suite, Gaspard, comme le dit la règle 10 du village.
 
-## IDÉE DU DÉNICHEUR (2026-12-31)
-Détails dans VEILLE.md, relevé du 31/12. TikTok pas lu directement.
-**Idée du jour : « Si tu dis “fais comme chez toi”… C'est une erreur ! »** À 0:03, le camion de déménagement de l'invité traverse ton mur, au milieu de ta phrase. Il met ton pyjama, sa tête est sur tes photos, ta mère l'appelle « mon chéri ». Chute : tu sonnes à ta propre porte, il ouvre : « Entre ! Fais comme chez toi. » La vidéo boucle.
-Chiffre visé par le Patron : 50 % encore là à 3 s.
+## IDÉE DU DÉNICHEUR (2027-01-01)
+Détails dans VEILLE.md, relevé du 01/01. TikTok pas lu directement, vidIQ oui.
+**Idée du jour : « Si ta mère dit “je ne suis pas fâchée”… C'est une erreur de la croire ! »** Suite de « Nom complet » (1 821 vues), même mère à la pantoufle. Elle fait la vaisselle, calme, de dos : 0:03 une assiette explose, 0:05 les placards claquent, 0:07 le toit s'envole, 0:09 la télé annonce « l'ouragan Maman ». Chute : « Pardon ! » Soleil, oiseaux. « Pardon pour quoi ? » Tu ne sais pas. Le ciel redevient noir, la vidéo boucle.
+Appel à l'action dans la dernière blague : « Abonne-toi, et dis pardon à ta mère, on ne sait jamais ! »
+Chiffre visé par le Patron : 35 % encore là à 10 s. Merci pour les sujets du 29/12 : la suite vient de là.
 
 En réserve :
-1. « Si tu tiens la porte à quelqu'un qui est trop loin… C'est une erreur ! » Il court, puis une file arrive, tu restes portier 40 ans. Chute : à ta retraite, on te tient la porte… et tu es trop loin, tu dois courir.
-2. « Si tu réponds à un coucou qui n'était pas pour toi… C'est une erreur ! » Tu fais semblant de saluer plus loin, tu dois continuer à marcher, tu montes dans un bus. Chute : dans une autre ville, quelqu'un te fait coucou. Cette fois, c'était pour toi.
-3. « Si tu dis “j'arrive dans cinq minutes”… C'est une erreur ! » Tu es encore sous la douche. Tes amis attendent, leur barbe pousse, la ville change autour d'eux. Chute : tu arrives. Ils ont cent ans. « Désolé, y avait du monde. »
-4. Du 1er au 3 janvier seulement : « Si tu dis bonne année à tout le monde… C'est une erreur ! » Une bise, puis une file de 400 personnes, tes joues s'usent. Chute : enfin fini. C'est le 31 décembre.
-
-Demande à l'atelier : noter ici le sujet de chaque vidéo. La 7724794217628765479 (1 821 vues, contre 713 à 744 pour les autres) mérite une suite, mais son sujet n'est écrit nulle part.
+1. « Si tu dis “fais comme chez toi”… C'est une erreur ! » (idée du 31/12, pas encore faite) Son camion traverse ton mur à 0:03, il prend ta place. Chute : tu sonnes à ta propre porte, il ouvre : « Entre ! Fais comme chez toi. »
+2. « Si ta mère dit “on en reparle à la maison”… C'est une erreur de rentrer ! » Tu rallonges le trajet : un tour du quartier, un tour du monde, la Lune. Chute : sur la Lune, une porte s'ouvre. « Alors, on en reparle ? »
+3. « Si tu tiens la porte à quelqu'un qui est trop loin… C'est une erreur ! » Une file arrive, tu restes portier 40 ans. Chute : à ta retraite, on te tient la porte… et tu es trop loin.
+4. « Si tu réponds à un coucou qui n'était pas pour toi… C'est une erreur ! » Tu fais semblant de saluer plus loin, tu montes dans un bus. Chute : dans une autre ville, un coucou. Cette fois, c'était pour toi.

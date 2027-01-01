@@ -162,10 +162,10 @@ Sur le globe : **NE REGARDE PAS CE FEU**
 - **ElevenLabs : 259 et 23 crédits, donc 0 épisode possible** (retour fin janvier). Pas bloquant : la série utilise la voix gratuite Chatterbox.
 - Windsor : accessible. Rien d'autre ne bloque.
 
-## IDÉE DU DÉNICHEUR (2026-12-31), pour « Où tu naîtra »
-**REPRISE par le labo le 31/12 : faits vérifiés, script en haut.**
+## IDÉE DU DÉNICHEUR (2027-01-01), pour « Où tu naîtra »
 Détails dans VEILLE.md. Faits NON vérifiés, 2 sources à lire avant le script.
-**Idée du jour : « Où vas-tu naître cette fois ? », avec « TU NE VOIS PLUS TES PIEDS » en très gros sur le globe dès 0:00.** Londres, décembre 1952, le Grand Smog. Ton petit frère t'appelle au milieu de la rue, un bus approche. En dernier : « Tu lâches le mur… ou tu lui cries de ne plus bouger ? » Le frère est inventé.
-**À savoir :** @zilostory (français) ouvre aussi sur un globe et « Tu vas renaître… mais où ? » : 96 700 vues, 111 fois son habitude, 71 s (vidIQ, 31/12). Le format peut décoller, ce n'est pas une preuve. Ne pas reprendre son sujet, Pont-Saint-Esprit 1951.
+**Idée du jour : « Où vas-tu naître cette fois ? », avec « L'EAU SORT DU SOL » en très gros sur le globe dès 0:00.** Paris, janvier 1910, la grande crue. Ta grand-mère est bloquée au premier étage, l'eau monte, un seul passage de planches, qui plie. En dernier : « Tu la portes sur les planches… ou tu la laisses pour aller chercher une barque ? » Grand-mère inventée.
+Idéal vers la fin janvier, pour l'anniversaire. Courrières 1906, déjà écrit plus haut, peut passer avant.
+Rappel : @zilostory (français) a un format très proche ; ne pas reprendre Pont-Saint-Esprit 1951.
 
-En réserve : Halifax 1917, Courrières 1906, Tromelin 1761 et France 1709 sont déjà écrits plus haut.
+En réserve : Courrières 1906, Halifax 1917 et France 1709, écrits plus haut.
