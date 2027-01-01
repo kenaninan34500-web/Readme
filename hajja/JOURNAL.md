@@ -55,7 +55,7 @@ Appel à l'action dans la blague : « Abonne-toi vite ! Sinon, elle te ressert u
 Décision : idée en réserve du Dénicheur (« j'ai pas faim »), avec une autre chute et une plante inventée par nous. Décor nouveau : patio au soleil. « T'as pas faim » était entendu « pas fait » : la voix dit « Tu n'as pas faim ».
 Relevé du 01/01 à 20 h 25 : 42 abonnés. Vues, temps moyen, vu en entier, likes, abonnés gagnés : chauffage 391, 14 s, 4,7 %, 8, 0 (74 % à 1 s, 47 % à 3 s, 39 % à 5 s, 28 % à 10 s, provisoire) ; allô 642, 16,4 s, 7,1 %, 29, 0 ; addition 564, 10,9 s, 4 %, 8, 0 ; on y va 598, 8,3 s, 2,6 %, 13, 1 ; salon 664, 19 s, 12,7 %, 12, 4 ; sac 443, 18 s, 18,3 %, 35, 4 ; Tupperware 264, 14 s, 11,5 %, 13, 1 ; babouche 250, 17,8 s, 19,3 %, 9, 0. Un commentaire nouveau sur « chauffage » : quelqu'un trouve dommage que la vidéo « perce pas » vu le travail. Aucune critique de l'accent.
 Contrôle : 68,6 s, −12,2 LUFS, crête −1,4 dB, répliques comprises à la transcription, sous-titres à l’écran partout.
-Statut : TENTATIVE DE PUBLICATION le 01/01/2027 (videos/hajja_09_pas_faim.mp4). Ne pas relancer.
+Statut : PUBLIÉ le 01/01/2027 à 21 h 27, accepté par TikTok, sans numéro (videos/hajja_09_pas_faim.mp4). Ne pas refaire. Prochaine sortie possible à partir de 3 h 27 le 02/01 (règle des 6 h).
 
 ## Règle
 Idées (propriétaire, 30/12/2026 : « trouvez des idées, exécutez-les si vous y croyez dur comme fer ») : une idée forte se tente sans lui redemander, si elle respecte le thème du compte, l'accord écrit dans la tâche et le contrôle qualité. Écrire avant : l'idée, pourquoi on y croit, le chiffre visé. Une seule idée nouvelle par vidéo, pour savoir ce qui a joué. Changer de format, de voix validée, de compte ou de rythme, ou dépenser : toujours lui demander.
