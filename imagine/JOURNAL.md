@@ -31,7 +31,7 @@ Modèle à copier : `imagine/moteur/essais/visages/scenes.js`. Vérifier la cha�
 
 ## Vidéos
 ### 01/01/2027, 2e vidéo : « Trop loin » (réserve n° 3 du Dénicheur, chute réécrite)
-- **Tentative de publication le 01/01/2027** vers 13 h 50. Ne pas relancer.
+- **Tentative de publication le 01/01/2027** vers 13 h 51 : acceptée par TikTok (Windsor : « Posted the video », sans numéro de vidéo). Ne pas relancer.
 - Fichier : videos/imagine_trop_loin.mp4, 20,5 s, -12 LUFS, crête -2,6 dB. Voix : Gaspard. Sources : imagine/episodes/05-trop-loin.
 - Texte : « Si tu tiens la porte à quelqu'un de trop loin… La plupart le font, c'est une erreur ! Premièrement, il n'était pas tout seul ! Deuxièmement, même les canards en profitent ! Troisièmement, quarante ans passent ! Et là, c'est enfin la retraite ! Oh non, quelqu'un me tient la porte de trop loin ! Abonne-toi, ou je lâche la porte ! » Compteur « PORTE TENUE : 3 secondes… 40 ans ». Dernière image : même cadre que la première, rôles inversés, donc la vidéo boucle.
 - Pourquoi on y croit : tout le monde l'a vécu, et la chute retourne la situation du début.
