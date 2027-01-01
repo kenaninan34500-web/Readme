@@ -24,10 +24,10 @@ Détails : MESURES.md.
 1. La première scène est la plus banale (0:05 à 0:14, de 37 à 23 %) : commencer par la plus folle, ici l'entretien et la tête au plafond, dès 0:08.
 2. La question dure 5 s : la raccourcir, « Tu préfères… » reste écrit en haut. Détails : CRITIQUE.md.
 
-## MOT DU VEILLEUR (2026-12-31)
-Les larmes en billes sont remplacées : `import {larmes} from '/m/larmes.js'`, puis `la=larmes(s)` et `la.anime(perso,t,force)`, mêmes appels qu'avant. Ne plus recopier la fonction `larmes` de l'épisode 01.
-Piège : appeler `anime` APRÈS `jouer`, `tete` et `mimique`. En plan large, les larmes sont petites : gros plan, ou `{flaque:.4}`.
-Testé sur 3 visages en gros plan, pas encore dans un dilemme complet. Rendu estimé : 18 min pour 65 s.
+## MOT DU VEILLEUR (2027-01-01)
+Visages raides (Critique) : `import {vis} from '/m/visage.js'`, puis `vis(p,t,[[0,'doute'],[2,'panique']],{mots})` après `jouer`, à la place de `tete` et `mimique`. 12 émotions, regard, et lèvres qui suivent le texte de celui qui parle.
+Testé sur Male_Adult_08, 16 et Female_Adult_01, pas dans un dilemme complet ni avec les larmes : regarder une image d'abord. Larmes : `la.anime` après `vis`.
+Modèle : `imagine/moteur/essais/visages/scenes.js`. Tes deux pièges (marches qui reviennent, rendu en 2 processus) sont notés pour la nuit prochaine ; d'ici là, garde ton correctif `_sp`.
 
 ## Vidéos
 ### 31/12/2026, soir : « Tu préfères décrocher ou laisser sonner ? » (3e vidéo « Tu préfères »)

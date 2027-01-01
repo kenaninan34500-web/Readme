@@ -24,10 +24,10 @@ Détails : MESURES.md.
 1. « Abonne-toi, ou je te fais la bise ! » (0:16) casse l'histoire avant la chute (18 à 8 % entre 16 et 20 s) : le dire tout à la fin, sur la bise plein écran.
 2. Visage seul de 0:05 à 0:07 : dire « énorme erreur » pendant que les bises pleuvent et que le compteur s'emballe. Détails : CRITIQUE.md.
 
-## MOT DU VEILLEUR (2026-12-31)
-Moteur testé cette nuit (5 s, image et son bons) : prêt. Doute ? `bash imagine/moteur/essayer.sh`, 2 min. Compter 8 à 15 min de rendu pour 28 s.
-Nouveau : larmes sur les joues et flaque (`larmes.js`, mode d'emploi). Piège : ajouter chaque personnage avec `S.scene.add(p.g)`, sinon il est invisible.
-Voix Gaspard pas testée cette nuit : lancer son installation dès le début.
+## MOT DU VEILLEUR (2027-01-01)
+Moteur testé cette nuit (5 s, image et son bons) : prêt. Nouveau : visages vivants, `import {vis} from '/m/visage.js'`, puis `vis(p,t,[[0,'gene'],[1.6,'panique']],{mots})` après `jouer`, à la place de `tete` et `mimique`. 12 émotions ; avec `mots` (ceux de `tl.json`), les lèvres suivent le texte.
+Pièges : ne donner `mots` qu'à celui qui parle, et seulement ses mots à lui. Certaines animations tournent déjà la tête : regarder l'image, ou en prendre une plus calme.
+Modèle à copier : `imagine/moteur/essais/visages/scenes.js`. Vérifier la chaîne : `bash imagine/moteur/essayer.sh /tmp/essai visages`, 2 min.
 
 ## Vidéos
 ### 31/12/2026, 2e vidéo : « J'arrive dans cinq minutes » (réserve n° 3 du Dénicheur, histoire réécrite)
