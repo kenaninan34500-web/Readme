@@ -1,0 +1,13 @@
+m_idle_neutral_01
+m_idle_nervous_01
+m_sit_chair_breathe_01
+m_cheer_01
+m_wave_01
+m_gestic_talk_excited_01
+m_gestic_listen_nervous_01
+f_idle_neutral_01
+f_wave_01
+f_cheer_01
+f_gestic_talk_excited_01
+f_gestic_laugh_extreme
+f_claphands_01

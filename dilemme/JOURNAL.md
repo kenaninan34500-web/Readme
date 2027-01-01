@@ -30,6 +30,18 @@ Testé sur Male_Adult_08, 16 et Female_Adult_01, pas dans un dilemme complet ni 
 Modèle : `imagine/moteur/essais/visages/scenes.js`. Tes deux pièges (marches qui reviennent, rendu en 2 processus) sont notés pour la nuit prochaine ; d'ici là, garde ton correctif `_sp`.
 
 ## Vidéos
+### 01/01/2027, après-midi : « Tu préfères t'envoler dès que tu es content, ou t'enfoncer dans le sol dès que tu as honte ? » (5e vidéo « Tu préfères »)
+- **Tentative de publication le 01/01/2027 à 14 h 52** (heure de Paris). Ne pas relancer.
+- Fichier : videos/dilemme_envoler_ou_enfoncer.mp4, 63,1 s, -12 LUFS, crête sous -1 dB. Voix homme_B. Sources : dilemme/episodes/05-envoler-enfoncer.
+- A : elle dit oui, tu décolles ; un but, ta tête perce le plancher de la voisine ; les vacances, tu arrives avant ton avion. B : le pigeon ; « bon film ! vous aussi ! » ; le coucou qui n'était pas pour toi ; « oui, maman » à ton chef, tu ressors chez les manchots. Pièges : heureux, tu finis seul sur la Lune ; honteux, plus tu coules, plus on te filme.
+- **Amélioration : un seul plan sans aucune coupe de 0 à 11,4 s, avec les deux choix dedans, et B dès 0:05.** Défaut corrigé : « Mère ou patron » perdait 10 points entre 8 et 10 s (33 à 23 %), pile à la coupe et à l'écran blanc vers le choix B. **Chiffre visé : 35 % encore là à 10 s.** Pas de verdict avant le 03/01/2027.
+- Appels : « Tu finis en haut, ou en bas ? Écris A ou B ! » et « Abonne-toi : ça le fait remonter ! » (la dernière image revient à la première).
+- Déjà utilisés : héros au tee-shirt jaune, place du village, salon et match, cuisine de la voisine, hall de cinéma, avion, parc, Lune, manchots.
+- **Réserve vide.** Prochaine : « deux portes » ou « ils ont entendu ta pensée » du Dénicheur.
+
+### Relevé du 01/01/2027, 13 h 55
+4 abonnés. « Mère ou patron » (6 h en ligne) : 212 vues, 10,6 s, 1,7 % vue en entier, 0 abonné, 52 % encore là à 3 s (visé 45 : réussi), 23 % à 10 s (visé 35 : raté). « Rire » : 838 vues, 12,0 s, 1 abonné. « Mensonge » : 220 vues, 11,5 s, 0 abonné. « Décrocher » : 209 vues, 9,6 s, 1 abonné. Provisoire.
+
 ### 01/01/2027, matin : « Tu préfères ta mère à chaque bêtise, ou ton patron à chaque pause ? » (4e vidéo « Tu préfères »)
 - **Tentative de publication le 01/01/2027 à 8 h 32** (heure de Paris). Acceptée par TikTok vers 8 h 37 (Windsor : « Posted the video », sans numéro). Ne pas relancer. Suivante au plus tôt 6 h après.
 - Fichier : videos/dilemme_mere_ou_patron.mp4, 65,2 s, -12 LUFS, crête sous -1 dB. Voix homme_B. Sources : dilemme/episodes/04-mere-patron.
