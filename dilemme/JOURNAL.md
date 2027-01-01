@@ -31,7 +31,7 @@ Modèle : `imagine/moteur/essais/visages/scenes.js`. Tes deux pièges (marches q
 
 ## Vidéos
 ### 01/01/2027, matin : « Tu préfères ta mère à chaque bêtise, ou ton patron à chaque pause ? » (4e vidéo « Tu préfères »)
-- **Tentative de publication le 01/01/2027 à 8 h 30** (heure de Paris). Ne pas relancer. Suivante au plus tôt 6 h après.
+- **Tentative de publication le 01/01/2027 à 8 h 32** (heure de Paris). Ne pas relancer. Suivante au plus tôt 6 h après.
 - Fichier : videos/dilemme_mere_ou_patron.mp4, 65,2 s, -12 LUFS, crête sous -1 dB. Voix homme_B. Sources : dilemme/episodes/04-mere-patron.
 - Idée du Dénicheur : ta mère sort du paquet de chips. A : sous l'oreiller, dans le frigo, sous la cloche du restaurant. B : dans le bain, derrière la pizza, dans le sable. Piège (changé) : si tu refuses de choisir, tu as les deux, ils se marient, et ton patron devient ton beau-père.
 - **Amélioration : un seul lieu et une seule scène pendant 9,4 s, qui empire** (la précédente coupait vers un autre personnage à 2 s : 43 % à 2 s, 32 % à 3 s, 20 % à 10 s). L'explosion est à l'image 0. Option B à 0:09,4. **Chiffre visé : 45 % encore là à 3 s et 35 % à 10 s.** Pas de verdict avant le 03/01/2027.

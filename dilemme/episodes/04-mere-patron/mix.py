@@ -29,11 +29,11 @@ for k in range(6):m.add(croc(k+9,.09),deb(2)+.1+k*.21,-5,.3)
 m.add(pop(300,.15),e(2),-6)
 m.add(Z('scratch'),deb(3)-.2,-5);m.add(Z('chips',0,.9),deb(3)+.3,-6);m.add(Z('boing'),deb(3)+.45,-7);m.add(Z('gronde',.8),e(3)-.15,-2,.3)
 # 4-5 le bain
-B(4);m.add(cc0('eau_1',2.2),deb(4)+.1,-13);P=mot(4,'patron')-.25;m.add(canard(),deb(4)+.9,-9);m.add(Z('plouf'),P-.05,2);m.add(impact(),P,0);m.add(Z('choc'),P+.25,-6)
+B(4);m.add(cc0('eau_1',2.2),deb(4)+.1,-13);P=mot(4,'patron')-.25;m.add(canard(),deb(4)+.9,-9);m.add(Z('plouf'),P-.2,-6);m.add(impact(.5),P-.15,-6);m.add(Z('choc'),P+.75,-8)
 m.add(Z('ahem'),e(4)-.05,-2,.3);m.add(splat(.3,2),deb(5)+.15,-3);m.add(canard(),deb(5)+.55,-7);m.add(impact(.6),mot(5,'urgent')-.03,-2);m.add(Z('wahwah',0,1.3),e(5)-.1,-6)
 # 6-7 le frigo
 A(6);m.add(Z('frigo'),deb(6)+.05,0);m.add(cc0('verre_1',.4),deb(6)+dur(6)*.55,-6);m.add(cc0('porte_2',.6) ,deb(7)-.35,-3)
-m.add(Z('frigo'),deb(7)-.02,2);m.add(impact(),deb(7)+.05,1);m.add(Z('scratch'),deb(7),-5);m.add(Z('choc'),deb(7)+.3,-7);m.add(grave(1.2),deb(7)+.1,-7);m.add(Z('gronde'),e(7)-.35,-2,.3)
+m.add(Z('frigo'),deb(7)-.12,-4);m.add(impact(.6),deb(7)-.1,-5);m.add(Z('choc'),deb(7)+.5,-8);m.add(grave(1.2),deb(7)+.1,-7);m.add(Z('gronde'),e(7)-.35,-2,.3)
 # 8-9 la pizza
 B(8);m.add(Z('harpe',0,1.8),deb(8)+.25,-9)
 for k in range(3):m.add(pop(420+60*k,.1),deb(8)+1.2+k*.35,-8)
