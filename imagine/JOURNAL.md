@@ -30,6 +30,14 @@ Pièges : ne donner `mots` qu'à celui qui parle, et seulement ses mots à lui. 
 Modèle à copier : `imagine/moteur/essais/visages/scenes.js`. Vérifier la chaîne : `bash imagine/moteur/essayer.sh /tmp/essai visages`, 2 min.
 
 ## Vidéos
+### 01/01/2027, 1re vidéo : « Je ne suis pas fâchée » (idée du Dénicheur, suite de « Nom complet »)
+- **Tentative de publication le 01/01/2027** vers 7 h 40. Ne pas relancer.
+- Fichier : videos/imagine_pas_fachee.mp4, 25,8 s, -11,9 LUFS, crête -2,1 dB. Voix : Gaspard. Sources : imagine/episodes/04-pas-fachee.
+- Texte : « Si ta mère dit, je ne suis pas fâchée… La plupart des gens la croient ! C'est une énorme erreur ! Premièrement, les assiettes s'envolent ! Deuxièmement, le toit s'arrache ! Troisièmement, ton père passe en canapé ! Et là, tu cries, pardon maman ! Pardon pour quoi, mon chéri ? Euh, je ne sais pas du tout ! Je ne suis pas fâchée ! Abonne-toi, avant qu'elle se fâche ! » Un compteur « FÂCHÉE : 0 % » reste à zéro pendant que tout explose. Même cadre au début et à la fin : la vidéo boucle.
+- Pourquoi on y croit : tout le monde connaît cette phrase, et la mère de « Nom complet » est la meilleure vidéo du compte (1 821 vues).
+- **Amélioration : une seule scène qui empire** (ordre du Patron). « Cinq minutes » changeait de lieu à 1,5 s et à 3 s : 67 % à 1 s, 28 % à 3 s, 11 % à 10 s. Ici, toujours la même cuisine, jamais un visage seul : assiette cassée à 0:00, placards à 2,6 s, robinet à 4,5 s, frigo à 5 s, tornade à 6,6 s, toit à 10,3 s. **Chiffre visé : 35 % encore là à 10 s.**
+- Appel à l'action dans la dernière blague. Décor neuf : cuisine. Pas vérifié : aucune oreille humaine sur le son ; à 3 s, la transcription comprend « la croix » au lieu de « la croient » (le mot est écrit à l'écran).
+- La mère de la série : avatar Female_Adult_02, gilet gris et bigoudis roses. La garder si elle revient.
 ### 31/12/2026, 2e vidéo : « J'arrive dans cinq minutes » (réserve n° 3 du Dénicheur, histoire réécrite)
 - **Tentative de publication le 31/12/2026** vers 19 h 50 : acceptée par TikTok (Windsor : « Posted the video », sans numéro de vidéo). Ne pas relancer.
 - Fichier : videos/imagine_cinq_minutes.mp4, 26,9 s, -11,9 LUFS, crête -1,5 dB. Voix : Gaspard. Sources : imagine/episodes/03-cinq-minutes.
@@ -54,6 +62,18 @@ Modèle à copier : `imagine/moteur/essais/visages/scenes.js`. Vérifier la cha�
 - **La seule chose changée : le gag est à l'image dès la première image** (l'homme parle, on ne comprend rien), au lieu d'une mise en place. **Chiffre visé : temps moyen de 10 s** (les 3 vidéos d'avant : 6,7 à 8,4 s) et 12 % de vues en entier.
 
 ## Relevés
+**01/01/2027, 7 h 15** : 15 abonnés. Les 3 vidéos du 29/12 ont environ 58 h, les autres moins de 48 h : pas de verdict pour elles.
+| Vidéo | Durée | Vues | Temps moyen | Vu en entier | Likes | Partages | Abonnés gagnés |
+|---|---|---|---|---|---|---|---|
+| « Nom complet » (29/12) | 24,3 s | 1 821 | 7,9 s | 8,5 % | 53 | 1 | 1 |
+| « La porte » (29/12) | 23,2 s | 717 | 7,1 s | 12,1 % | 15 | 2 | 0 |
+| « Bon appétit » (29/12) | 26,2 s | 745 | 6,7 s | 8,0 % | 16 | 0 | 2 |
+| « Oui oui » (30/12) | 28 s | 715 | 7,6 s | 12,1 % | 6 | 0 | 0 |
+| « La bise » (31/12) | 27,1 s | 707 | 7,5 s | 8,8 % | 15 | 0 | 0 |
+| « Cinq minutes » (31/12, 19 h 51), provisoire | 26,9 s | 505 | 5,7 s | 2,8 % | 4 | 0 | 1 |
+
+« Cinq minutes », encore là : 67 % à 1 s, 40 % à 2 s, 28 % à 3 s, 20 % à 5 s, 11 % à 10 s, 5 % à 20 s. Chiffre visé (14 % à 20 s) : pas atteint pour l'instant.
+
 **31/12/2026, 19 h 15** : 14 abonnés. « La bise » : 706 vues, 7,7 s de moyenne (27,1 s), 9,1 % en entier, 15 likes, 0 partage, 0 abonné gagné. **50 % encore là à 3 s : chiffre du Patron atteint** (provisoire, 9 h après la sortie). Courbe : 74 % à 1 s, 62 % à 2 s, 50 % à 3 s, 40 % à 5 s, 26 % à 10 s, 17 % à 17 s, 8 % à 20 s. Les 4 autres n'ont presque pas bougé : 1 821, 717, 744 et 715 vues.
 **31/12/2026, 10 h 14** : 13 abonnés. Aucune vidéo n'a 48 h, donc pas de verdict.
 | Vidéo | Durée | Vues | Temps moyen | Vu en entier | Likes | Partages | Abonnés gagnés |

@@ -24,3 +24,8 @@ Three.js dans Chromium (SwiftShader), avatars Microsoft Rocketbox (licence MIT),
 - `monter.sh` règle tout seul le volume à -12 LUFS et la crête sous -0,6 dB.
 - Piège mémoire : ne pas faire d'images pendant l'installation ou le calcul de la voix.
 - Sons faits le 31/12 avec `generate_sound` : baiser, autocar qui freine, foule qui court, ballon qui gonfle, temps qui accélère.
+- `cuisine.js` (01/01/2027) : `cuisine` (`portes[i].ouvre(angle)`, `frigo(angle)`, `rideaux`), `toit`, `jardin`, `assiettes`, `morceaux` (casse), `cielOrage`, `tornade`, `canape`, `journal`, `bigoudis`. Dans `episodes/04-pas-fachee/scenes.js` : `drapeau` (emporté par le vent, mains accrochées), `tourbillon`, `papa` (assis dans un canapé volant), robinet geyser, vapeur aux oreilles.
+- Rendu avec 2 processus (`node rendu.mjs episode image.mp4 30 2`) : 774 images en 5 min, 3 avatars, 4,3 Go de mémoire. Ne pas le faire avec 9 avatars.
+- `serrer.py` (même épisode) : accélère un peu les phrases trop longues, à lancer entre `voix.py` et `temps.py`.
+- Sons faits le 01/01 avec `generate_sound` : placards qui claquent, toit arraché, tornade, assiette cassée, sifflet de bouilloire, éponge.
+- Après `drapeau` ou `tourbillon`, remettre `p.g.rotation` à zéro : `place` ne change que l'axe vertical.

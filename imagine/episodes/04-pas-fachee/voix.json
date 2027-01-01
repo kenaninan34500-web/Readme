@@ -1,0 +1,13 @@
+{"voix":"gaspard","vitesse":1.12,"lignes":[
+["Si ta mère dit, je ne suis pas *fâchée*...",["emotions.happy=2","delivery.tempo=1"],0],
+["La plupart des gens la *croient* !",["emotions.ecstatic=2","delivery.tempo=1"],0],
+["C'est une *énorme* erreur !",["emotions.surprised=2","delivery.loud=1"],0],
+["Premièrement, les assiettes *s'envolent* !",["emotions.scared=2","delivery.tempo=1"],0],
+["Deuxièmement, le toit *s'arrache* !",["emotions.distressed=2","delivery.loud=1"],0],
+["Troisièmement, ton père passe en *canapé* !",["emotions.confused=2","delivery.tempo=1"],0],
+["Et là, tu cries, *pardon* maman !",["emotions.fearful=2","delivery.loud=1"],0],
+["Pardon pour *quoi*, mon chéri ?",["delivery.whisper=2","emotions.happy=2"],0],
+["Euh, je ne sais *pas* du tout !",["emotions.embarrassed=2"],0],
+["Je ne suis *pas* fâchée !",["emotions.proud=2","delivery.tempo=1"],0],
+["Abonne-toi, avant qu'elle se *fâche* !",["emotions.ecstatic=2","delivery.loud=1"],0]
+]}
