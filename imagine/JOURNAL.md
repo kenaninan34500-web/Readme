@@ -31,7 +31,7 @@ Modèle à copier : `imagine/moteur/essais/visages/scenes.js`. Vérifier la cha�
 
 ## Vidéos
 ### 01/01/2027, 1re vidéo : « Je ne suis pas fâchée » (idée du Dénicheur, suite de « Nom complet »)
-- **Tentative de publication le 01/01/2027** vers 7 h 40. Ne pas relancer.
+- **Tentative de publication le 01/01/2027** vers 7 h 40 : acceptée par TikTok (Windsor : « Posted the video », sans numéro de vidéo). Ne pas relancer.
 - Fichier : videos/imagine_pas_fachee.mp4, 25,8 s, -11,9 LUFS, crête -2,1 dB. Voix : Gaspard. Sources : imagine/episodes/04-pas-fachee.
 - Texte : « Si ta mère dit, je ne suis pas fâchée… La plupart des gens la croient ! C'est une énorme erreur ! Premièrement, les assiettes s'envolent ! Deuxièmement, le toit s'arrache ! Troisièmement, ton père passe en canapé ! Et là, tu cries, pardon maman ! Pardon pour quoi, mon chéri ? Euh, je ne sais pas du tout ! Je ne suis pas fâchée ! Abonne-toi, avant qu'elle se fâche ! » Un compteur « FÂCHÉE : 0 % » reste à zéro pendant que tout explose. Même cadre au début et à la fin : la vidéo boucle.
 - Pourquoi on y croit : tout le monde connaît cette phrase, et la mère de « Nom complet » est la meilleure vidéo du compte (1 821 vues).
