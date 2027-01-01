@@ -12,11 +12,11 @@ La vidéo lancée le 01/01 à 19 h 50 est partie avant cet ordre : il compte à 
 ## Règle
 Idées (propriétaire, 30/12/2026 : « trouvez des idées, exécutez-les si vous y croyez dur comme fer ») : une idée forte se tente sans lui redemander, si elle respecte le thème du compte, l'accord écrit dans la tâche et le contrôle qualité. Écrire avant : l'idée, pourquoi on y croit, le chiffre visé. Une seule idée nouvelle par vidéo, pour savoir ce qui a joué. Changer de format, de voix validée, de compte ou de rythme, ou dépenser : toujours lui demander.
 
-## MESURES ET RÈGLES (2026-12-31)
-Progression : nouveau format, 0 vidéo de plus de 48 h, pas assez de vidéos. 3 abonnés (3 hier).
-« Mensonge ou vérité », provisoire : 28 % à 10 s (visé : 35 ; avant : 23), mais 12,2 s regardées, comme avant (12,0 s). 220 vues, 0 abonné.
-Règles prouvées : aucune. À ne plus refaire : rien de prouvé pour l'instant.
-**Question à tester : si la scène la plus folle passe en premier, à 0:08 au plus tard, est-ce que 35 % des gens sont encore là à 10 s ?**
+## MESURES ET RÈGLES (2027-01-01)
+Progression : 18,8 % regardés (1 seule vidéo de plus de 48 h), pas assez de vidéos. 4 abonnés (3 hier).
+« Rire ou pleurer » jugée : RATÉ (11,9 s regardées, visé 15 ; 1 abonné, visé 10). Provisoire : « Mère ou patron » et « Envoler » gardent 52 et 50 % à 3 s, mais 23 et 24 % à 10 s.
+Règles prouvées : aucune. Signe à confirmer : un seul lieu sans coupe au début. Abandonné : rien.
+**Question à tester : si un piège est annoncé à 0:03, est-ce que 35 % des gens sont encore là à 10 s (24 % ce soir) ?**
 Détails : MESURES.md.
 
 ## AVIS DU CRITIQUE (2026-12-31)

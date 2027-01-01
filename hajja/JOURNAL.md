@@ -51,11 +51,11 @@ Statut : PUBLIÉ le 01/01/2027 à 15 h 16, accepté par TikTok, sans numéro (vi
 ## Règle
 Idées (propriétaire, 30/12/2026 : « trouvez des idées, exécutez-les si vous y croyez dur comme fer ») : une idée forte se tente sans lui redemander, si elle respecte le thème du compte, l'accord écrit dans la tâche et le contrôle qualité. Écrire avant : l'idée, pourquoi on y croit, le chiffre visé. Une seule idée nouvelle par vidéo, pour savoir ce qui a joué. Changer de format, de voix validée, de compte ou de rythme, ou dépenser : toujours lui demander.
 
-## MESURES ET RÈGLES (2026-12-31)
-Progression : 27,8 % regardés (3 vidéos de plus de 48 h), pas assez de vidéos. 42 abonnés (38 hier), le plus gros compte.
-« Allez, on y va ! », provisoire : 24 % à 5 s (visé : 55 ; avant : 42) et 13,9 % regardés. Essai mal parti, verdict le 02/01.
-Règles prouvées : aucune. À ne plus refaire : rien de prouvé (un seul essai, il en faut deux).
-**Question à tester : si la Hajja dit le problème dès 0:00, sans retour en arrière, est-ce que 50 % des gens sont encore là à 5 s ?**
+## MESURES ET RÈGLES (2027-01-01)
+Progression : 29,1 % regardés (4 vidéos de plus de 48 h), pas assez de vidéos. 42 abonnés (42 hier).
+ATTENTION, provisoire : les 4 vidéos depuis le 31/12 sont à 13 à 27 % regardés (28 à 31 % pour les 3 d'avant de même durée) et ont gagné 1 abonné pour 2 319 vues (avant : 9 pour 1 622). L'ouverture, les sujets et le rythme ont changé ensemble : on ne sait pas lequel a joué.
+Règles prouvées : aucune. Abandonné : rien, premiers verdicts le 02/01.
+**Question à tester : si on montre un bout de la meilleure idée avant 0:05, est-ce que la part regardée repasse à 30 %, comme « Le salon » ?**
 Détails : MESURES.md.
 
 ## AVIS DU CRITIQUE (2027-01-01)

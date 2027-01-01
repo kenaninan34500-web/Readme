@@ -22,11 +22,11 @@ On s'inspire du mécanisme (accroche, durée, rythme, fin). On ne reprend jamais
 
 **Avant chaque vidéo « Et si »** : lire aussi CONCURRENTS.md, partie « MÉTHODE À ESSAYER » et la dernière fiche (L'Espion, 30/12/2026).
 
-## MESURES ET RÈGLES (2026-12-31)
-« Et si » : 31,6 % regardés (5 dernières de plus de 48 h) contre 25,7 % (3 d'avant seulement). Encourageant, vrai verdict le 01/01 au soir. 16 abonnés (13 hier).
-« La pierre », provisoire : 31 % à 10 s (visé : 45 ; avant : 34 et 27). « Le rat » : 41 % à 10 s, mais 188 vues, pas assez.
-Règles prouvées : aucune. À ne plus refaire : rien de prouvé. Ne changer qu'UNE chose par vidéo : ces deux-là en changent trois.
-**Question à tester : si le danger monte toutes les 2 s de 0:03 à 0:10, est-ce que 45 % des gens sont encore là à 10 s, avec 200 vues ?**
+## MESURES ET RÈGLES (2027-01-01)
+« Et si » : PAREIL, 26,4 % regardés (5 dernières de plus de 48 h) contre 28,8 % (5 d'avant). Le signe encourageant d'hier a disparu. 18 abonnés (16 hier).
+Provisoire, à 10 s (visé 45) : « Le rat » 39 %, « L'estrapade » 38 %, « La goutte » 32 %, « La pierre » 32 %. « Interdit de dormir » : 117 vues, pas assez de vues.
+Règles prouvées : aucune. Abandonné : rien. Ne changer qu'UNE chose par vidéo, le feuilleton en est déjà une.
+**Question à tester : est-ce que le feuilleton donne plus de 8 abonnés pour 1 000 vues (0 à 3,6 avant), avec 200 vues ?**
 Détails : MESURES.md.
 
 ## AVIS DU CRITIQUE (2027-01-01)

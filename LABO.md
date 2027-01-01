@@ -12,11 +12,11 @@ Garder le compte ou non : je le dis demain soir, quand « Londres » aura 48 h. 
 
 **Dernier passage : 01/01/2027, 12 h (heure de Paris).** Abonnés : « Où tu naîtra » 6 (2 hier midi), @dilemme.de.ouf 4. Ce fichier sert à « Où tu naîtra » (compte de la série depuis le 29/12, 22 h 47).
 
-## MESURES ET RÈGLES (2026-12-31)
-« Où tu naîtra » : 0 vidéo de plus de 48 h, pas assez de vidéos. 5 abonnés (2 hier).
-Londres, provisoire : 33,1 % regardés (Strasbourg : 23,8 %), 40 % à 5 s (visé : 45), 69 % à 1 s (visé : 70), 474 vues (il en faut 600 pour juger).
-Règles prouvées : aucune. À ne plus refaire : rien de prouvé pour l'instant.
-**Question à tester : avec des sous-titres deux fois plus gros (Tromelin), est-ce que 45 % des gens sont encore là à 5 s ?**
+## MESURES ET RÈGLES (2027-01-01)
+« Où tu naîtra » : 23,0 % regardés (1 seule vidéo de plus de 48 h), pas assez de vidéos. 6 abonnés (5 hier).
+« Strasbourg » jugée : RATÉ (34 % à 5 s, visé 45 ; 528 vues). Provisoire : « Courrières » 43 % à 5 s, meilleure ouverture du compte ; « Tromelin » 31 % ; « 1709 » 36 %.
+Règles prouvées : aucune. Signe à confirmer : le danger dit juste après le globe (« Courrières »). Abandonné : rien.
+**Question à tester (« Titanic ») : si un personnage supplie de 0:05 à 0:07, est-ce que 38 % des gens sont encore là à 7 s (30 % au mieux), avec 600 vues ?**
 Détails : MESURES.md.
 
 ## AVIS DU CRITIQUE (2027-01-01)
