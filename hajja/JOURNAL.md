@@ -35,7 +35,7 @@ Appel à l'action dans la blague : « Envoie ça à ta tante… mais sans crier 
 Décision : idée du jour du Dénicheur. On rit du volume, jamais de l'accent. Nouveaux personnages : Fatma (foulard vert, robe violette) et le boulanger.
 Relevé du 01/01 à 8 h 23 : 42 abonnés. Vues, temps moyen, vu en entier, likes, abonnés gagnés : addition 561, 10,9 s, 4 %, 8, 0 (72 % à 1 s, 41 % à 3 s, 31 % à 5 s, 19 % à 10 s) ; on y va 593, 8,4 s, 2,7 %, 13, 1 (23 % à 5 s) ; salon 660, 18,9 s, 12,6 %, 12, 4 ; sac 427, 17,9 s, 18,2 %, 35, 4 ; Tupperware 261, 14,2 s, 11,6 %, 13, 1 ; babouche 250, 17,6 s, 19,1 %, 9, 0. Deux commentaires nouveaux sur l'addition : « il ti coupi » et « c'est pas grave wouldi ». Ils jouent avec l'accent, sans critique claire.
 Contrôle : 61,8 s, −12,1 LUFS, crête −1,1 dB, son refait une fois (bruitages trop forts sur « tu es loin »).
-Statut : tentative de publication le 01/01/2027 vers 9 h 15 (videos/hajja_07_allo.mp4). Ne pas refaire.
+Statut : PUBLIÉ le 01/01/2027 à 9 h 10, accepté par TikTok, sans numéro (videos/hajja_07_allo.mp4). Ne pas refaire. Prochaine sortie possible à partir de 15 h 10 (règle des 6 h).
 
 ## Règle
 Idées (propriétaire, 30/12/2026 : « trouvez des idées, exécutez-les si vous y croyez dur comme fer ») : une idée forte se tente sans lui redemander, si elle respecte le thème du compte, l'accord écrit dans la tâche et le contrôle qualité. Écrire avant : l'idée, pourquoi on y croit, le chiffre visé. Une seule idée nouvelle par vidéo, pour savoir ce qui a joué. Changer de format, de voix validée, de compte ou de rythme, ou dépenser : toujours lui demander.
