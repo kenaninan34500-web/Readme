@@ -13,7 +13,7 @@
 | 7 | 2026-12-31 21h13, compte « Où tu naîtra » ; Windsor confirme, sans numéro de vidéo | Tromelin 1761, l'île des oubliés | 29 s | Une seule place sur le radeau… | à lire | à lire | à lire | à lire |
 | 8 | 2027-01-01 09h00, compte « Où tu naîtra » ; Windsor confirme, sans numéro de vidéo | Courrières 1906, le père dans la mine | 28 s | Courrières, 1906. Là-haut, on te croit déjà mort… | à lire | à lire | à lire | à lire |
 | 9 | 2027-01-01 15h01, compte « Où tu naîtra » ; Windsor confirme, sans numéro de vidéo | France 1709, le sac de graines | 27 s | Ta mère meurt de faim, et tu lui caches un sac de graines… | à lire | à lire | à lire | à lire |
-| 10 | tentative de publication, 2027-01-01 21h05, compte « Où tu naîtra » | Titanic 1912, trop grand pour monter | 25 s | Titanic, 15 avril 1912. Tu as 13 ans, et on te refuse le canot… | à lire | à lire | à lire | à lire |
+| 10 | 2027-01-01 21h05, compte « Où tu naîtra » ; Windsor confirme, sans numéro de vidéo | Titanic 1912, trop grand pour monter | 25 s | Titanic, 15 avril 1912. Tu as 13 ans, et on te refuse le canot… | à lire | à lire | à lire | à lire |
 
 ## Leçons
 - Provisoire (29/12, 15 min après publication, 61 vues) : 5,4 s regardées en moyenne sur 34 s. Les départs semblent arriver juste après le globe (fini à 4,6 s). À tester dans l'épisode 2 : globe raccourci et moment fort dès les premières secondes. À confirmer avec les chiffres complets.
